@@ -1,0 +1,576 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Accompanied Visit</fullName>
+        <default>false</default>
+        <label>Accompanied Visit</label>
+    </customValue>
+    <customValue>
+        <fullName>Added to Risk Register</fullName>
+        <default>false</default>
+        <label>Added to Risk Register</label>
+    </customValue>
+    <customValue>
+        <fullName>Added to Risk Register No Requirement</fullName>
+        <default>false</default>
+        <label>Added to Risk Register No Requirement</label>
+    </customValue>
+    <customValue>
+        <fullName>Asset Handover</fullName>
+        <default>false</default>
+        <label>Asset Handover</label>
+    </customValue>
+    <customValue>
+        <fullName>Attempted Monitoring Inspection</fullName>
+        <default>false</default>
+        <label>Attempted Monitoring Inspection</label>
+    </customValue>
+    <customValue>
+        <fullName>Billing Cancelled</fullName>
+        <default>false</default>
+        <label>Billing Cancelled</label>
+    </customValue>
+    <customValue>
+        <fullName>Billing Collated</fullName>
+        <default>false</default>
+        <label>Billing Collated</label>
+    </customValue>
+    <customValue>
+        <fullName>Billing Issued</fullName>
+        <default>false</default>
+        <label>Billing Issued</label>
+    </customValue>
+    <customValue>
+        <fullName>Billing Reminder Letter</fullName>
+        <default>false</default>
+        <label>Billing Reminder Letter</label>
+    </customValue>
+    <customValue>
+        <fullName>Case Suspended</fullName>
+        <default>false</default>
+        <label>Case Suspended</label>
+    </customValue>
+    <customValue>
+        <fullName>Ceased Trading</fullName>
+        <default>false</default>
+        <label>Ceased Trading</label>
+    </customValue>
+    <customValue>
+        <fullName>Client Closed</fullName>
+        <default>false</default>
+        <label>Client Closed</label>
+    </customValue>
+    <customValue>
+        <fullName>Client Meeting</fullName>
+        <default>false</default>
+        <label>Client Meeting</label>
+    </customValue>
+    <customValue>
+        <fullName>Client System Check</fullName>
+        <default>false</default>
+        <label>Client System Check</label>
+    </customValue>
+    <customValue>
+        <fullName>Closing Letter</fullName>
+        <default>false</default>
+        <label>Closing Letter</label>
+    </customValue>
+    <customValue>
+        <fullName>Collating Prosecution</fullName>
+        <default>false</default>
+        <label>Collating Prosecution</label>
+    </customValue>
+    <customValue>
+        <fullName>Complaint Received</fullName>
+        <default>false</default>
+        <label>Complaint Received</label>
+    </customValue>
+    <customValue>
+        <fullName>Compliance Support Letter</fullName>
+        <default>false</default>
+        <label>Compliance Support Letter</label>
+    </customValue>
+    <customValue>
+        <fullName>Compliance Support Meeting</fullName>
+        <default>false</default>
+        <label>Compliance Support Meeting</label>
+    </customValue>
+    <customValue>
+        <fullName>Connectivity Survey complete</fullName>
+        <default>false</default>
+        <label>Connectivity Survey complete</label>
+    </customValue>
+    <customValue>
+        <fullName>Cost Recovery Final Debt Referral Notice</fullName>
+        <default>false</default>
+        <label>Cost Recovery Final Debt Referral Notice</label>
+    </customValue>
+    <customValue>
+        <fullName>Cost Recovery Final Notice</fullName>
+        <default>false</default>
+        <label>Cost Recovery Final Notice</label>
+    </customValue>
+    <customValue>
+        <fullName>Cost Recovery First Letter</fullName>
+        <default>false</default>
+        <label>Cost Recovery First Letter</label>
+    </customValue>
+    <customValue>
+        <fullName>Cost Recovery Reminder Letter</fullName>
+        <default>false</default>
+        <label>Cost Recovery Reminder Letter</label>
+    </customValue>
+    <customValue>
+        <fullName>Costs Collated</fullName>
+        <default>false</default>
+        <label>Costs Collated</label>
+    </customValue>
+    <customValue>
+        <fullName>Credit Safe Check</fullName>
+        <default>false</default>
+        <label>Credit Safe Check</label>
+    </customValue>
+    <customValue>
+        <fullName>Detailed Designs</fullName>
+        <default>false</default>
+        <label>Detailed Designs</label>
+    </customValue>
+    <customValue>
+        <fullName>Enforcement</fullName>
+        <default>false</default>
+        <label>Enforcement</label>
+    </customValue>
+    <customValue>
+        <fullName>Enforcement Panel</fullName>
+        <default>false</default>
+        <label>Enforcement Panel</label>
+    </customValue>
+    <customValue>
+        <fullName>Evidence Pack Created</fullName>
+        <default>false</default>
+        <label>Evidence Pack Created</label>
+    </customValue>
+    <customValue>
+        <fullName>Final Letter No Requirement</fullName>
+        <default>false</default>
+        <label>Final Letter No Requirement</label>
+    </customValue>
+    <customValue>
+        <fullName>Final Notice</fullName>
+        <default>false</default>
+        <label>Final Notice</label>
+    </customValue>
+    <customValue>
+        <fullName>First Letter</fullName>
+        <default>false</default>
+        <label>First Letter</label>
+    </customValue>
+    <customValue>
+        <fullName>First Letter- Trap Installed and Maintained</fullName>
+        <default>false</default>
+        <label>First Letter- Trap Installed and Maintained</label>
+    </customValue>
+    <customValue>
+        <fullName>Further Information Required</fullName>
+        <default>false</default>
+        <label>Further Information Required</label>
+    </customValue>
+    <customValue>
+        <fullName>Grease Trap Approval Without Plans</fullName>
+        <default>false</default>
+        <label>Grease Trap Approval Without Plans</label>
+    </customValue>
+    <customValue>
+        <fullName>Grease Trap Installation Approval</fullName>
+        <default>false</default>
+        <label>Grease Trap Installation Approval</label>
+    </customValue>
+    <customValue>
+        <fullName>Grease Trap Installation Approval Without Plans</fullName>
+        <default>false</default>
+        <label>Grease Trap Installation Approval Without Plans</label>
+    </customValue>
+    <customValue>
+        <fullName>Grease Trap Installation Reminder</fullName>
+        <default>false</default>
+        <label>Grease Trap Installation Reminder</label>
+    </customValue>
+    <customValue>
+        <fullName>Grease Trap Plan Approval</fullName>
+        <default>false</default>
+        <label>Grease Trap Plan Approval</label>
+    </customValue>
+    <customValue>
+        <fullName>Grease Trap Plan Approval Letter</fullName>
+        <default>false</default>
+        <label>Grease Trap Plan Approval Letter</label>
+    </customValue>
+    <customValue>
+        <fullName>Grease Trap Plan Rejection</fullName>
+        <default>false</default>
+        <label>Grease Trap Plan Rejection</label>
+    </customValue>
+    <customValue>
+        <fullName>Grease Trap Plans Received</fullName>
+        <default>false</default>
+        <label>Grease Trap Plans Received</label>
+    </customValue>
+    <customValue>
+        <fullName>Ground Truthing</fullName>
+        <default>false</default>
+        <label>Ground Truthing</label>
+    </customValue>
+    <customValue>
+        <fullName>Incoming Call Contractor</fullName>
+        <default>false</default>
+        <label>Incoming Call Contractor</label>
+    </customValue>
+    <customValue>
+        <fullName>Incoming Call NHH</fullName>
+        <default>false</default>
+        <label>Incoming Call NHH</label>
+    </customValue>
+    <customValue>
+        <fullName>Incoming Call STW</fullName>
+        <default>false</default>
+        <label>Incoming Call STW</label>
+    </customValue>
+    <customValue>
+        <fullName>Incoming Contractor</fullName>
+        <default>false</default>
+        <label>Incoming Contractor</label>
+    </customValue>
+    <customValue>
+        <fullName>Incoming E-mail</fullName>
+        <default>false</default>
+        <label>Incoming E-mail</label>
+    </customValue>
+    <customValue>
+        <fullName>Incoming NHH</fullName>
+        <default>false</default>
+        <label>Incoming NHH</label>
+    </customValue>
+    <customValue>
+        <fullName>Incoming Phone</fullName>
+        <default>false</default>
+        <label>Incoming Phone</label>
+    </customValue>
+    <customValue>
+        <fullName>Incoming SMS</fullName>
+        <default>false</default>
+        <label>Incoming SMS</label>
+    </customValue>
+    <customValue>
+        <fullName>Initial Inspection</fullName>
+        <default>false</default>
+        <label>Initial Inspection</label>
+    </customValue>
+    <customValue>
+        <fullName>Initial Inspection Attempt 1</fullName>
+        <default>false</default>
+        <label>Initial Inspection Attempt 1</label>
+    </customValue>
+    <customValue>
+        <fullName>Initial Inspection Attempt 2</fullName>
+        <default>false</default>
+        <label>Initial Inspection Attempt 2</label>
+    </customValue>
+    <customValue>
+        <fullName>Initial Inspection No Requirement</fullName>
+        <default>false</default>
+        <label>Initial Inspection No Requirement</label>
+    </customValue>
+    <customValue>
+        <fullName>Initial Letter No Requirement</fullName>
+        <default>false</default>
+        <label>Initial Letter No Requirement</label>
+    </customValue>
+    <customValue>
+        <fullName>Intention to Recharge Letter</fullName>
+        <default>false</default>
+        <label>Intention to Recharge Letter</label>
+    </customValue>
+    <customValue>
+        <fullName>Introduction Letter</fullName>
+        <default>false</default>
+        <label>Introduction Letter</label>
+    </customValue>
+    <customValue>
+        <fullName>Invoice Cancelled</fullName>
+        <default>false</default>
+        <label>Invoice Cancelled</label>
+    </customValue>
+    <customValue>
+        <fullName>Invoice Paid in Full</fullName>
+        <default>false</default>
+        <label>Invoice Paid in Full</label>
+    </customValue>
+    <customValue>
+        <fullName>Invoice Payment Made</fullName>
+        <default>false</default>
+        <label>Invoice Payment Made</label>
+    </customValue>
+    <customValue>
+        <fullName>Invoice Verified</fullName>
+        <default>false</default>
+        <label>Invoice Verified</label>
+    </customValue>
+    <customValue>
+        <fullName>LBA Letter</fullName>
+        <default>false</default>
+        <label>LBA Letter</label>
+    </customValue>
+    <customValue>
+        <fullName>Legal Referral</fullName>
+        <default>false</default>
+        <label>Legal Referral</label>
+    </customValue>
+    <customValue>
+        <fullName>Meeting Contractor</fullName>
+        <default>false</default>
+        <label>Meeting Contractor</label>
+    </customValue>
+    <customValue>
+        <fullName>Meeting NHH</fullName>
+        <default>false</default>
+        <label>Meeting NHH</label>
+    </customValue>
+    <customValue>
+        <fullName>Meeting STW</fullName>
+        <default>false</default>
+        <label>Meeting STW</label>
+    </customValue>
+    <customValue>
+        <fullName>Monitoring Inspection</fullName>
+        <default>false</default>
+        <label>Monitoring Inspection</label>
+    </customValue>
+    <customValue>
+        <fullName>Monitoring Letter</fullName>
+        <default>false</default>
+        <label>Monitoring Letter</label>
+    </customValue>
+    <customValue>
+        <fullName>Monitoring Service</fullName>
+        <default>false</default>
+        <label>Monitoring Service</label>
+    </customValue>
+    <customValue>
+        <fullName>NHH Not Viable</fullName>
+        <default>false</default>
+        <label>NHH Not Viable</label>
+    </customValue>
+    <customValue>
+        <fullName>NHH Withdrawal</fullName>
+        <default>false</default>
+        <label>NHH Withdrawal</label>
+    </customValue>
+    <customValue>
+        <fullName>-- None --</fullName>
+        <default>false</default>
+        <label>-- None --</label>
+    </customValue>
+    <customValue>
+        <fullName>No Requirement Inspection</fullName>
+        <default>false</default>
+        <label>No Requirement Inspection</label>
+    </customValue>
+    <customValue>
+        <fullName>No Requirement Letter</fullName>
+        <default>false</default>
+        <label>No Requirement Letter</label>
+    </customValue>
+    <customValue>
+        <fullName>Notice of Compliance</fullName>
+        <default>false</default>
+        <label>Notice of Compliance</label>
+    </customValue>
+    <customValue>
+        <fullName>Notice of Dosing</fullName>
+        <default>false</default>
+        <label>Notice of Dosing</label>
+    </customValue>
+    <customValue>
+        <fullName>Notice of Undersized</fullName>
+        <default>false</default>
+        <label>Notice of Undersized</label>
+    </customValue>
+    <customValue>
+        <fullName>Outgoing Call Contractor</fullName>
+        <default>false</default>
+        <label>Outgoing Call Contractor</label>
+    </customValue>
+    <customValue>
+        <fullName>Outgoing Call NHH</fullName>
+        <default>false</default>
+        <label>Outgoing Call NHH</label>
+    </customValue>
+    <customValue>
+        <fullName>Outgoing Call STW</fullName>
+        <default>false</default>
+        <label>Outgoing Call STW</label>
+    </customValue>
+    <customValue>
+        <fullName>Outgoing Contractor</fullName>
+        <default>false</default>
+        <label>Outgoing Contractor</label>
+    </customValue>
+    <customValue>
+        <fullName>Outgoing E-mail</fullName>
+        <default>false</default>
+        <label>Outgoing E-mail</label>
+    </customValue>
+    <customValue>
+        <fullName>Outgoing NHH</fullName>
+        <default>false</default>
+        <label>Outgoing NHH</label>
+    </customValue>
+    <customValue>
+        <fullName>Outgoing Phone</fullName>
+        <default>false</default>
+        <label>Outgoing Phone</label>
+    </customValue>
+    <customValue>
+        <fullName>Outgoing SMS</fullName>
+        <default>false</default>
+        <label>Outgoing SMS</label>
+    </customValue>
+    <customValue>
+        <fullName>Outline Designs</fullName>
+        <default>false</default>
+        <label>Outline Designs</label>
+    </customValue>
+    <customValue>
+        <fullName>Outline Designs Received</fullName>
+        <default>false</default>
+        <label>Outline Designs Received</label>
+    </customValue>
+    <customValue>
+        <fullName>Payment Plan Final Reminder Letter</fullName>
+        <default>false</default>
+        <label>Payment Plan Final Reminder Letter</label>
+    </customValue>
+    <customValue>
+        <fullName>Payment Plan First Letter</fullName>
+        <default>false</default>
+        <label>Payment Plan First Letter</label>
+    </customValue>
+    <customValue>
+        <fullName>Payment Plan Reminder Letter</fullName>
+        <default>false</default>
+        <label>Payment Plan Reminder Letter</label>
+    </customValue>
+    <customValue>
+        <fullName>Permitted</fullName>
+        <default>false</default>
+        <label>Permitted</label>
+    </customValue>
+    <customValue>
+        <fullName>Post Recharge First Letter</fullName>
+        <default>false</default>
+        <label>Post Recharge First Letter</label>
+    </customValue>
+    <customValue>
+        <fullName>Post Recharge Visit</fullName>
+        <default>false</default>
+        <label>Post Recharge Visit</label>
+    </customValue>
+    <customValue>
+        <fullName>Process Contact 1</fullName>
+        <default>false</default>
+        <label>Process Contact 1</label>
+    </customValue>
+    <customValue>
+        <fullName>Process Contact 2</fullName>
+        <default>false</default>
+        <label>Process Contact 2</label>
+    </customValue>
+    <customValue>
+        <fullName>Process Contact 3</fullName>
+        <default>false</default>
+        <label>Process Contact 3</label>
+    </customValue>
+    <customValue>
+        <fullName>Prosecution Referral</fullName>
+        <default>false</default>
+        <label>Prosecution Referral</label>
+    </customValue>
+    <customValue>
+        <fullName>Recharge Contact 1</fullName>
+        <default>false</default>
+        <label>Recharge Contact 1</label>
+    </customValue>
+    <customValue>
+        <fullName>Recharge Contact 2</fullName>
+        <default>false</default>
+        <label>Recharge Contact 2</label>
+    </customValue>
+    <customValue>
+        <fullName>Recharge Contact 3</fullName>
+        <default>false</default>
+        <label>Recharge Contact 3</label>
+    </customValue>
+    <customValue>
+        <fullName>Recharge Not Viable</fullName>
+        <default>false</default>
+        <label>Recharge Not Viable</label>
+    </customValue>
+    <customValue>
+        <fullName>Refusal of Entry Letter</fullName>
+        <default>false</default>
+        <label>Refusal of Entry Letter</label>
+    </customValue>
+    <customValue>
+        <fullName>Reminder Letter</fullName>
+        <default>false</default>
+        <label>Reminder Letter</label>
+    </customValue>
+    <customValue>
+        <fullName>Reminder Letter No Requirement</fullName>
+        <default>false</default>
+        <label>Reminder Letter No Requirement</label>
+    </customValue>
+    <customValue>
+        <fullName>Repeat Incident Identified</fullName>
+        <default>false</default>
+        <label>Repeat Incident Identified</label>
+    </customValue>
+    <customValue>
+        <fullName>Request Received</fullName>
+        <default>false</default>
+        <label>Request Received</label>
+    </customValue>
+    <customValue>
+        <fullName>Retailer Notified</fullName>
+        <default>false</default>
+        <label>Retailer Notified</label>
+    </customValue>
+    <customValue>
+        <fullName>Review</fullName>
+        <default>false</default>
+        <label>Review</label>
+    </customValue>
+    <customValue>
+        <fullName>Review meeting</fullName>
+        <default>false</default>
+        <label>Review meeting</label>
+    </customValue>
+    <customValue>
+        <fullName>Risk Register</fullName>
+        <default>false</default>
+        <label>Risk Register</label>
+    </customValue>
+    <customValue>
+        <fullName>Sizing Verification Letter</fullName>
+        <default>false</default>
+        <label>Sizing Verification Letter</label>
+    </customValue>
+    <customValue>
+        <fullName>Topography</fullName>
+        <default>false</default>
+        <label>Topography</label>
+    </customValue>
+    <description>Picklist Used on Activities (Tasks)</description>
+    <masterLabel>Engagement Type</masterLabel>
+    <sorted>true</sorted>
+</GlobalValueSet>

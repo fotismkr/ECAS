@@ -1,0 +1,657 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Translations xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customApplications>
+        <label><!-- Lead Generation --></label>
+        <name>Lead_Generation</name>
+    </customApplications>
+    <customApplications>
+        <label><!-- Relationship Management --></label>
+        <name>Relationship_Management</name>
+    </customApplications>
+    <customApplications>
+        <label><!-- Sales Leadership --></label>
+        <name>Sales_Leadership</name>
+    </customApplications>
+    <customApplications>
+        <label><!-- Sales Operations --></label>
+        <name>Sales_Operations</name>
+    </customApplications>
+    <flowDefinitions>
+        <flows/>
+        <fullName>CLUSTER_Counts_for_Domestic_Misuse_Engagement</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>CLUSTER_Set_Client_Field_when_Client_Picklist_is_selected</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>COMPLAINT_HISTORY_Update_Date_Field</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>COMPLAINT_HISTORY_Update_Task_Complaint_Status_After_Complaint_Completed</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>COMPLAINT_HISTORY_Update_the_Task_s_Complaint_Status_to_Resolved</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>CONTACT_Set_Client_and_Cluster_from_FSE_Field</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>COST_RECOVERY_CREATE_Set_Payment_Due_from_Payment_Terms</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>COST_RECOVERY_REVENUE_Set_Client_and_Cluster</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>COST_RECOVERY_Set_Client_and_Cluster_from_FSE_Field</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>Complaint_History_Set_Client_and_Cluster_from_FSE</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>DOMESTIC_STREET_Set_Client_from_Cluster_Field</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>EVENT_Set_Client_and_Cluster_from_FSE_Field</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>FSE_Engagement_Status_changes_update_FSE_Fields</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>FSE_Grease_Trap_Installation_Date</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>FSE_Number_of_Open_Invoices_Record_Trigger</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>FSE_Set_Client_from_FSE_s_Cluster_Client</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>FSE_Takes_the_formula_from_FSE_ID_New_c_to_put_it_into_FSE_ID</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>FSE_Update_Primary_Contact_Phone</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>FSE_Volume_of_FOG_Yearly_Calculation</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>FSE_When_Risk_Register_Status_is_updated_Clear_Estimate_Recharge_Value</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>GT_Installation_Set_Client_and_Cluster_from_FSE_Field</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>MITIGATION_Set_Client_and_Cluster_from_FSE_Field</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>PROPERTY_Set_Client_and_Cluster_from_Domestic_Street_Field</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>PROPERTY_Set_Date_of_Literature_Drop</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>REPEAT_INCIDENT_Set_Client_from_Cluster</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>SURVEY_Set_Client_and_Cluster_from_FSE_Field</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>TASK_Complaint_Received_Complaint_History_Creation</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>TASK_Due_Date_is_Current_Date_Status_is_Completed</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>TASK_EstimatedDailyCovers_EstimatedRechargeValue</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>TASK_Invoice_Status</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>TASK_Set_Client_and_Cluster_from_FSE_Field</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>TASK_Set_FSE_Fields_when_FSE_Engagement_status_is_in_Risk_Register</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>TASK_Set_task_Comment_based_on_EngagementType</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>TASK_Sets_FSE_Engagement_Status_if_FSE_is_not_Risk_Register</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>TASK_TEMPLATE_ONLY</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>Task_Date_of_Request_Received_Date_of_Initial_Inspection</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>Update_FSE_Date</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>Update_Task_Name_to_Engagement_Type</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>VENTILATIONS_Set_Client_and_Cluster_from_FSE_Field</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows/>
+        <fullName>WASTE_OILS_Set_Client_and_Cluster_from_FSE_Field</fullName>
+    </flowDefinitions>
+    <quickActions>
+        <label><!-- Follow Up --></label>
+        <name>Follow_Up</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- LogACall --></label>
+        <name>LogACall</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewAccount --></label>
+        <name>NewAccount</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewCase --></label>
+        <name>NewCase</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewContact --></label>
+        <name>NewContact</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewEvent --></label>
+        <name>NewEvent</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewGroup --></label>
+        <name>NewGroup</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewLead --></label>
+        <name>NewLead</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewOpportunity --></label>
+        <name>NewOpportunity</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewTask --></label>
+        <name>NewTask</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- SendEmail --></label>
+        <name>SendEmail</name>
+    </quickActions>
+    <reportTypes>
+        <description><!-- Activities With Clusters Custom 2 --></description>
+        <label><!-- Activities With Clusters Custom 2 --></label>
+        <name>Activities_With_Clusters_Custom_2</name>
+        <sections>
+            <label><!-- Activities --></label>
+            <name>Activities</name>
+        </sections>
+        <sections>
+            <label><!-- Clusters --></label>
+            <name>Clusters</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Activities with Cluster and FSE Custom --></description>
+        <label><!-- Activities with Cluster and FSE Custom --></label>
+        <name>Activities_with_Cluster_and_FSE_Custom</name>
+        <sections>
+            <label><!-- Activities --></label>
+            <name>Activities</name>
+        </sections>
+        <sections>
+            <label><!-- Clusters --></label>
+            <name>Clusters</name>
+        </sections>
+        <sections>
+            <label><!-- FSE --></label>
+            <name>FSE</name>
+        </sections>
+        <sections>
+            <label><!-- FSEs --></label>
+            <name>FSEs</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Activities with or without Cluster and FSE Custom --></description>
+        <label><!-- Activities with or without Cluster and FSE Custom --></label>
+        <name>Activities_with_or_without_Cluster_and_FSE_Custom</name>
+        <sections>
+            <label><!-- Activities --></label>
+            <name>Activities</name>
+        </sections>
+        <sections>
+            <label><!-- Clusters --></label>
+            <name>Clusters</name>
+        </sections>
+        <sections>
+            <label><!-- FSE --></label>
+            <name>FSE</name>
+        </sections>
+        <sections>
+            <label><!-- FSEs --></label>
+            <name>FSEs</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Clients with Clusters with Complaint Histories --></description>
+        <label><!-- Clients with Clusters with Complaint Histories --></label>
+        <name>Clients_with_Clusters_with_Complaint_Histories</name>
+        <sections>
+            <label><!-- Accounts --></label>
+            <name>Accounts</name>
+        </sections>
+        <sections>
+            <label><!-- Clusters --></label>
+            <name>Clusters</name>
+        </sections>
+        <sections>
+            <label><!-- Complaint History --></label>
+            <name>Complaint History</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Clients with Clusters with FSEs --></description>
+        <label><!-- Clients with Clusters with FSEs --></label>
+        <name>Clients_with_Clusters_with_FSEs</name>
+        <sections>
+            <label><!-- Accounts --></label>
+            <name>Accounts</name>
+        </sections>
+        <sections>
+            <label><!-- Clusters --></label>
+            <name>Clusters</name>
+        </sections>
+        <sections>
+            <label><!-- FSE --></label>
+            <name>FSE</name>
+        </sections>
+        <sections>
+            <label><!-- FSEs --></label>
+            <name>FSEs</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Clients with Clusters with FSEs with Complaint His --></description>
+        <label><!-- Clients with Clusters with FSEs with Complaint His --></label>
+        <name>Clients_with_Clusters_with_FSEs_with_Complaint_His</name>
+        <sections>
+            <label><!-- Accounts --></label>
+            <name>Accounts</name>
+        </sections>
+        <sections>
+            <label><!-- Clusters --></label>
+            <name>Clusters</name>
+        </sections>
+        <sections>
+            <label><!-- Complaint History --></label>
+            <name>Complaint History</name>
+        </sections>
+        <sections>
+            <label><!-- FSE --></label>
+            <name>FSE</name>
+        </sections>
+        <sections>
+            <label><!-- FSEs --></label>
+            <name>FSEs</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Clusters with FSE, Cost Recovery and Cost Rec Rev --></description>
+        <label><!-- Clusters with FSE, Cost Recovery and Cost Rec Rev --></label>
+        <name>Clusters_with_FSE_Cost_Recovery_and_Cost_Rec_Rev</name>
+        <sections>
+            <label><!-- Clusters --></label>
+            <name>Clusters</name>
+        </sections>
+        <sections>
+            <label><!-- Cost Recovery --></label>
+            <name>Cost Recovery</name>
+        </sections>
+        <sections>
+            <label><!-- Cost Recovery Revenues --></label>
+            <name>Cost Recovery Revenues</name>
+        </sections>
+        <sections>
+            <label><!-- FSE --></label>
+            <name>FSE</name>
+        </sections>
+        <sections>
+            <label><!-- FSEs --></label>
+            <name>FSEs</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Clusters with FSE, Cost Recovery and Cost Rec Rev2 --></description>
+        <label><!-- Clusters with FSE, Cost Recovery and Cost Rec Rev2 --></label>
+        <name>Clusters_with_FSE_Cost_Recovery_and_Cost_Rec_Rev2</name>
+        <sections>
+            <label><!-- Clusters --></label>
+            <name>Clusters</name>
+        </sections>
+        <sections>
+            <label><!-- Cost Recovery --></label>
+            <name>Cost Recovery</name>
+        </sections>
+        <sections>
+            <label><!-- Cost Recovery Revenues --></label>
+            <name>Cost Recovery Revenues</name>
+        </sections>
+        <sections>
+            <label><!-- FSE --></label>
+            <name>FSE</name>
+        </sections>
+        <sections>
+            <label><!-- FSEs --></label>
+            <name>FSEs</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Clusters with FSE with Complaint History --></description>
+        <label><!-- Clusters with FSE with Complaint History --></label>
+        <name>Clusters_with_FSE_with_Complaint_History</name>
+        <sections>
+            <label><!-- Clusters --></label>
+            <name>Clusters</name>
+        </sections>
+        <sections>
+            <label><!-- Complaint History --></label>
+            <name>Complaint History</name>
+        </sections>
+        <sections>
+            <label><!-- FSE --></label>
+            <name>FSE</name>
+        </sections>
+        <sections>
+            <label><!-- FSEs --></label>
+            <name>FSEs</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Clusters with FSEs with Engagement History --></description>
+        <label><!-- Clusters with FSEs with Engagement History --></label>
+        <name>Clusters_with_FSEs_with_Engagement_History</name>
+        <sections>
+            <label><!-- Clusters --></label>
+            <name>Clusters</name>
+        </sections>
+        <sections>
+            <label><!-- Engagement History --></label>
+            <name>Engagement History</name>
+        </sections>
+        <sections>
+            <label><!-- FSE --></label>
+            <name>FSE</name>
+        </sections>
+        <sections>
+            <label><!-- FSEs --></label>
+            <name>FSEs</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Cost Recovery with or without Cost Recovery Revenu --></description>
+        <label><!-- Cost Recovery with or without Cost Recovery Revenu --></label>
+        <name>Cost_Recovery_with_or_without_Cost_Recovery_Revenu</name>
+        <sections>
+            <label><!-- Cost Recovery --></label>
+            <name>Cost Recovery</name>
+        </sections>
+        <sections>
+            <label><!-- Cost Recovery Revenues --></label>
+            <name>Cost Recovery Revenues</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- FSE&apos;s with GT Installations and Activites --></description>
+        <label><!-- FSE&apos;s with GT Installations and Activites --></label>
+        <name>FSE_s_with_GT_Installations_and_Activites</name>
+        <sections>
+            <label><!-- Activities --></label>
+            <name>Activities</name>
+        </sections>
+        <sections>
+            <label><!-- FSEs --></label>
+            <name>FSEs</name>
+        </sections>
+        <sections>
+            <label><!-- GT Installations --></label>
+            <name>GT Installations</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- FSE&apos;s with Tasks and Complaints --></description>
+        <label><!-- FSE&apos;s with Tasks and Complaints --></label>
+        <name>FSE_s_with_Tasks_and_Complaints</name>
+        <sections>
+            <label><!-- Activities --></label>
+            <name>Activities</name>
+        </sections>
+        <sections>
+            <label><!-- Complaint History --></label>
+            <name>Complaint History</name>
+        </sections>
+        <sections>
+            <label><!-- FSEs --></label>
+            <name>FSEs</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- FSE&apos;s with or without Activities --></description>
+        <label><!-- FSE&apos;s with or without Activities --></label>
+        <name>FSE_s_with_or_without_Activities</name>
+        <sections>
+            <label><!-- Activities --></label>
+            <name>Activities</name>
+        </sections>
+        <sections>
+            <label><!-- FSEs --></label>
+            <name>FSEs</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- FSE&apos;s with or without GT Installations --></description>
+        <label><!-- FSE&apos;s with or without GT Installations --></label>
+        <name>FSE_s_with_or_without_GT_Installations</name>
+        <sections>
+            <label><!-- FSEs --></label>
+            <name>FSEs</name>
+        </sections>
+        <sections>
+            <label><!-- GT Installations --></label>
+            <name>GT Installations</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- FSEs with Events --></description>
+        <label><!-- FSEs with Events --></label>
+        <name>FSEs_with_Events</name>
+        <sections>
+            <label><!-- Activities --></label>
+            <name>Activities</name>
+        </sections>
+        <sections>
+            <label><!-- FSEs --></label>
+            <name>FSEs</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- FSEs with Historical Trending --></description>
+        <label><!-- FSEs with Historical Trending --></label>
+        <name>FSEs_with_Historical_Trending</name>
+        <sections>
+            <label><!-- FSE (Historical) --></label>
+            <name>FSE (Historical)</name>
+        </sections>
+        <sections>
+            <label><!-- FSEs --></label>
+            <name>FSEs</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- GT Installations with Cluster and FSE Custom --></description>
+        <label><!-- GT Installations with Cluster and FSE Custom --></label>
+        <name>GT_Installations_with_Cluster_and_FSE_Custom</name>
+        <sections>
+            <label><!-- Clusters --></label>
+            <name>Clusters</name>
+        </sections>
+        <sections>
+            <label><!-- FSE --></label>
+            <name>FSE</name>
+        </sections>
+        <sections>
+            <label><!-- FSEs --></label>
+            <name>FSEs</name>
+        </sections>
+        <sections>
+            <label><!-- GT Installations --></label>
+            <name>GT Installations</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Report types --></description>
+        <label><!-- Report types --></label>
+        <name>Report_types</name>
+        <sections>
+            <label><!-- Report Feed --></label>
+            <name>Report Feed</name>
+        </sections>
+        <sections>
+            <label><!-- Reports --></label>
+            <name>Reports</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Orchestration Run Logs Spring &apos;24 --></description>
+        <label><!-- Orchestration Run Logs Spring &apos;24 --></label>
+        <name>flow_orchestration_log_ootb_crt_two_four_eight</name>
+        <sections>
+            <label><!-- Αρχεία καταγραφής εκτέλεσης συντονισμού --></label>
+            <name>Αρχεία καταγραφής εκτέλεσης συντονισμού</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Orchestration Runs Spring &apos;24 --></description>
+        <label><!-- Orchestration Runs Spring &apos;24 --></label>
+        <name>flow_orchestration_run_ootb_crt_two_four_eight</name>
+        <sections>
+            <label><!-- Εκτελέσεις συντονισμού --></label>
+            <name>Εκτελέσεις συντονισμού</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Orchestration Stage Runs Spring &apos;24 --></description>
+        <label><!-- Orchestration Stage Runs Spring &apos;24 --></label>
+        <name>flow_orchestration_stage_run_ootb_crt_two_four_eight</name>
+        <sections>
+            <label><!-- Εκτελέσεις σταδίων συντονισμού --></label>
+            <name>Εκτελέσεις σταδίων συντονισμού</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Orchestration Step Runs Spring &apos;24 --></description>
+        <label><!-- Orchestration Step Runs Spring &apos;24 --></label>
+        <name>flow_orchestration_step_run_ootb_crt_two_four_eight</name>
+        <sections>
+            <label><!-- Εκτελέσεις βημάτων συντονισμού --></label>
+            <name>Εκτελέσεις βημάτων συντονισμού</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Orchestration Work Items Spring &apos;24 --></description>
+        <label><!-- Orchestration Work Items Spring &apos;24 --></label>
+        <name>flow_orchestration_work_item_ootb_crt_two_four_eight</name>
+        <sections>
+            <columns>
+                <label><!-- Orchestration Step Run: Label --></label>
+                <name>Orchestration Step Run: Label</name>
+            </columns>
+            <columns>
+                <label><!-- Orchestration Step Run: Name --></label>
+                <name>Orchestration Step Run: Name</name>
+            </columns>
+            <columns>
+                <label><!-- Orchestration Step Run: Status --></label>
+                <name>Orchestration Step Run: Status</name>
+            </columns>
+            <label><!-- Εκτελέσεις βημάτων συντονισμού --></label>
+            <name>Εκτελέσεις βημάτων συντονισμού</name>
+        </sections>
+        <sections>
+            <columns>
+                <label><!-- Assigned Group or Queue --></label>
+                <name>Assigned Group or Queue</name>
+            </columns>
+            <columns>
+                <label><!-- Assigned User --></label>
+                <name>Assigned User</name>
+            </columns>
+            <label><!-- Στοιχεία εργασίας συντονισμού --></label>
+            <name>Στοιχεία εργασίας συντονισμού</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- FSE&apos;s Only --></description>
+        <label><!-- FSE&apos;s Only --></label>
+        <name>reportType_FSE_Only</name>
+        <sections>
+            <label><!-- FSEs --></label>
+            <name>FSEs</name>
+        </sections>
+    </reportTypes>
+    <reportTypes>
+        <description><!-- Screen Flows --></description>
+        <label><!-- Screen Flows --></label>
+        <name>screen_flows_prebuilt_crt</name>
+        <sections>
+            <label><!-- Flow Interview Log Entries --></label>
+            <name>Flow Interview Log Entries</name>
+        </sections>
+        <sections>
+            <label><!-- Flow Interview Logs --></label>
+            <name>Flow Interview Logs</name>
+        </sections>
+    </reportTypes>
+</Translations>

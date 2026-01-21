@@ -1,0 +1,802 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>58.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <description>Depending on the engagement type</description>
+        <name>Engagement_Type_Decision</name>
+        <label>Engagement Type Decision</label>
+        <locationX>176</locationX>
+        <locationY>287</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Added_to_Risk_Register</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Added to Risk Register</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Added to Risk Register</label>
+        </rules>
+        <rules>
+            <name>Attempted_Monitoring_Inspection</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Attempted Monitoring Inspection</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Attempted Monitoring Inspection</label>
+        </rules>
+        <rules>
+            <name>Case_Suspended</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Case Suspended</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Case Suspended</label>
+        </rules>
+        <rules>
+            <name>Ceased_Trading</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Ceased Trading</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Ceased Trading</label>
+        </rules>
+        <rules>
+            <name>Client_Closed</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Client Closed</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Client Closed</label>
+        </rules>
+        <rules>
+            <name>Client_Meeting</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Client Meeting</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Client Meeting</label>
+        </rules>
+        <rules>
+            <name>Closing_Letter</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Closing Letter</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Closing Letter</label>
+        </rules>
+        <rules>
+            <name>Collating_Prosecution</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Collating Prosecution</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Collating Prosecution</label>
+        </rules>
+        <rules>
+            <name>Complaint_Received</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Complaint Received</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Complaint Received</label>
+        </rules>
+        <rules>
+            <name>Compliance_Support_Letter</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Compliance Support Letter</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Compliance Support Letter</label>
+        </rules>
+        <rules>
+            <name>Compliance_Support_Meeting</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Compliance Support Meeting</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Compliance Support Meeting</label>
+        </rules>
+        <rules>
+            <name>Cost_Recovery_Final_Debt_Referral_Notice</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Cost Recovery Final Debt Referral Notice</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Cost Recovery Final Debt Referral Notice</label>
+        </rules>
+        <rules>
+            <name>Cost_Recovery_Final_Notice</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Cost Recovery Final Notice</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Cost Recovery Final Notice</label>
+        </rules>
+        <rules>
+            <name>Cost_Recovery_First_Letter</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Cost Recovery First Letter</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Cost Recovery First Letter</label>
+        </rules>
+        <rules>
+            <name>Cost_Recovery_Reminder_Letter</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Cost Recovery Reminder Letter</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Cost Recovery Reminder Letter</label>
+        </rules>
+        <rules>
+            <name>Costs_Collated</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Costs Collated</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Costs Collated</label>
+        </rules>
+        <rules>
+            <name>Enforcement_Panel</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Enforcement Panel</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Enforcement Panel</label>
+        </rules>
+        <rules>
+            <name>Evidence_Pack_Created</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Evidence Pack Created</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Evidence Pack Created</label>
+        </rules>
+        <rules>
+            <name>Final_Notice</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Final Notice</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Final Notice</label>
+        </rules>
+        <rules>
+            <name>First_Letter</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>First Letter</stringValue>
+                </rightValue>
+            </conditions>
+            <label>First Letter</label>
+        </rules>
+        <rules>
+            <name>Further_Information_Required</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Further Information Required</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Further Information Required</label>
+        </rules>
+        <rules>
+            <name>Grease_Trap_Installation_Approval</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Grease Trap Installation Approval</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Grease Trap Installation Approval</label>
+        </rules>
+        <rules>
+            <name>Grease_Trap_Installation_Reminder</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Grease Trap Installation Reminder</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Grease Trap Installation Reminder</label>
+        </rules>
+        <rules>
+            <name>Grease_Trap_Plan_Approval_Letter</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Grease Trap Plan Approval Letter</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Grease Trap Plan Approval Letter</label>
+        </rules>
+        <rules>
+            <name>Grease_Trap_Plan_Rejection</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Grease Trap Plan Rejection</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Grease Trap Plan Rejection</label>
+        </rules>
+        <rules>
+            <name>Grease_Trap_Plans_Received</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Grease Trap Plans Received</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Grease Trap Plans Received</label>
+        </rules>
+        <rules>
+            <name>Incoming_E_mail</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Incoming E-mail</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Incoming E-mail</label>
+        </rules>
+        <rules>
+            <name>Incoming_Phone</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Incoming Phone</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Incoming Phone</label>
+        </rules>
+        <rules>
+            <name>Initial_Inspection</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Initial Inspection</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Initial Inspection</label>
+        </rules>
+        <rules>
+            <name>Initial_Inspection_Attempt_1</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Initial Inspection Attempt 1</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Initial Inspection Attempt 1</label>
+        </rules>
+        <rules>
+            <name>Initial_Inspection_Attempt_2</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Initial Inspection Attempt 2</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Initial Inspection Attempt 2</label>
+        </rules>
+        <rules>
+            <name>Intention_to_Recharge_Letter</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Intention to Recharge Letter</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Intention to Recharge Letter</label>
+        </rules>
+        <rules>
+            <name>Introduction_Letter</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Introduction Letter</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Introduction Letter</label>
+        </rules>
+        <rules>
+            <name>Invoice_Cancelled</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Invoice Cancelled</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Invoice Cancelled</label>
+        </rules>
+        <rules>
+            <name>Invoice_Paid_in_Full</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Invoice Paid in Full</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Invoice Paid in Full</label>
+        </rules>
+        <rules>
+            <name>Invoice_Payment_Made</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Invoice Payment Made</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Invoice Payment Made</label>
+        </rules>
+        <rules>
+            <name>Invoice_Verified</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Invoice Verified</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Invoice Verified</label>
+        </rules>
+        <rules>
+            <name>Legal_Referral</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Legal Referral</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Legal Referral</label>
+        </rules>
+        <rules>
+            <name>Monitoring_Inspection</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Monitoring Inspection</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Monitoring Inspection</label>
+        </rules>
+        <rules>
+            <name>Monitoring_Letter</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Monitoring Letter</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Monitoring Letter</label>
+        </rules>
+        <rules>
+            <name>No_Requirement_Inspection</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>No Requirement Inspection</stringValue>
+                </rightValue>
+            </conditions>
+            <label>No Requirement Inspection</label>
+        </rules>
+        <rules>
+            <name>No_Requirement_Letter</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>No Requirement Letter</stringValue>
+                </rightValue>
+            </conditions>
+            <label>No Requirement Letter</label>
+        </rules>
+        <rules>
+            <name>Notice_of_Compliance</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Notice of Compliance</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Notice of Compliance</label>
+        </rules>
+        <rules>
+            <name>Notice_of_Dosing</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Notice of Dosing</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Notice of Dosing</label>
+        </rules>
+        <rules>
+            <name>Notice_of_Undersized</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Notice of Undersized</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Notice of Undersized</label>
+        </rules>
+        <rules>
+            <name>Outgoing_E_mail</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Outgoing E-mail</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Outgoing E-mail</label>
+        </rules>
+        <rules>
+            <name>Outgoing_Phone</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Outgoing Phone</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Outgoing Phone</label>
+        </rules>
+        <rules>
+            <name>Payment_Plan_Final_Reminder_Letter</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Payment Plan Final Reminder Letter</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Payment Plan Final Reminder Letter</label>
+        </rules>
+        <rules>
+            <name>Payment_Plan_First_Letter</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Payment Plan First Letter</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Payment Plan First Letter</label>
+        </rules>
+        <rules>
+            <name>Payment_Plan_Reminder_Letter</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Payment Plan Reminder Letter</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Payment Plan Reminder Letter</label>
+        </rules>
+        <rules>
+            <name>Post_Recharge_First_Letter</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Post Recharge First Letter</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Post Recharge First Letter</label>
+        </rules>
+        <rules>
+            <name>Process_Contact_1</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Process Contact 1</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Process Contact 1</label>
+        </rules>
+        <rules>
+            <name>Process_Contact_2</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Process Contact 2</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Process Contact 2</label>
+        </rules>
+        <rules>
+            <name>Process_Contact_3</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Process Contact 3</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Process Contact 3</label>
+        </rules>
+        <rules>
+            <name>Prosecution_Referral</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Prosecution Referral</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Prosecution Referral</label>
+        </rules>
+        <rules>
+            <name>Recharge_Contact_1</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Recharge Contact 1</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Recharge Contact 1</label>
+        </rules>
+        <rules>
+            <name>Recharge_Contact_2</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Recharge Contact 2</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Recharge Contact 2</label>
+        </rules>
+        <rules>
+            <name>Recharge_Contact_3</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Recharge Contact 3</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Recharge Contact 3</label>
+        </rules>
+        <rules>
+            <name>Recharge_Not_Viable</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Recharge Not Viable</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Recharge Not Viable</label>
+        </rules>
+        <rules>
+            <name>Reminder_Letter</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Reminder Letter</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Reminder Letter</label>
+        </rules>
+        <rules>
+            <name>Repeat_Incident_Identified</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Repeat Incident Identified</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Repeat Incident Identified</label>
+        </rules>
+        <rules>
+            <name>Request_Received</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Request Received</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Request Received</label>
+        </rules>
+        <rules>
+            <name>Sizing_Verification_Letter</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Sizing Verification Letter</stringValue>
+                </rightValue>
+            </conditions>
+            <label>Sizing Verification Letter</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <interviewLabel>TASK - TEMPLATE ONLY {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>TASK - TEMPLATE ONLY</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Engagement_Type_Decision</targetReference>
+        </connector>
+        <object>Task</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Draft</status>
+</Flow>

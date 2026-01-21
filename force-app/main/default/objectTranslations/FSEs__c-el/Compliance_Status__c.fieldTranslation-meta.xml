@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Κατάσταση Συμμόρφωσης</label>
+    <name>Compliance_Status__c</name>
+    <picklistValues>
+        <masterLabel>Compliant</masterLabel>
+        <translation>Συμμορφούμενο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Compliant (Dosing)</masterLabel>
+        <translation>Συμμορφούμενο (Δοσομετρητής)</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Compliant (No Requirement)</masterLabel>
+        <translation>Συμμορφούμενο ( Χωρίς Απαίτηση)</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Compliant (Self Certified)</masterLabel>
+        <translation>Συμμορφούμενο (Αυτοπιστοποιημένο)</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Compliant (Self-Certified) (No Requirement)</masterLabel>
+        <translation>Συμμορφούμενο (Αυτοπιστοποιημένο) ( Χωρίς Απαίτηση)</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Compliant (Undersized)</masterLabel>
+        <translation>Συμμορφούμενο (Υποδιαστασιολογημένο)</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non-Compliant</masterLabel>
+        <translation>Μη Συμμορφούμενο</translation>
+    </picklistValues>
+</CustomFieldTranslation>

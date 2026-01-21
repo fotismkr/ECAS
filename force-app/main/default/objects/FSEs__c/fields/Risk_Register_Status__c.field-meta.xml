@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Risk_Register_Status__c</fullName>
+    <label>Risk Register Status</label>
+    <required>false</required>
+    <trackFeedHistory>true</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>true</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Risk</fullName>
+                <default>false</default>
+                <label>Risk</label>
+            </value>
+            <value>
+                <fullName>Recharge Not Viable</fullName>
+                <default>false</default>
+                <label>Recharge Not Viable</label>
+            </value>
+            <value>
+                <fullName>Compiling Evidence Pack</fullName>
+                <default>false</default>
+                <label>Compiling Evidence Pack</label>
+            </value>
+            <value>
+                <fullName>Collating Costs</fullName>
+                <default>false</default>
+                <label>Collating Costs</label>
+            </value>
+            <value>
+                <fullName>Invoice Verification</fullName>
+                <default>false</default>
+                <label>Invoice Verification</label>
+            </value>
+            <value>
+                <fullName>Further Information Required</fullName>
+                <default>false</default>
+                <label>Further Information Required</label>
+            </value>
+            <value>
+                <fullName>Risk - Recharge Completed</fullName>
+                <default>false</default>
+                <label>Risk - Recharge Completed</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

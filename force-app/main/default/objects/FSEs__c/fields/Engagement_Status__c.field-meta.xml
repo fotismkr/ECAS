@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Engagement_Status__c</fullName>
+    <label>Engagement Status</label>
+    <required>false</required>
+    <trackFeedHistory>true</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>true</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>Case Suspended</fullName>
+                <default>false</default>
+                <label>Case Suspended</label>
+            </value>
+            <value>
+                <fullName>Ceased Trading</fullName>
+                <default>false</default>
+                <label>Ceased Trading</label>
+            </value>
+            <value>
+                <fullName>Client Closed</fullName>
+                <default>false</default>
+                <label>Client Closed</label>
+            </value>
+            <value>
+                <fullName>Compliance monitoring inspection</fullName>
+                <default>false</default>
+                <label>Compliance monitoring inspection</label>
+            </value>
+            <value>
+                <fullName>Enforcement</fullName>
+                <default>false</default>
+                <label>Enforcement</label>
+            </value>
+            <value>
+                <fullName>Final Notice</fullName>
+                <default>false</default>
+                <label>Final Notice</label>
+            </value>
+            <value>
+                <fullName>First Letter</fullName>
+                <default>false</default>
+                <label>First Letter</label>
+            </value>
+            <value>
+                <fullName>Grease Trap Installation Approval</fullName>
+                <default>false</default>
+                <label>Grease Trap Installation Approval</label>
+            </value>
+            <value>
+                <fullName>Grease Trap Installation Reminder</fullName>
+                <default>false</default>
+                <label>Grease Trap Installation Reminder</label>
+            </value>
+            <value>
+                <fullName>Grease Trap Plan Approval</fullName>
+                <default>false</default>
+                <label>Grease Trap Plan Approval</label>
+            </value>
+            <value>
+                <fullName>Grease Trap Plan Rejection</fullName>
+                <default>false</default>
+                <label>Grease Trap Plan Rejection</label>
+            </value>
+            <value>
+                <fullName>Grease Trap Plans Received</fullName>
+                <default>false</default>
+                <label>Grease Trap Plans Received</label>
+            </value>
+            <value>
+                <fullName>Initial Inspection</fullName>
+                <default>false</default>
+                <label>Initial Inspection</label>
+            </value>
+            <value>
+                <fullName>Initial Inspection Attempt 1</fullName>
+                <default>false</default>
+                <label>Initial Inspection Attempt 1</label>
+            </value>
+            <value>
+                <fullName>Initial Inspection Attempt 2</fullName>
+                <default>false</default>
+                <label>Initial Inspection Attempt 2</label>
+            </value>
+            <value>
+                <fullName>Introduction Letter</fullName>
+                <default>false</default>
+                <label>Introduction Letter</label>
+            </value>
+            <value>
+                <fullName>Monitoring &amp; Sampling Inspection</fullName>
+                <default>false</default>
+                <label>Monitoring &amp; Sampling Inspection</label>
+            </value>
+            <value>
+                <fullName>Monitoring Service</fullName>
+                <default>false</default>
+                <label>Monitoring Service</label>
+            </value>
+            <value>
+                <fullName>Permitted</fullName>
+                <default>false</default>
+                <label>Permitted</label>
+            </value>
+            <value>
+                <fullName>Reminder Letter</fullName>
+                <default>false</default>
+                <label>Reminder Letter</label>
+            </value>
+            <value>
+                <fullName>Request Received</fullName>
+                <default>false</default>
+                <label>Request Received</label>
+            </value>
+            <value>
+                <fullName>Risk Register</fullName>
+                <default>false</default>
+                <label>Risk Register</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

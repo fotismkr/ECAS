@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>58.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <description>If the Engagement Status Changes then there are other changes within the record</description>
+        <name>FSE_Engagement_Status_Change</name>
+        <label>FSE - Engagement Status Change</label>
+        <locationX>1062</locationX>
+        <locationY>287</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Engagement_Status_Risk_Register</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Risk Register</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Set_Date_added_to_risk_register</targetReference>
+            </connector>
+            <doesRequireRecordChangedToMeetCriteria>true</doesRequireRecordChangedToMeetCriteria>
+            <label>Engagement Status - Risk Register</label>
+        </rules>
+        <rules>
+            <name>Engagement_Status_Request_Received</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Request Received</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Set_Date_of_request_received</targetReference>
+            </connector>
+            <label>Engagement Status - Request Received</label>
+        </rules>
+        <rules>
+            <name>Engagement_Status_Initial_Inspection_Initial_Inspection_Attempt_1</name>
+            <conditionLogic>or</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Initial Inspection</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Initial Inspection Attempt 1</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Set_Date_of_Initial_Inspection</targetReference>
+            </connector>
+            <doesRequireRecordChangedToMeetCriteria>true</doesRequireRecordChangedToMeetCriteria>
+            <label>Engagement Status - Initial Inspection &amp; Initial Inspection Attempt 1</label>
+        </rules>
+        <rules>
+            <name>Engagement_Status_Monitoring_Service_Compliant</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Monitoring Service</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Compliance_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Compliant</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Set_Monitoring_Frequency_as_3_months</targetReference>
+            </connector>
+            <doesRequireRecordChangedToMeetCriteria>true</doesRequireRecordChangedToMeetCriteria>
+            <label>Engagement Status - Monitoring Service &amp; Compliant</label>
+        </rules>
+        <rules>
+            <name>Engagement_Status_Monitoring_Service_Compliant_Undersized_or_Dosing</name>
+            <conditionLogic>or</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Monitoring Service</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Compliance_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Compliant (Undersized)</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Compliance_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Compliant (Dosing)</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Set_Monitoring_Frequency_as_12_months</targetReference>
+            </connector>
+            <label>Engagement Status - Monitoring Service &amp; Compliant Undersized or Dosing</label>
+        </rules>
+        <rules>
+            <name>Business_Type_Non_FSE</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Business_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Non-FSE</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Set_Engagement_Status_as_Risk_Register_when_Business_type_is_Non_Fse</targetReference>
+            </connector>
+            <doesRequireRecordChangedToMeetCriteria>true</doesRequireRecordChangedToMeetCriteria>
+            <label>Business Type - Non-FSE</label>
+        </rules>
+        <rules>
+            <name>Reset_Risk_Register</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Risk_Register_Status__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Has_the_engagement_status_changed</targetReference>
+            </connector>
+            <label>Reset Risk Register</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Has_the_engagement_status_changed</name>
+        <label>Has the engagement status changed</label>
+        <locationX>1766</locationX>
+        <locationY>395</locationY>
+        <defaultConnectorLabel>No</defaultConnectorLabel>
+        <rules>
+            <name>Yes</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Status__c</leftValueReference>
+                <operator>IsChanged</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Status__c</leftValueReference>
+                <operator>NotEqualTo</operator>
+                <rightValue>
+                    <stringValue>Risk Register</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Reset_the_Risk_Register_Status_to_Blank</targetReference>
+            </connector>
+            <label>Yes</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <interviewLabel>FSE - Engagement Status changes update FSE Fields {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>FSE - Engagement Status changes update FSE Fields</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Reset_the_Risk_Register_Status_to_Blank</name>
+        <label>Reset the Risk Register Status to Blank</label>
+        <locationX>1634</locationX>
+        <locationY>503</locationY>
+        <inputAssignments>
+            <field>Risk_Register_Status__c</field>
+            <value>
+                <stringValue></stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <description>When the engagement status is changed to Risk Register set the date to current date</description>
+        <name>Set_Date_added_to_risk_register</name>
+        <label>Set Date added to risk register</label>
+        <locationX>50</locationX>
+        <locationY>395</locationY>
+        <inputAssignments>
+            <field>Date_Added_to_Risk_Register__c</field>
+            <value>
+                <elementReference>$Flow.CurrentDate</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Estimated_Recharge_Value__c</field>
+            <value>
+                <numberValue>0.0</numberValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Risk_Register_Status__c</field>
+            <value>
+                <stringValue>Risk</stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <description>When the engagement status is changed to Initial Inspection or Initial Inspection Attempt 1 set the date to the current date</description>
+        <name>Set_Date_of_Initial_Inspection</name>
+        <label>Set Date of Initial Inspection</label>
+        <locationX>578</locationX>
+        <locationY>395</locationY>
+        <inputAssignments>
+            <field>Date_of_Initial_Inspection__c</field>
+            <value>
+                <elementReference>$Flow.CurrentDate</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <description>When the engagement status is changed to Request Received set the date to current date</description>
+        <name>Set_Date_of_request_received</name>
+        <label>Set Date of request received</label>
+        <locationX>314</locationX>
+        <locationY>395</locationY>
+        <inputAssignments>
+            <field>Date_of_Request_Received__c</field>
+            <value>
+                <elementReference>$Flow.CurrentDate</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Set_Engagement_Status_as_Risk_Register_when_Business_type_is_Non_Fse</name>
+        <label>Set Engagement Status as Risk Register when Business type is Non-Fse</label>
+        <locationX>1370</locationX>
+        <locationY>395</locationY>
+        <inputAssignments>
+            <field>Engagement_Status__c</field>
+            <value>
+                <stringValue>Risk Register</stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <description>When the engagement status is changed to Monitoring Service Compliant Status is Compliant Undersized or Dosing set the monitoring frequency to 12 months</description>
+        <name>Set_Monitoring_Frequency_as_12_months</name>
+        <label>Set Monitoring Frequency as 12 months</label>
+        <locationX>1106</locationX>
+        <locationY>395</locationY>
+        <inputAssignments>
+            <field>Monitoring_Frequency__c</field>
+            <value>
+                <stringValue>12 months</stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <description>When the engagement status is changed to Monitoring Service Compliant Status is Compliant set the monitoring frequency to 3 months</description>
+        <name>Set_Monitoring_Frequency_as_3_months</name>
+        <label>Set Monitoring Frequency as 3 months</label>
+        <locationX>842</locationX>
+        <locationY>395</locationY>
+        <inputAssignments>
+            <field>Monitoring_Frequency__c</field>
+            <value>
+                <stringValue>3 months</stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>936</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>FSE_Engagement_Status_Change</targetReference>
+        </connector>
+        <object>FSEs__c</object>
+        <recordTriggerType>Update</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

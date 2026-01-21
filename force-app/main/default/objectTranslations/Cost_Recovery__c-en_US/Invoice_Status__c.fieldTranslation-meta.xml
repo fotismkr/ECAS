@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Invoice Status --></label>
+    <name>Invoice_Status__c</name>
+    <picklistValues>
+        <masterLabel>CR Final Debt Referral Notice</masterLabel>
+        <translation><!-- CR Final Debt Referral Notice --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CR Final Notice</masterLabel>
+        <translation><!-- CR Final Notice --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CR First Letter</masterLabel>
+        <translation><!-- CR First Letter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CR Paid in Full</masterLabel>
+        <translation><!-- CR Paid in Full --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CR Payment Plan Agreed</masterLabel>
+        <translation><!-- CR Payment Plan Agreed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CR Reminder Letter</masterLabel>
+        <translation><!-- CR Reminder Letter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cancelled</masterLabel>
+        <translation><!-- Cancelled --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Collating Prosecution</masterLabel>
+        <translation><!-- Collating Prosecution --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Legal Referral</masterLabel>
+        <translation><!-- Legal Referral --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Prosecution Referral</masterLabel>
+        <translation><!-- Prosecution Referral --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

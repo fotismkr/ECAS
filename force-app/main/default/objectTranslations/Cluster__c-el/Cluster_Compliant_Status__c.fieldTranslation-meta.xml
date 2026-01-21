@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Κατάσταση συμμόρφωσης ομάδας</label>
+    <name>Cluster_Compliant_Status__c</name>
+    <picklistValues>
+        <masterLabel>Compliant</masterLabel>
+        <translation>Συμμορφούμενο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Compliant (Dosing)</masterLabel>
+        <translation>Συμμορφούμενο (υποδιαστασιολογημένο)</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Compliant (Undersized)</masterLabel>
+        <translation>Συμμορφούμενο (δοσομετρητής)</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non-Compliant</masterLabel>
+        <translation>Μη συμμορφούμενο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Recharge Only</masterLabel>
+        <translation>Μόνο μετακύληση δαπανών</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Suspended</masterLabel>
+        <translation>Σε αναστολή</translation>
+    </picklistValues>
+</CustomFieldTranslation>

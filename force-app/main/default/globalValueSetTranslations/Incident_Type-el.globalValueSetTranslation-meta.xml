@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSetTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <valueTranslation>
+        <masterLabel>3rd Party Damage</masterLabel>
+        <translation>Ζημιά τρίτων</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Blockage</masterLabel>
+        <translation>Έμφραξη</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Cleansing</masterLabel>
+        <translation>Καθαρισμός</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>External Flooding</masterLabel>
+        <translation>Εξωτερική υπερχείλιση</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Internal Flooding</masterLabel>
+        <translation>Εσωτερική υπερχείλιση</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Missed Consent</masterLabel>
+        <translation>Χαμένη συγκατάθεση</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Odour</masterLabel>
+        <translation>Οσμές</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Other</masterLabel>
+        <translation>Άλλο</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Planned Cleansing</masterLabel>
+        <translation>Προγραμματισμένος καθαρισμός</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Pollution</masterLabel>
+        <translation>Ρύπανση</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Pollution - CSO</masterLabel>
+        <translation>Υπερχείλιση συνδυασμένων αποχετεύσεων</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Proactive</masterLabel>
+        <translation>Προληπτική</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Proactive- CSO</masterLabel>
+        <translation>Προληπτική - Υπερχείληση συνδυασμένων αποχετεύσεων</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Proactive- CW</masterLabel>
+        <translation>Προληπτική- Απόβλητα πελατών</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Proactive- Other</masterLabel>
+        <translation>Προληπτικά - Άλλο</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Proactive- Sewerage Pumping</masterLabel>
+        <translation>Προληπτικά - Αντλιοστάσιο</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Proactive- WWR</masterLabel>
+        <translation>Προληπτικά - Ανακύκλωση νερού</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Sewerage Pumping</masterLabel>
+        <translation>Αντλιοστάσιο</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>WWTW</masterLabel>
+        <translation>ΕΕΛ</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Wet Well</masterLabel>
+        <translation>Βόθρος</translation>
+    </valueTranslation>
+</GlobalValueSetTranslation>

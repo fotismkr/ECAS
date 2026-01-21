@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Blockage</fullName>
+        <default>false</default>
+        <label>Blockage</label>
+    </customValue>
+    <customValue>
+        <fullName>Internal Flooding</fullName>
+        <default>false</default>
+        <label>Internal Flooding</label>
+    </customValue>
+    <customValue>
+        <fullName>External Flooding</fullName>
+        <default>false</default>
+        <label>External Flooding</label>
+    </customValue>
+    <customValue>
+        <fullName>Pollution</fullName>
+        <default>false</default>
+        <label>Pollution</label>
+    </customValue>
+    <customValue>
+        <fullName>Odour</fullName>
+        <default>false</default>
+        <label>Odour</label>
+    </customValue>
+    <customValue>
+        <fullName>Wet Well</fullName>
+        <default>false</default>
+        <label>Wet Well</label>
+    </customValue>
+    <customValue>
+        <fullName>Cleansing</fullName>
+        <default>false</default>
+        <label>Cleansing</label>
+    </customValue>
+    <customValue>
+        <fullName>Other</fullName>
+        <default>false</default>
+        <label>Other</label>
+    </customValue>
+    <customValue>
+        <fullName>3rd Party Damage</fullName>
+        <default>false</default>
+        <label>3rd Party Damage</label>
+    </customValue>
+    <customValue>
+        <fullName>Missed Consent</fullName>
+        <default>false</default>
+        <label>Missed Consent</label>
+    </customValue>
+    <customValue>
+        <fullName>Planned Cleansing</fullName>
+        <default>false</default>
+        <label>Planned Cleansing</label>
+    </customValue>
+    <customValue>
+        <fullName>Pollution - CSO</fullName>
+        <default>false</default>
+        <label>Pollution - CSO</label>
+    </customValue>
+    <customValue>
+        <fullName>Proactive</fullName>
+        <default>false</default>
+        <label>Proactive</label>
+    </customValue>
+    <customValue>
+        <fullName>Proactive- CSO</fullName>
+        <default>false</default>
+        <label>Proactive- CSO</label>
+    </customValue>
+    <customValue>
+        <fullName>Proactive- CW</fullName>
+        <default>false</default>
+        <label>Proactive- CW</label>
+    </customValue>
+    <customValue>
+        <fullName>Proactive- Other</fullName>
+        <default>false</default>
+        <label>Proactive- Other</label>
+    </customValue>
+    <customValue>
+        <fullName>Proactive- Sewerage Pumping</fullName>
+        <default>false</default>
+        <label>Proactive- Sewerage Pumping</label>
+    </customValue>
+    <customValue>
+        <fullName>Proactive- WWR</fullName>
+        <default>false</default>
+        <label>Proactive- WWR</label>
+    </customValue>
+    <customValue>
+        <fullName>Sewerage Pumping</fullName>
+        <default>false</default>
+        <label>Sewerage Pumping</label>
+    </customValue>
+    <customValue>
+        <fullName>WWTW</fullName>
+        <default>false</default>
+        <label>WWTW</label>
+    </customValue>
+    <description>Type of incident, used in Cluster and Operational costs object to name a few</description>
+    <masterLabel>Incident Type</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

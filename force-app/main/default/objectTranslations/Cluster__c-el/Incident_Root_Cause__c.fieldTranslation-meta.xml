@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Βασική αιτία περιστατικού</label>
+    <name>Incident_Root_Cause__c</name>
+    <picklistValues>
+        <masterLabel>Concrete</masterLabel>
+        <translation>Τσιμέντο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FOG</masterLabel>
+        <translation>FOG</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>General Domestic Misuse</masterLabel>
+        <translation>Γενική οικιακή κακή χρήση</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Missed Consent</masterLabel>
+        <translation>Χωρίς συναίνεση</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation>Άλλο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rag</masterLabel>
+        <translation>Ρετάλια</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wipes</masterLabel>
+        <translation>Υγρά μαντηλάκια</translation>
+    </picklistValues>
+</CustomFieldTranslation>

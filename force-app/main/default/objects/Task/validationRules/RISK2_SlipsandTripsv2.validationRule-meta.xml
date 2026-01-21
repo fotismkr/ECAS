@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RISK2_SlipsandTripsv2</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(ISPICKVAL(Slips_and_Trips__c, &quot;Unsafe&quot;),
+OR(
+(ISBLANK(Slips_and_TripsHazard__c)),
+(ISBLANK(Slips_and_TripsControl_Measure__c )),
+(ISPICKVAL(Slips_and_TripsRisk_Score__c , &quot;&quot;))
+), FALSE)</errorConditionFormula>
+    <errorMessage>When Slips and Trips is Unsafe please fill in the Hazard, Control Measure and Risk Score fields</errorMessage>
+</ValidationRule>

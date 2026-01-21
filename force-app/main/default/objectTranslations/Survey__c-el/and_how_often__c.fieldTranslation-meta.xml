@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Συχνότητα;</label>
+    <name>and_how_often__c</name>
+    <picklistValues>
+        <masterLabel>Annual</masterLabel>
+        <translation>Ετήσια</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Daily</masterLabel>
+        <translation>Ημερίσια</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Monthly</masterLabel>
+        <translation>Μηνιαία</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Unsure</masterLabel>
+        <translation>Δεν γνωρίζω</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Weekly</masterLabel>
+        <translation>εβδομαδιαία</translation>
+    </picklistValues>
+</CustomFieldTranslation>

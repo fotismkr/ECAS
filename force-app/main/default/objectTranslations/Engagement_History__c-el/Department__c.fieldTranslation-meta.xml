@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Dependent field for Engagement Type (Tasks/Events) --></help>
+    <label><!-- Department --></label>
+    <name>Department__c</name>
+    <picklistValues>
+        <masterLabel>Cost Recovery</masterLabel>
+        <translation><!-- Cost Recovery --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Operational</masterLabel>
+        <translation><!-- Operational --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SuDs</masterLabel>
+        <translation><!-- SuDs --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

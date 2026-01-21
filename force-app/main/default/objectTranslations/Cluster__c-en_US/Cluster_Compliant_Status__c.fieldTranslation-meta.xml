@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Cluster Compliant Status --></label>
+    <name>Cluster_Compliant_Status__c</name>
+    <picklistValues>
+        <masterLabel>Compliant</masterLabel>
+        <translation><!-- Compliant --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Compliant (Dosing)</masterLabel>
+        <translation><!-- Compliant (Dosing) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Compliant (Undersized)</masterLabel>
+        <translation><!-- Compliant (Undersized) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non-Compliant</masterLabel>
+        <translation><!-- Non-Compliant --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Recharge Only</masterLabel>
+        <translation><!-- Recharge Only --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Suspended</masterLabel>
+        <translation><!-- Suspended --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

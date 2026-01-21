@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Κατάσταση μέσου προστασίας</label>
+    <name>Mitigation_Status__c</name>
+    <picklistValues>
+        <masterLabel>Decommissioned</masterLabel>
+        <translation>Παροπλισμένο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Operational</masterLabel>
+        <translation>Επιχειρησιακός</translation>
+    </picklistValues>
+</CustomFieldTranslation>

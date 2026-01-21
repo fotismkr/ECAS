@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Αρχείο συντήρησης</label>
+    <name>Maintenance_Record__c</name>
+    <picklistValues>
+        <masterLabel>Not up to Date</masterLabel>
+        <translation>Μη ενήμερα</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Up to Date</masterLabel>
+        <translation>Ενήμερα</translation>
+    </picklistValues>
+</CustomFieldTranslation>

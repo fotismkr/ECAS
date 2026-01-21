@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- FOG Disposal --></label>
+    <name>FOG_Disposal__c</name>
+    <picklistValues>
+        <masterLabel>FOG bin</masterLabel>
+        <translation><!-- FOG bin --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>General waste</masterLabel>
+        <translation><!-- General waste --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>UCOs bin</masterLabel>
+        <translation><!-- UCOs bin --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

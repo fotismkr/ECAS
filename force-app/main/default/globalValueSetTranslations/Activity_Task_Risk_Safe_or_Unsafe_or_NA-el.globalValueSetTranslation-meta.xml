@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSetTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <valueTranslation>
+        <masterLabel>Not Applicable</masterLabel>
+        <translation>Μη εφαρμόσιμο</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Safe</masterLabel>
+        <translation>Ασφαλές</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Unsafe</masterLabel>
+        <translation>Μη ασφαλές</translation>
+    </valueTranslation>
+</GlobalValueSetTranslation>

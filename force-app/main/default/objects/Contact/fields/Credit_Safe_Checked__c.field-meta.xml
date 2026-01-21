@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Credit_Safe_Checked__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>SR9011 NDS - tick a box the contact page that can be ticked once the check has been completed</description>
+    <label>Credit Safe Checked?</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Checkbox</type>
+</CustomField>

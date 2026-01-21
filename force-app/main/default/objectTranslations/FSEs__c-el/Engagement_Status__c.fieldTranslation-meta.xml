@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Κατάσταση Δέσμευσης</label>
+    <name>Engagement_Status__c</name>
+    <picklistValues>
+        <masterLabel>Case Suspended</masterLabel>
+        <translation>Υπόθεση σε Αναστολή</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ceased Trading</masterLabel>
+        <translation>Διακοπή Λειτουργίας</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client Closed</masterLabel>
+        <translation>Κλειστή Επιχείρηση</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Compliance monitoring inspection</masterLabel>
+        <translation>Επιθεώρηση παρακολούθησης συμμόρφωσης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Enforcement</masterLabel>
+        <translation>Επιβολή</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Final Notice</masterLabel>
+        <translation>Τελική Ειδοποίηση</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>First Letter</masterLabel>
+        <translation>Πρώτη Επιστολή</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grease Trap Installation Approval</masterLabel>
+        <translation>Έγκριση Εγκατάστασης Λιποσυλλέκτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grease Trap Installation Reminder</masterLabel>
+        <translation>Υπενθύμιση Εγκατάστασης Λιποσυλλέκτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grease Trap Plan Approval</masterLabel>
+        <translation>Έγκριση Σχεδίου Λιποσυλλέκτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grease Trap Plan Rejection</masterLabel>
+        <translation>Απόρριψη Πρότασης Λιποσυλλέκτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grease Trap Plans Received</masterLabel>
+        <translation>Πρόταση Λιποσυλλέκτη Ελήφθη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Initial Inspection</masterLabel>
+        <translation>Αρχική Επιθεώρηση</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Initial Inspection Attempt 1</masterLabel>
+        <translation>Απόπειρα Αρχικής Επιθεώρησης 1</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Initial Inspection Attempt 2</masterLabel>
+        <translation>Απόπειρα Αρχικής Επιθεώρησης 2</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Introduction Letter</masterLabel>
+        <translation>Εισαγωγική επιστολή</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Monitoring &amp; Sampling Inspection</masterLabel>
+        <translation>Επιθεώρηση δειγματοληψίας και παρακολούθησης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Monitoring Service</masterLabel>
+        <translation>Διαδικασία Παρακολούθησης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Permitted</masterLabel>
+        <translation>Αδειοδοτημένο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reminder Letter</masterLabel>
+        <translation>Επιστολή Υπενθύμισης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Request Received</masterLabel>
+        <translation>Λήφθηκε αίτημα</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Risk Register</masterLabel>
+        <translation>Μητρώο Κινδύνου</translation>
+    </picklistValues>
+</CustomFieldTranslation>

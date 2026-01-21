@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Due_Date_and_Time__c</fullName>
+    <formula>DATETIMEVALUE(TEXT(ActivityDate)&amp;&apos; &apos;&amp;LEFT(TEXT(Task_Time__c),8))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>This is custom field with formula of date/time</inlineHelpText>
+    <label>Due Date and Time</label>
+    <required>false</required>
+    <type>DateTime</type>
+</CustomField>

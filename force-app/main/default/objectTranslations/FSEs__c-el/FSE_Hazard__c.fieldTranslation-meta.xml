@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Κίνδυνος Επιχείρησης</label>
+    <name>FSE_Hazard__c</name>
+    <picklistValues>
+        <masterLabel>***Aggressive/ Confrontational Staff***</masterLabel>
+        <translation>***Επιθετικό/Επιθετικό Προσωπικό***</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>***Complaint***</masterLabel>
+        <translation>*** Καταγγελία***</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>***Hazardous Equipment***</masterLabel>
+        <translation>***Επικίνδυνος Εξοπλισμός***</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>***Hazardous Storage Area***</masterLabel>
+        <translation>***Επικίνδυνος χώρος αποθήκευσης***</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>***None***</masterLabel>
+        <translation>***Κανένα***</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>***Risky Area***</masterLabel>
+        <translation>***Επικίνδυνη περιοχή***</translation>
+    </picklistValues>
+</CustomFieldTranslation>

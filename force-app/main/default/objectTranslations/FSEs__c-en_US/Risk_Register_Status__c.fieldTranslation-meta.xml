@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Risk Register Status --></label>
+    <name>Risk_Register_Status__c</name>
+    <picklistValues>
+        <masterLabel>Collating Costs</masterLabel>
+        <translation><!-- Collating Costs --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Compiling Evidence Pack</masterLabel>
+        <translation><!-- Compiling Evidence Pack --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Further Information Required</masterLabel>
+        <translation><!-- Further Information Required --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Invoice Verification</masterLabel>
+        <translation><!-- Invoice Verification --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Recharge Not Viable</masterLabel>
+        <translation><!-- Recharge Not Viable --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Risk</masterLabel>
+        <translation><!-- Risk --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Risk - Recharge Completed</masterLabel>
+        <translation><!-- Risk - Recharge Completed --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

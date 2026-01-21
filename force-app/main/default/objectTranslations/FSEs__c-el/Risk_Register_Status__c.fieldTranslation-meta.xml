@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Κατάσταση Μητρώου Κινδύνου</label>
+    <name>Risk_Register_Status__c</name>
+    <picklistValues>
+        <masterLabel>Collating Costs</masterLabel>
+        <translation>Συλλογή Εξόδων</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Compiling Evidence Pack</masterLabel>
+        <translation>Σύνταξη Πακέτου Αποδεικτικών Στοιχείων</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Further Information Required</masterLabel>
+        <translation>Απαιτούνται Περαιτέρω Πληροφορίες</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Invoice Verification</masterLabel>
+        <translation>Επαλήθευση τιμολογίου</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Recharge Not Viable</masterLabel>
+        <translation>Μη Βιώσιμη Μετακύληση Δαπανών;</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Risk</masterLabel>
+        <translation>Κίνδυνος</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Risk - Recharge Completed</masterLabel>
+        <translation>Κίνδυνος - Μετακύληση Δαπανών Ολοκληρώθηκε</translation>
+    </picklistValues>
+</CustomFieldTranslation>

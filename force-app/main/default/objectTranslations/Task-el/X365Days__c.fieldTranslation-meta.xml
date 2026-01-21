@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Automatic field for Task/event if created date or Due Date has reached 365days or Over --></help>
+    <label><!-- 365Days --></label>
+    <name>X365Days__c</name>
+</CustomFieldTranslation>

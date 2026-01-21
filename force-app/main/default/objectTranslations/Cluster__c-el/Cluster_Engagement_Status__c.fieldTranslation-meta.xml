@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Κατάσταση αλληλεπίδρασης ομάδας</label>
+    <name>Cluster_Engagement_Status__c</name>
+    <picklistValues>
+        <masterLabel>Case Closed</masterLabel>
+        <translation>Υπόθεση κλειστή</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Case Open</masterLabel>
+        <translation>Υπόθεση ανοιχτή</translation>
+    </picklistValues>
+</CustomFieldTranslation>

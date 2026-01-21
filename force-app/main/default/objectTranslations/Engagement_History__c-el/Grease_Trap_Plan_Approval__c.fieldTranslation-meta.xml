@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Grease Trap Plan Approval Date from Task --></help>
+    <label><!-- Grease Trap Plan Approval --></label>
+    <name>Grease_Trap_Plan_Approval__c</name>
+</CustomFieldTranslation>

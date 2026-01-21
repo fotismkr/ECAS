@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RISK_Additional_Hazard_Required</fullName>
+    <active>true</active>
+    <description>When the Engagement Type is one of: Initial Inspection,Attempted Monitoring Inspection,Compliance Support Meeting,Grease Trap Installation Approval, Initial Inspection Attempt 1,
+Initial Inspection Attempt 2Monitoring InspectionNo Requirement Inspection</description>
+    <errorConditionFormula>IF ((TEXT(Engagement_Type__c) = &quot;Initial Inspection&quot; || TEXT(Engagement_Type__c) = &quot;Attempted Monitoring Inspection&quot; || TEXT(Engagement_Type__c) = &quot;Compliance Support Meeting&quot; || TEXT(Engagement_Type__c) = &quot;Grease Trap Installation Approval&quot; || TEXT(Engagement_Type__c) = &quot;Initial Inspection Attempt 1&quot; || TEXT(Engagement_Type__c) = &quot;Initial Inspection Attempt 2&quot; || TEXT(Engagement_Type__c) = &quot;Monitoring Inspection&quot; || TEXT(Engagement_Type__c) = &quot;No Requirement Inspection&quot;) &amp;&amp; ISBLANK(TEXT(Additional_Hazard__c)), TRUE, FALSE)</errorConditionFormula>
+    <errorDisplayField>Additional_Hazard__c</errorDisplayField>
+    <errorMessage>You must fill in the Additional Hazard</errorMessage>
+</ValidationRule>

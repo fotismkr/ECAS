@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Task/Events Due Date Age --></help>
+    <label><!-- Age DueDate --></label>
+    <name>Age_DueDate__c</name>
+</CustomFieldTranslation>

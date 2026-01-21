@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Area --></label>
+    <name>Area__c</name>
+    <picklistValues>
+        <masterLabel>Ampelokipoi</masterLabel>
+        <translation><!-- Ampelokipoi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BPI Test Area</masterLabel>
+        <translation><!-- BPI Test Area --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Evosmos</masterLabel>
+        <translation><!-- Evosmos --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kalamaria</masterLabel>
+        <translation><!-- Kalamaria --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Koufalia</masterLabel>
+        <translation><!-- Koufalia --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lagkada</masterLabel>
+        <translation><!-- Lagkada --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Oraiokastro</masterLabel>
+        <translation><!-- Oraiokastro --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Panorama</masterLabel>
+        <translation><!-- Panorama --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Peraia</masterLabel>
+        <translation><!-- Peraia --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sikies</masterLabel>
+        <translation><!-- Sikies --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sindos</masterLabel>
+        <translation><!-- Sindos --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stavros</masterLabel>
+        <translation><!-- Stavros --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stavroupoli</masterLabel>
+        <translation><!-- Stavroupoli --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Thermi</masterLabel>
+        <translation><!-- Thermi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Thessaloniki</masterLabel>
+        <translation><!-- Thessaloniki --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

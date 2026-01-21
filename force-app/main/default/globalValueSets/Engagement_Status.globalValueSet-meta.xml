@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Case Suspended</fullName>
+        <default>false</default>
+        <label>Case Suspended</label>
+    </customValue>
+    <customValue>
+        <fullName>Ceased Trading</fullName>
+        <default>false</default>
+        <label>Ceased Trading</label>
+    </customValue>
+    <customValue>
+        <fullName>Client Closed</fullName>
+        <default>false</default>
+        <label>Client Closed</label>
+    </customValue>
+    <customValue>
+        <fullName>Compliance monitoring inspection</fullName>
+        <default>false</default>
+        <label>Compliance monitoring inspection</label>
+    </customValue>
+    <customValue>
+        <fullName>Enforcement</fullName>
+        <default>false</default>
+        <label>Enforcement</label>
+    </customValue>
+    <customValue>
+        <fullName>Final Notice</fullName>
+        <default>false</default>
+        <label>Final Notice</label>
+    </customValue>
+    <customValue>
+        <fullName>First Letter</fullName>
+        <default>false</default>
+        <label>First Letter</label>
+    </customValue>
+    <customValue>
+        <fullName>Grease Trap Installation Approval</fullName>
+        <default>false</default>
+        <label>Grease Trap Installation Approval</label>
+    </customValue>
+    <customValue>
+        <fullName>Grease Trap Installation Reminder</fullName>
+        <default>false</default>
+        <label>Grease Trap Installation Reminder</label>
+    </customValue>
+    <customValue>
+        <fullName>Grease Trap Plan Approval</fullName>
+        <default>false</default>
+        <label>Grease Trap Plan Approval</label>
+    </customValue>
+    <customValue>
+        <fullName>Grease Trap Plan Rejection</fullName>
+        <default>false</default>
+        <label>Grease Trap Plan Rejection</label>
+    </customValue>
+    <customValue>
+        <fullName>Grease Trap Plans Received</fullName>
+        <default>false</default>
+        <label>Grease Trap Plans Received</label>
+    </customValue>
+    <customValue>
+        <fullName>Initial Inspection</fullName>
+        <default>false</default>
+        <label>Initial Inspection</label>
+    </customValue>
+    <customValue>
+        <fullName>Initial Inspection Attempt 1</fullName>
+        <default>false</default>
+        <label>Initial Inspection Attempt 1</label>
+    </customValue>
+    <customValue>
+        <fullName>Initial Inspection Attempt 2</fullName>
+        <default>false</default>
+        <label>Initial Inspection Attempt 2</label>
+    </customValue>
+    <customValue>
+        <fullName>Introduction Letter</fullName>
+        <default>false</default>
+        <label>Introduction Letter</label>
+    </customValue>
+    <customValue>
+        <fullName>Monitoring Service</fullName>
+        <default>false</default>
+        <label>Monitoring Service</label>
+    </customValue>
+    <customValue>
+        <fullName>Permitted</fullName>
+        <default>false</default>
+        <label>Permitted</label>
+    </customValue>
+    <customValue>
+        <fullName>Reminder Letter</fullName>
+        <default>false</default>
+        <label>Reminder Letter</label>
+    </customValue>
+    <customValue>
+        <fullName>Request Received</fullName>
+        <default>false</default>
+        <label>Request Received</label>
+    </customValue>
+    <customValue>
+        <fullName>Risk Register</fullName>
+        <default>false</default>
+        <label>Risk Register</label>
+    </customValue>
+    <description>Picklist Value used for FSE records</description>
+    <masterLabel>Engagement Status</masterLabel>
+    <sorted>true</sorted>
+</GlobalValueSet>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Type_of_Repeat_Incident_s__c</fullName>
+    <label>Type of Repeat Incident(s)</label>
+    <required>false</required>
+    <trackFeedHistory>true</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Pollution</fullName>
+                <default>false</default>
+                <label>Pollution</label>
+            </value>
+            <value>
+                <fullName>Internal Flooding</fullName>
+                <default>false</default>
+                <label>Internal Flooding</label>
+            </value>
+            <value>
+                <fullName>External Flooding</fullName>
+                <default>false</default>
+                <label>External Flooding</label>
+            </value>
+            <value>
+                <fullName>Blockage</fullName>
+                <default>false</default>
+                <label>Blockage</label>
+            </value>
+            <value>
+                <fullName>Odour</fullName>
+                <default>false</default>
+                <label>Odour</label>
+            </value>
+            <value>
+                <fullName>Sewerage Pumping Station</fullName>
+                <default>false</default>
+                <label>Sewerage Pumping Station</label>
+            </value>
+            <value>
+                <fullName>WWTW</fullName>
+                <default>false</default>
+                <label>WWTW</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

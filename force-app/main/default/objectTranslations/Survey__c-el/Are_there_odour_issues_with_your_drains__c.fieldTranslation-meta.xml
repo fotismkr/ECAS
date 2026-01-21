@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Υπάρχουν προβλήματα οσμών στα σιφόνια;</label>
+    <name>Are_there_odour_issues_with_your_drains__c</name>
+    <picklistValues>
+        <masterLabel>No</masterLabel>
+        <translation>Όχι</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Unsure</masterLabel>
+        <translation>Δεν Γνωρίζω</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Yes</masterLabel>
+        <translation>Ναι</translation>
+    </picklistValues>
+</CustomFieldTranslation>

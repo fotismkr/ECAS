@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Are there filters in the hoods? --></label>
+    <name>Are_there_filters_in_the_hoods__c</name>
+</CustomFieldTranslation>

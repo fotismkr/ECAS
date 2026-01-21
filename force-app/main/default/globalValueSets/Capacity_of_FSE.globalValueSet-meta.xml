@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>0</fullName>
+        <default>false</default>
+        <label>0</label>
+    </customValue>
+    <customValue>
+        <fullName>1-50 Meals</fullName>
+        <default>false</default>
+        <label>1-50 Meals</label>
+    </customValue>
+    <customValue>
+        <fullName>51-250 Meals</fullName>
+        <default>false</default>
+        <label>51-250 Meals</label>
+    </customValue>
+    <customValue>
+        <fullName>251+ Meals</fullName>
+        <default>false</default>
+        <label>251+ Meals</label>
+    </customValue>
+    <masterLabel>Capacity of FSE/Estimated Daily Covers</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

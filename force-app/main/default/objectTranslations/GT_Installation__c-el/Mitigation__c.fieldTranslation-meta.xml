@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Προστασία</label>
+    <name>Mitigation__c</name>
+    <picklistValues>
+        <masterLabel>ACO Grease Capture</masterLabel>
+        <translation><!-- ACO Grease Capture --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Big Dipper</masterLabel>
+        <translation><!-- Big Dipper --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dosing Unit</masterLabel>
+        <translation><!-- Dosing Unit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FatStrippa</masterLabel>
+        <translation><!-- FatStrippa --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GRU-Auto</masterLabel>
+        <translation><!-- GRU-Auto --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grease Guardian</masterLabel>
+        <translation><!-- Grease Guardian --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grease Master</masterLabel>
+        <translation><!-- Grease Master --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grease Master Cyclone</masterLabel>
+        <translation><!-- Grease Master Cyclone --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grease Release</masterLabel>
+        <translation><!-- Grease Release --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grease Shield</masterLabel>
+        <translation><!-- Grease Shield --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GreaseBeta</masterLabel>
+        <translation><!-- GreaseBeta --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Passive</masterLabel>
+        <translation><!-- Passive --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sediment Filter</masterLabel>
+        <translation><!-- Sediment Filter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trapzilla</masterLabel>
+        <translation><!-- Trapzilla --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Underground Interceptor</masterLabel>
+        <translation><!-- Underground Interceptor --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Είδος Επιχείρησης</label>
+    <name>Business_Type__c</name>
+    <picklistValues>
+        <masterLabel>Bakery</masterLabel>
+        <translation>Φούρνος</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cafe</masterLabel>
+        <translation>Καφέ</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Community Centre or Club</masterLabel>
+        <translation>Κέντρο Κοινότητας ή Λέσχη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Correctional Facility</masterLabel>
+        <translation>Στρατός</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Entertainment Venue</masterLabel>
+        <translation>Χώρος ψυχαγωγίας</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fast Food Outlet</masterLabel>
+        <translation>Ταχυφαγείο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Food Processing Plant</masterLabel>
+        <translation>Μονάδα Επεξεργασίας Τροφίμων</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Full Service Restaurant</masterLabel>
+        <translation>Εστιατόριο Πλήρους Γεύματος,</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Guest House</masterLabel>
+        <translation>Ξενώνας</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hospital</masterLabel>
+        <translation>Νοσοκομείο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hotel</masterLabel>
+        <translation>Ξενοδοχείο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Large Stadium</masterLabel>
+        <translation>Γήπεδο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manufacturing</masterLabel>
+        <translation>Εργοστάσιο Τροφίμων</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non-FSE</masterLabel>
+        <translation>Μη Επιχείρηση Εστίασης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nursing Home</masterLabel>
+        <translation>Κέντρο Φροντίδας</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Office</masterLabel>
+        <translation>Γραφεία</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Office - Staff Restaurant</masterLabel>
+        <translation>Εστιατόριο Προσωπικού Γραφείων</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation>Αλλα</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pizzeria</masterLabel>
+        <translation>Πιτσαρία</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Public House</masterLabel>
+        <translation>Μπαρ Εστιατόριο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Retail</masterLabel>
+        <translation>Εμπορικό κέντρο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>School - University</masterLabel>
+        <translation>Σχολείο-Πενεπιστήμιο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shops: Coffee-Snack-Sandwich-Deli</masterLabel>
+        <translation>Καφέ - Σνακ</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Supermarket</masterLabel>
+        <translation>Σούπερ Μάρκετ</translation>
+    </picklistValues>
+</CustomFieldTranslation>

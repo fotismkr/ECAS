@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Including, Electrical, Fire, Gas and Workplace Temperature --></help>
+    <label><!-- Additional Hazard --></label>
+    <name>Additional_Hazard__c</name>
+</CustomFieldTranslation>

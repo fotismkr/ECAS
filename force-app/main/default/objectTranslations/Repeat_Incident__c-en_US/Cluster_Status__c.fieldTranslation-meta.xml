@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Cluster Status --></label>
+    <name>Cluster_Status__c</name>
+    <picklistValues>
+        <masterLabel>Compliant</masterLabel>
+        <translation><!-- Compliant --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non Compliant</masterLabel>
+        <translation><!-- Non Compliant --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

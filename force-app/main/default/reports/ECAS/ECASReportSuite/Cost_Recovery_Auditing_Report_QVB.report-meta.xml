@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <buckets>
+        <bucketType>picklist</bucketType>
+        <developerName>BucketField_9183948</developerName>
+        <masterLabel>Cost Recovery Engagement Type Bucket</masterLabel>
+        <nullTreatment>n</nullTreatment>
+        <otherBucketLabel>Other</otherBucketLabel>
+        <sourceColumnName>Cluster__c.FSE__r.Activities__r$Engagement_Type__c</sourceColumnName>
+        <useOther>true</useOther>
+        <values>
+            <sourceValues>
+                <sourceValue>Added to Risk Register</sourceValue>
+            </sourceValues>
+            <value>Risk Register</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Cost Recovery Final Debt Referral Notice</sourceValue>
+            </sourceValues>
+            <value>Cost Recovery Final Debt Referral Notice</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Collating Prosecution</sourceValue>
+            </sourceValues>
+            <value>Collating Prosecution</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Cost Recovery First Letter</sourceValue>
+            </sourceValues>
+            <value>Cost Recovery First Letter</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Cost Recovery Final Notice</sourceValue>
+            </sourceValues>
+            <value>Cost Recovery Final Notice</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Cost Recovery Reminder Letter</sourceValue>
+            </sourceValues>
+            <value>Cost Recovery Reminder Letter</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Costs Collated</sourceValue>
+            </sourceValues>
+            <value>Costs Collated</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Invoice Paid in Full</sourceValue>
+            </sourceValues>
+            <value>Invoice Paid in Full</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Legal Referral</sourceValue>
+            </sourceValues>
+            <value>Legal Referral</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Payment Plan First Letter</sourceValue>
+            </sourceValues>
+            <value>Payment Plan First Letter</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Payment Plan Final Reminder Letter</sourceValue>
+            </sourceValues>
+            <value>Payment Plan Reminder Letter</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Prosecution Referral</sourceValue>
+            </sourceValues>
+            <value>Prosecution Referral</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Recharge Contact 1</sourceValue>
+            </sourceValues>
+            <value>Recharge Contact 1</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Recharge Contact 2</sourceValue>
+            </sourceValues>
+            <value>Recharge Contact 2</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Recharge Contact 3</sourceValue>
+            </sourceValues>
+            <value>Recharge Contact 3</value>
+        </values>
+    </buckets>
+    <colorRanges>
+        <columnName>RowCount</columnName>
+        <highColor>#FFFFFF</highColor>
+        <lowBreakpoint>0.0</lowBreakpoint>
+        <lowColor>#B50E03</lowColor>
+        <midColor>#006714</midColor>
+    </colorRanges>
+    <columns>
+        <field>Cluster__c$Region__c</field>
+    </columns>
+    <columns>
+        <field>Cluster__c$Area__c</field>
+    </columns>
+    <columns>
+        <field>Cluster__c.FSE__r$CreatedDate</field>
+    </columns>
+    <columns>
+        <field>Cluster__c.FSE__r$Compliance_Status__c</field>
+    </columns>
+    <columns>
+        <field>Cluster__c.FSE__r$Risk_Register_Status__c</field>
+    </columns>
+    <columns>
+        <field>Cluster__c.FSE__r.Activities__r$Id</field>
+    </columns>
+    <columns>
+        <field>Cluster__c.FSE__r.Activities__r$Invoice__c</field>
+    </columns>
+    <columns>
+        <field>Cluster__c.FSE__r.Activities__r$Invoice_Status__c</field>
+    </columns>
+    <columns>
+        <field>Cluster__c.FSE__r$Client__c</field>
+    </columns>
+    <currency>EUR</currency>
+    <filter>
+        <criteriaItems>
+            <column>Cluster__c.FSE__r.Activities__r$IsTask</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>1</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>Cluster__c.FSE__r$Engagement_Status__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Risk Register</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>BucketField_9183948</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>notContain</operator>
+            <value>Other</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Matrix</format>
+    <formattingRules>
+        <columnName>RowCount</columnName>
+        <values>
+            <backgroundColor>#B50E03</backgroundColor>
+            <rangeUpperBound>0.0</rangeUpperBound>
+        </values>
+        <values>
+            <backgroundColor>#006714</backgroundColor>
+        </values>
+    </formattingRules>
+    <groupingsAcross>
+        <dateGranularity>Day</dateGranularity>
+        <field>BucketField_9183948</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsAcross>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Cluster__c.FSE__r$Name</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Cluster__c.FSE__r$Engagement_Status__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>Cost Recovery Auditing Report</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>Activities_with_Cluster_and_FSE_Custom__c</reportType>
+    <scope>organization</scope>
+    <showDetails>false</showDetails>
+    <showGrandTotal>false</showGrandTotal>
+    <showSubTotals>false</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>Cluster__c$CreatedDate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

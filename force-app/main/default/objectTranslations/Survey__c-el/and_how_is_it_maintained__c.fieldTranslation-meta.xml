@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Πως συντηρoύνται;</label>
+    <name>and_how_is_it_maintained__c</name>
+    <picklistValues>
+        <masterLabel>Emptied by a contractor</masterLabel>
+        <translation>Εκκένωση από εργολάβο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Skimming by staff</masterLabel>
+        <translation>Ξάφρισμα από το προσωπικό</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Unsure</masterLabel>
+        <translation>Δεν γνωρίζω</translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Due_Date_Never_In_the_Future</fullName>
+    <active>true</active>
+    <errorConditionFormula>ActivityDate &gt; Today()</errorConditionFormula>
+    <errorMessage>Due Date has to be either today or in the past.</errorMessage>
+</ValidationRule>

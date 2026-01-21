@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Πηγή παραπόνου</label>
+    <name>Source_of_Complaint__c</name>
+    <picklistValues>
+        <masterLabel>Client</masterLabel>
+        <translation>Πελάτης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ECAS</masterLabel>
+        <translation><!-- ECAS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Retailer</masterLabel>
+        <translation>Λιανοπώλης</translation>
+    </picklistValues>
+</CustomFieldTranslation>

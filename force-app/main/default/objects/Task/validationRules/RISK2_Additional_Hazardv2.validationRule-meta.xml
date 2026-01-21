@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RISK2_Additional_Hazardv2</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(ISPICKVAL(Additional_Hazard__c, &quot;Yes&quot;),
+OR(
+(ISBLANK(Additional_HazardHazard__c)),
+(ISBLANK(Additional_Hazard_Control_Measure__c)),
+(ISPICKVAL(Additional_HazardRisk_Score__c, &quot;&quot;))
+), FALSE)</errorConditionFormula>
+    <errorMessage>When Additional Hazard is Yes please fill in the Hazard, Control Measure and Risk Score fields</errorMessage>
+</ValidationRule>

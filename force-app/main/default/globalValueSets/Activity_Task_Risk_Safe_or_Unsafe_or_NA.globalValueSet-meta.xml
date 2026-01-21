@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Safe</fullName>
+        <default>false</default>
+        <label>Safe</label>
+    </customValue>
+    <customValue>
+        <fullName>Unsafe</fullName>
+        <default>false</default>
+        <label>Unsafe</label>
+    </customValue>
+    <customValue>
+        <fullName>Not Applicable</fullName>
+        <default>false</default>
+        <label>Not Applicable</label>
+    </customValue>
+    <masterLabel>Activity Task Risk Safe or Unsafe or NA</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

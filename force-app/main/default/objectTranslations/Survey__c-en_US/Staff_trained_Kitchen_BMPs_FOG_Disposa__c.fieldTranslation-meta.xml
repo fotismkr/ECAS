@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Staff trained: Kitchen BMPs- FOG Disposa --></label>
+    <name>Staff_trained_Kitchen_BMPs_FOG_Disposa__c</name>
+</CustomFieldTranslation>

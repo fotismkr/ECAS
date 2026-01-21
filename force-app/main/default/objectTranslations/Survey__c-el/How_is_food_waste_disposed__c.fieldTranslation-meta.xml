@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Πως διαθέτετε τα απόβλητα τροφίμων;</label>
+    <name>How_is_food_waste_disposed__c</name>
+    <picklistValues>
+        <masterLabel>Food waste bins</masterLabel>
+        <translation>Κάδο αποβλήτων τροφίμων</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>General waste</masterLabel>
+        <translation>Γενικά απόβλητα</translation>
+    </picklistValues>
+</CustomFieldTranslation>

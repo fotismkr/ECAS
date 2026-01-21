@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Μέσο προστασίας εγκαταστάθηκε</label>
+    <name>Mitigation_Installed__c</name>
+    <picklistValues>
+        <masterLabel>Approved</masterLabel>
+        <translation>Εγκρίθηκε</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Applicable</masterLabel>
+        <translation>Μη Εφαρμόσιμο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rejected</masterLabel>
+        <translation>Απορρίφθηκε</translation>
+    </picklistValues>
+</CustomFieldTranslation>

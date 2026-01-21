@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Business_Type__c</fullName>
+    <label>Business Type</label>
+    <required>false</required>
+    <trackFeedHistory>true</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Bakery</fullName>
+                <default>false</default>
+                <label>Bakery</label>
+            </value>
+            <value>
+                <fullName>Cafe</fullName>
+                <default>false</default>
+                <label>Cafe</label>
+            </value>
+            <value>
+                <fullName>Community Centre or Club</fullName>
+                <default>false</default>
+                <label>Community Centre or Club</label>
+            </value>
+            <value>
+                <fullName>Correctional Facility</fullName>
+                <default>false</default>
+                <label>Correctional Facility</label>
+            </value>
+            <value>
+                <fullName>Entertainment Venue</fullName>
+                <default>false</default>
+                <label>Entertainment Venue</label>
+            </value>
+            <value>
+                <fullName>Fast Food Outlet</fullName>
+                <default>false</default>
+                <label>Fast Food Outlet</label>
+            </value>
+            <value>
+                <fullName>Food Processing Plant</fullName>
+                <default>false</default>
+                <label>Food Processing Plant</label>
+            </value>
+            <value>
+                <fullName>Full Service Restaurant</fullName>
+                <default>false</default>
+                <label>Full Service Restaurant</label>
+            </value>
+            <value>
+                <fullName>Guest House</fullName>
+                <default>false</default>
+                <label>Guest House</label>
+            </value>
+            <value>
+                <fullName>Hospital</fullName>
+                <default>false</default>
+                <label>Hospital</label>
+            </value>
+            <value>
+                <fullName>Hotel</fullName>
+                <default>false</default>
+                <label>Hotel</label>
+            </value>
+            <value>
+                <fullName>Large Stadium</fullName>
+                <default>false</default>
+                <label>Large Stadium</label>
+            </value>
+            <value>
+                <fullName>Manufacturing</fullName>
+                <default>false</default>
+                <label>Manufacturing</label>
+            </value>
+            <value>
+                <fullName>Non-FSE</fullName>
+                <default>false</default>
+                <label>Non-FSE</label>
+            </value>
+            <value>
+                <fullName>Nursing Home</fullName>
+                <default>false</default>
+                <label>Nursing Home</label>
+            </value>
+            <value>
+                <fullName>Office</fullName>
+                <default>false</default>
+                <label>Office</label>
+            </value>
+            <value>
+                <fullName>Office - Staff Restaurant</fullName>
+                <default>false</default>
+                <label>Office - Staff Restaurant</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Pizzeria</fullName>
+                <default>false</default>
+                <label>Pizzeria</label>
+            </value>
+            <value>
+                <fullName>Public House</fullName>
+                <default>false</default>
+                <label>Public House</label>
+            </value>
+            <value>
+                <fullName>Retail</fullName>
+                <default>false</default>
+                <label>Retail</label>
+            </value>
+            <value>
+                <fullName>School - University</fullName>
+                <default>false</default>
+                <label>School - University</label>
+            </value>
+            <value>
+                <fullName>Shops: Coffee-Snack-Sandwich-Deli</fullName>
+                <default>false</default>
+                <label>Shops: Coffee-Snack-Sandwich-Deli</label>
+            </value>
+            <value>
+                <fullName>Supermarket</fullName>
+                <default>false</default>
+                <label>Supermarket</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

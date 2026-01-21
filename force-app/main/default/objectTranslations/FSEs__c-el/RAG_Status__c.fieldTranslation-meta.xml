@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Κατάσταση RAG</label>
+    <name>RAG_Status__c</name>
+    <picklistValues>
+        <masterLabel>Amber</masterLabel>
+        <translation>Πορτοκαλί</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Blue</masterLabel>
+        <translation>Μπλε</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Green</masterLabel>
+        <translation>Πράσινο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Red</masterLabel>
+        <translation>Κόκκινο</translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RISK2_KnivesorSharpObjectsv2</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(ISPICKVAL(Knives_or_Sharp_Objects__c, &quot;Unsafe&quot;),
+OR(
+(ISBLANK(Knives_or_Sharp_ObjectsHazard__c)),
+(ISBLANK(Knives_or_Sharp_ObjectsControl_Measure__c)),
+(ISPICKVAL(Knives_or_Sharp_ObjectsRisk_Score__c, &quot;&quot;))
+), FALSE)</errorConditionFormula>
+    <errorMessage>When Knives or Sharp Objects is Unsafe please fill in the Hazard, Control Measure and Risk Score fields</errorMessage>
+</ValidationRule>

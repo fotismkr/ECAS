@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <caseType>Nominative</caseType>
+        <plural>false</plural>
+        <value>Επιχείρηση Εστίασης</value>
+    </caseValues>
+    <caseValues>
+        <caseType>Nominative</caseType>
+        <plural>true</plural>
+        <value>Επιχείρηση Εστίασης</value>
+    </caseValues>
+    <caseValues>
+        <caseType>Accusative</caseType>
+        <plural>false</plural>
+        <value>Επιχείρηση Εστίασης</value>
+    </caseValues>
+    <caseValues>
+        <caseType>Accusative</caseType>
+        <plural>true</plural>
+        <value>Επιχείρηση Εστίασης</value>
+    </caseValues>
+    <caseValues>
+        <caseType>Genitive</caseType>
+        <plural>false</plural>
+        <value>Επιχείρηση Εστίασης</value>
+    </caseValues>
+    <caseValues>
+        <caseType>Genitive</caseType>
+        <plural>true</plural>
+        <value>Επιχείρηση Εστίασης</value>
+    </caseValues>
+    <gender>Neuter</gender>
+    <layouts>
+        <layout>FSE Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Location Information --></label>
+            <section>Location Information</section>
+        </sections>
+        <sections>
+            <label><!-- Reporting Fields --></label>
+            <section>Reporting Fields</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel>Όνομα επιχείρησης</nameFieldLabel>
+    <quickActions>
+        <label><!-- Create New Event --></label>
+        <name>CreateNewEvent</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Create New Task --></label>
+        <name>NewFSETask</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- New Contact --></label>
+        <name>New_Contact</name>
+    </quickActions>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

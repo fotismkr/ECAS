@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <caseType>Nominative</caseType>
+        <plural>false</plural>
+        <value>Engagement History</value>
+    </caseValues>
+    <caseValues>
+        <caseType>Nominative</caseType>
+        <plural>true</plural>
+        <value>Engagement History</value>
+    </caseValues>
+    <gender>Neuter</gender>
+    <layouts>
+        <layout>Engagement History Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Engagement Dates --></label>
+            <section>Engagement Dates</section>
+        </sections>
+        <sections>
+            <label><!-- Engagement Type &amp; Status --></label>
+            <section>Engagement Type &amp; Status</section>
+        </sections>
+    </layouts>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

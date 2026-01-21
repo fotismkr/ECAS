@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Engagement Status --></label>
+    <name>Engagement_Status__c</name>
+    <picklistValues>
+        <masterLabel>Case Suspended</masterLabel>
+        <translation><!-- Case Suspended --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ceased Trading</masterLabel>
+        <translation><!-- Ceased Trading --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client Closed</masterLabel>
+        <translation><!-- Client Closed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Compliance monitoring inspection</masterLabel>
+        <translation><!-- Compliance monitoring inspection --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Enforcement</masterLabel>
+        <translation><!-- Enforcement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Final Notice</masterLabel>
+        <translation><!-- Final Notice --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>First Letter</masterLabel>
+        <translation><!-- First Letter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grease Trap Installation Approval</masterLabel>
+        <translation><!-- Grease Trap Installation Approval --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grease Trap Installation Reminder</masterLabel>
+        <translation><!-- Grease Trap Installation Reminder --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grease Trap Plan Approval</masterLabel>
+        <translation><!-- Grease Trap Plan Approval --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grease Trap Plan Rejection</masterLabel>
+        <translation><!-- Grease Trap Plan Rejection --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grease Trap Plans Received</masterLabel>
+        <translation><!-- Grease Trap Plans Received --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Initial Inspection</masterLabel>
+        <translation><!-- Initial Inspection --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Initial Inspection Attempt 1</masterLabel>
+        <translation><!-- Initial Inspection Attempt 1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Initial Inspection Attempt 2</masterLabel>
+        <translation><!-- Initial Inspection Attempt 2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Introduction Letter</masterLabel>
+        <translation><!-- Introduction Letter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Monitoring &amp; Sampling Inspection</masterLabel>
+        <translation><!-- Monitoring &amp; Sampling Inspection --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Monitoring Service</masterLabel>
+        <translation><!-- Monitoring Service --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Permitted</masterLabel>
+        <translation><!-- Permitted --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reminder Letter</masterLabel>
+        <translation><!-- Reminder Letter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Request Received</masterLabel>
+        <translation><!-- Request Received --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Risk Register</masterLabel>
+        <translation><!-- Risk Register --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

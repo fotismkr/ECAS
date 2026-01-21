@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Type of Repeat Incident(s) --></label>
+    <name>Type_of_Repeat_Incident_s__c</name>
+    <picklistValues>
+        <masterLabel>Blockage</masterLabel>
+        <translation><!-- Blockage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>External Flooding</masterLabel>
+        <translation><!-- External Flooding --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Internal Flooding</masterLabel>
+        <translation><!-- Internal Flooding --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Odour</masterLabel>
+        <translation><!-- Odour --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pollution</masterLabel>
+        <translation><!-- Pollution --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sewerage Pumping Station</masterLabel>
+        <translation><!-- Sewerage Pumping Station --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>WWTW</masterLabel>
+        <translation><!-- WWTW --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

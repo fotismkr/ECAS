@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Daily Volume of FOG --></label>
+    <name>Daily_Volume_of_FOG__c</name>
+</CustomFieldTranslation>

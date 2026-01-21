@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Property_Highlights_Panel</fullName>
+    <fields>Name</fields>
+    <fields>Postcode__c</fields>
+    <fields>Date_of_Domestic_Educational_Visit__c</fields>
+    <fields>Date_of_Literature_Drop__c</fields>
+    <fields>Property_Reference__c</fields>
+    <fields>Property_LetterName__c</fields>
+    <label>Property Highlights Panel</label>
+</CompactLayout>

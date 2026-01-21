@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RISK2_BurnsorScaldingv2</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(ISPICKVAL(Burns_or_Scalding__c , &quot;Unsafe&quot;),
+OR(
+(ISBLANK(Burns_or_ScaldingHazard__c )),
+(ISBLANK(Burns_or_ScaldingControl_Measure__c )),
+(ISPICKVAL(Burns_or_ScaldingRisk_Score__c , &quot;&quot;))
+), FALSE)</errorConditionFormula>
+    <errorMessage>When Burns or Scalding is Unsafe please fill in the Hazard, Control Measure and Risk Score fields</errorMessage>
+</ValidationRule>

@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Specific_Equipment__c</fullName>
+    <label>Specific Equipment</label>
+    <required>false</required>
+    <trackFeedHistory>true</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Boiling pan 25 mm outlet</fullName>
+                <default>false</default>
+                <label>Boiling pan 25 mm outlet</label>
+            </value>
+            <value>
+                <fullName>Boiling pan 50 mm outlet</fullName>
+                <default>false</default>
+                <label>Boiling pan 50 mm outlet</label>
+            </value>
+            <value>
+                <fullName>Bratt pan</fullName>
+                <default>false</default>
+                <label>Bratt pan</label>
+            </value>
+            <value>
+                <fullName>Combi oven</fullName>
+                <default>false</default>
+                <label>Combi oven</label>
+            </value>
+            <value>
+                <fullName>Decarboniser</fullName>
+                <default>false</default>
+                <label>Decarboniser</label>
+            </value>
+            <value>
+                <fullName>Dishwasher</fullName>
+                <default>false</default>
+                <label>Dishwasher</label>
+            </value>
+            <value>
+                <fullName>Drain-off conveyers</fullName>
+                <default>false</default>
+                <label>Drain-off conveyers</label>
+            </value>
+            <value>
+                <fullName>Floor drains</fullName>
+                <default>false</default>
+                <label>Floor drains</label>
+            </value>
+            <value>
+                <fullName>Hand wash sink</fullName>
+                <default>false</default>
+                <label>Hand wash sink</label>
+            </value>
+            <value>
+                <fullName>Macerator</fullName>
+                <default>false</default>
+                <label>Macerator</label>
+            </value>
+            <value>
+                <fullName>Mop sink</fullName>
+                <default>false</default>
+                <label>Mop sink</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Pot Wash Sink (Double)</fullName>
+                <default>false</default>
+                <label>Pot Wash Sink (Double)</label>
+            </value>
+            <value>
+                <fullName>Pot Wash Sink (Single)</fullName>
+                <default>false</default>
+                <label>Pot Wash Sink (Single)</label>
+            </value>
+            <value>
+                <fullName>Pot Wash Sink (Triple)</fullName>
+                <default>false</default>
+                <label>Pot Wash Sink (Triple)</label>
+            </value>
+            <value>
+                <fullName>Potato rumbler</fullName>
+                <default>false</default>
+                <label>Potato rumbler</label>
+            </value>
+            <value>
+                <fullName>Preparation sink (double)</fullName>
+                <default>false</default>
+                <label>Preparation sink (double)</label>
+            </value>
+            <value>
+                <fullName>Preparation sink (single)</fullName>
+                <default>false</default>
+                <label>Preparation sink (single)</label>
+            </value>
+            <value>
+                <fullName>Rinsing sink (mugs/glass etc)</fullName>
+                <default>false</default>
+                <label>Rinsing sink (mugs/glass etc)</label>
+            </value>
+            <value>
+                <fullName>Wok station (0-7)</fullName>
+                <default>false</default>
+                <label>Wok station (0-7)</label>
+            </value>
+            <value>
+                <fullName>Wok station (8+)</fullName>
+                <default>false</default>
+                <label>Wok station (8+)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

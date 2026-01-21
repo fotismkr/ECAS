@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>RAG Εξαερισμού</label>
+    <name>Ventilation_RAG__c</name>
+    <picklistValues>
+        <masterLabel>Amber</masterLabel>
+        <translation>Πορτοκαλί</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Green</masterLabel>
+        <translation>Πράσινο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>High</masterLabel>
+        <translation>Υψηλό</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Low</masterLabel>
+        <translation>Χαμηλό</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Low/Medium</masterLabel>
+        <translation>Χαμηλό/Μεσαίο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Medium</masterLabel>
+        <translation>Μέτριο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Medium/High</masterLabel>
+        <translation>Υψηλό/Μεσαίο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Red</masterLabel>
+        <translation>Κόκκινο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Severe</masterLabel>
+        <translation>Σοβαρή κατάσταση1</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Very High</masterLabel>
+        <translation>Πολύ ψηλά</translation>
+    </picklistValues>
+</CustomFieldTranslation>

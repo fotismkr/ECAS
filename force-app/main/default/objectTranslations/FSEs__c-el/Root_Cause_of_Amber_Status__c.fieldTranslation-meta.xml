@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Βασική αιτία της κατάστασης κινδύνου</label>
+    <name>Root_Cause_of_Amber_Status__c</name>
+    <picklistValues>
+        <masterLabel>GT Not Maintained 1</masterLabel>
+        <translation>GT Όχι Συντηρήμένος 1</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GT Not Maintained 2</masterLabel>
+        <translation>GT Όχι Συντηρήμένος 2</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GT Not Maintained 3</masterLabel>
+        <translation>GT Όχι Συντηρήμένος 3</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Supplier Intervention Required</masterLabel>
+        <translation>Απαιτείται παρέμβαση προμηθευτή</translation>
+    </picklistValues>
+</CustomFieldTranslation>

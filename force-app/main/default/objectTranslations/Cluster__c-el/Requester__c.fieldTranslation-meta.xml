@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Αιτών</label>
+    <name>Requester__c</name>
+    <picklistValues>
+        <masterLabel>Agent</masterLabel>
+        <translation>Πράκτορας</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client Database Project</masterLabel>
+        <translation>Βάση δεδομένων πελάτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client Hotspot</masterLabel>
+        <translation>Hotspot πελάτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Waste</masterLabel>
+        <translation>Εγκαταστάσεις Επεξεργασίας Λυμάτων Πελάτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ECAS</masterLabel>
+        <translation>ecas</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Finance and Planning</masterLabel>
+        <translation>Οικονομική Διεύθυνση Πελάτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Network Maintenance Services</masterLabel>
+        <translation>Διεύθυνση Δικτύου Πελάτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Savannah Environmental</masterLabel>
+        <translation><!-- Savannah Environmental --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trade Effluent</masterLabel>
+        <translation><!-- Trade Effluent --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Waste Water Recycling</masterLabel>
+        <translation>Εγκαταστάσεις Επεξεργασίας Λυμάτων Πελάτη</translation>
+    </picklistValues>
+</CustomFieldTranslation>

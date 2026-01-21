@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FSE_Hazard__c</fullName>
+    <label>*!!&lt;&lt;&lt;&lt; FSE Hazard &gt;&gt;&gt;&gt;!!</label>
+    <required>false</required>
+    <trackFeedHistory>true</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>***None***</fullName>
+                <default>false</default>
+                <label>***None***</label>
+            </value>
+            <value>
+                <fullName>***Aggressive/ Confrontational Staff***</fullName>
+                <default>false</default>
+                <label>***Aggressive/ Confrontational Staff***</label>
+            </value>
+            <value>
+                <fullName>***Hazardous Equipment***</fullName>
+                <default>false</default>
+                <label>***Hazardous Equipment***</label>
+            </value>
+            <value>
+                <fullName>***Hazardous Storage Area***</fullName>
+                <default>false</default>
+                <label>***Hazardous Storage Area***</label>
+            </value>
+            <value>
+                <fullName>***Risky Area***</fullName>
+                <default>false</default>
+                <label>***Risky Area***</label>
+            </value>
+            <value>
+                <fullName>***Complaint***</fullName>
+                <default>false</default>
+                <label>***Complaint***</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

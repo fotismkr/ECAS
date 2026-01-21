@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <buckets>
+        <bucketType>picklist</bucketType>
+        <developerName>BucketField_9183948</developerName>
+        <masterLabel>Auditing Engagement Type Bucket</masterLabel>
+        <nullTreatment>n</nullTreatment>
+        <sourceColumnName>Cluster__c.FSE__r.Activities__r$Engagement_Type__c</sourceColumnName>
+        <useOther>false</useOther>
+        <values>
+            <sourceValues>
+                <sourceValue>Request Received</sourceValue>
+            </sourceValues>
+            <value>Request Received</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Initial Inspection</sourceValue>
+            </sourceValues>
+            <value>Initial Inspection</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>No Requirement Letter</sourceValue>
+            </sourceValues>
+            <value>No Requirement Letter</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>First Letter</sourceValue>
+            </sourceValues>
+            <value>First Letter</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Process Contact 1</sourceValue>
+            </sourceValues>
+            <value>Process Contact 1</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Process Contact 2</sourceValue>
+            </sourceValues>
+            <value>Process Contact 2</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Reminder Letter</sourceValue>
+            </sourceValues>
+            <value>Reminder Letter</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Process Contact 3</sourceValue>
+            </sourceValues>
+            <value>Process Contact 3</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Final Notice</sourceValue>
+            </sourceValues>
+            <value>Final Notice</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Grease Trap Plans Received</sourceValue>
+            </sourceValues>
+            <value>Grease Trap Plans Received</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Grease Trap Plan Rejection</sourceValue>
+            </sourceValues>
+            <value>Grease Trap Plan Rejection</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Notice of Compliance</sourceValue>
+            </sourceValues>
+            <value>Notice of Compliance</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Added to Risk Register</sourceValue>
+            </sourceValues>
+            <value>Risk Register</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Case Suspended</sourceValue>
+            </sourceValues>
+            <value>Case Suspended</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Grease Trap Installation Approval</sourceValue>
+            </sourceValues>
+            <value>Grease Trap Installation Approval</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Grease Trap Plan Approval Letter</sourceValue>
+            </sourceValues>
+            <value>Grease Trap Plan Approval Letter</value>
+        </values>
+    </buckets>
+    <chart>
+        <backgroundColor1>#FFFFFF</backgroundColor1>
+        <backgroundColor2>#FFFFFF</backgroundColor2>
+        <backgroundFadeDir>Diagonal</backgroundFadeDir>
+        <chartSummaries>
+            <axisBinding>y</axisBinding>
+            <column>RowCount</column>
+        </chartSummaries>
+        <chartType>HorizontalBar</chartType>
+        <enableHoverLabels>false</enableHoverLabels>
+        <expandOthers>true</expandOthers>
+        <groupingColumn>Cluster__c.FSE__r$Name</groupingColumn>
+        <location>CHART_BOTTOM</location>
+        <showAxisLabels>true</showAxisLabels>
+        <showPercentage>false</showPercentage>
+        <showTotal>false</showTotal>
+        <showValues>false</showValues>
+        <size>Medium</size>
+        <summaryAxisRange>Auto</summaryAxisRange>
+        <textColor>#000000</textColor>
+        <textSize>12</textSize>
+        <titleColor>#000000</titleColor>
+        <titleSize>18</titleSize>
+    </chart>
+    <columns>
+        <field>Cluster__c.FSE__r.Activities__r$Id</field>
+    </columns>
+    <columns>
+        <field>Cluster__c.FSE__r.Activities__r$ActivityDate</field>
+    </columns>
+    <columns>
+        <field>Cluster__c.FSE__r.Activities__r$Subject</field>
+    </columns>
+    <columns>
+        <field>Cluster__c.FSE__r.Activities__r$Engagement_Type__c</field>
+    </columns>
+    <columns>
+        <field>Cluster__c.FSE__r.Activities__r$FSE_ID__c</field>
+    </columns>
+    <columns>
+        <field>Cluster__c$Owner</field>
+    </columns>
+    <columns>
+        <field>Cluster__c.FSE__r$Compliance_Status__c</field>
+    </columns>
+    <columns>
+        <field>Cluster__c$Client__c</field>
+    </columns>
+    <currency>EUR</currency>
+    <filter>
+        <criteriaItems>
+            <column>Cluster__c.FSE__r$Business_Type__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>notEqual</operator>
+            <value>Non-FSE</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>Cluster__c.FSE__r$Engagement_Status__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>notEqual</operator>
+            <value>Ceased Trading</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>Cluster__c.FSE__r.Activities__r$IsTask</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>1</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Matrix</format>
+    <groupingsAcross>
+        <dateGranularity>Day</dateGranularity>
+        <field>BucketField_9183948</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsAcross>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Cluster__c.FSE__r$Name</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Cluster__c.FSE__r$Engagement_Status__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>Auditing Report - Engagement Status</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>Activities_with_Cluster_and_FSE_Custom__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>false</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>Cluster__c$CreatedDate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

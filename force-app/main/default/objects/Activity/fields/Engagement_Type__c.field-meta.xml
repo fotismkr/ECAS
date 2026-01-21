@@ -1,0 +1,948 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Engagement_Type__c</fullName>
+    <defaultValue>&quot;--None--&quot;</defaultValue>
+    <description>DO NOT REORDER THIS FIELD IT HAS A CUSTOM ORDER</description>
+    <label>Engagement Type</label>
+    <required>false</required>
+    <trackFeedHistory>true</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Department__c</controllingField>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>Accompanied Visit</fullName>
+                <default>false</default>
+                <label>Accompanied Visit</label>
+            </value>
+            <value>
+                <fullName>Added to Risk Register</fullName>
+                <default>false</default>
+                <label>Added to Risk Register</label>
+            </value>
+            <value>
+                <fullName>Asset Handover</fullName>
+                <default>false</default>
+                <label>Asset Handover</label>
+            </value>
+            <value>
+                <fullName>Attempted Monitoring Inspection</fullName>
+                <default>false</default>
+                <label>Attempted Monitoring Inspection</label>
+            </value>
+            <value>
+                <fullName>Billing Cancelled</fullName>
+                <default>false</default>
+                <label>Billing Cancelled</label>
+            </value>
+            <value>
+                <fullName>Billing Collated</fullName>
+                <default>false</default>
+                <label>Billing Collated</label>
+            </value>
+            <value>
+                <fullName>Billing Issued</fullName>
+                <default>false</default>
+                <label>Billing Issued</label>
+            </value>
+            <value>
+                <fullName>Billing Reminder Letter</fullName>
+                <default>false</default>
+                <label>Billing Reminder Letter</label>
+            </value>
+            <value>
+                <fullName>Case Suspended</fullName>
+                <default>false</default>
+                <label>Case Suspended</label>
+            </value>
+            <value>
+                <fullName>Ceased Trading</fullName>
+                <default>false</default>
+                <label>Ceased Trading</label>
+            </value>
+            <value>
+                <fullName>Client Closed</fullName>
+                <default>false</default>
+                <label>Client Closed</label>
+            </value>
+            <value>
+                <fullName>Client Meeting</fullName>
+                <default>false</default>
+                <label>Client Meeting</label>
+            </value>
+            <value>
+                <fullName>Client System Check</fullName>
+                <default>false</default>
+                <label>Client System Check</label>
+            </value>
+            <value>
+                <fullName>Closing Letter</fullName>
+                <default>false</default>
+                <label>Closing Letter</label>
+            </value>
+            <value>
+                <fullName>Collating Prosecution</fullName>
+                <default>false</default>
+                <label>Collating Prosecution</label>
+            </value>
+            <value>
+                <fullName>Complaint Received</fullName>
+                <default>false</default>
+                <label>Complaint Received</label>
+            </value>
+            <value>
+                <fullName>Compliance Support Letter</fullName>
+                <default>false</default>
+                <label>Compliance Support Letter</label>
+            </value>
+            <value>
+                <fullName>Compliance Support Meeting</fullName>
+                <default>false</default>
+                <label>Compliance Support Meeting</label>
+            </value>
+            <value>
+                <fullName>Connectivity Survey complete</fullName>
+                <default>false</default>
+                <label>Connectivity Survey complete</label>
+            </value>
+            <value>
+                <fullName>Cost Recovery Final Debt Referral Notice</fullName>
+                <default>false</default>
+                <label>Cost Recovery Final Debt Referral Notice</label>
+            </value>
+            <value>
+                <fullName>Cost Recovery Final Notice</fullName>
+                <default>false</default>
+                <label>Cost Recovery Final Notice</label>
+            </value>
+            <value>
+                <fullName>Cost Recovery First Letter</fullName>
+                <default>false</default>
+                <label>Cost Recovery First Letter</label>
+            </value>
+            <value>
+                <fullName>Cost Recovery Reminder Letter</fullName>
+                <default>false</default>
+                <label>Cost Recovery Reminder Letter</label>
+            </value>
+            <value>
+                <fullName>Costs Collated</fullName>
+                <default>false</default>
+                <label>Costs Collated</label>
+            </value>
+            <value>
+                <fullName>Credit Safe Check</fullName>
+                <default>false</default>
+                <label>Credit Safe Check</label>
+            </value>
+            <value>
+                <fullName>Detailed Designs</fullName>
+                <default>false</default>
+                <label>Detailed Designs</label>
+            </value>
+            <value>
+                <fullName>Enforcement</fullName>
+                <default>false</default>
+                <label>Enforcement</label>
+            </value>
+            <value>
+                <fullName>Enforcement Panel</fullName>
+                <default>false</default>
+                <label>Enforcement Panel</label>
+            </value>
+            <value>
+                <fullName>Evidence Pack Created</fullName>
+                <default>false</default>
+                <label>Evidence Pack Created</label>
+            </value>
+            <value>
+                <fullName>Final Letter No Requirement</fullName>
+                <default>false</default>
+                <label>Final Letter No Requirement</label>
+            </value>
+            <value>
+                <fullName>Final Notice</fullName>
+                <default>false</default>
+                <label>Final Notice</label>
+            </value>
+            <value>
+                <fullName>First Letter</fullName>
+                <default>false</default>
+                <label>First Letter</label>
+            </value>
+            <value>
+                <fullName>First Letter- Trap Installed and Maintained</fullName>
+                <default>false</default>
+                <label>First Letter- Trap Installed and Maintained</label>
+            </value>
+            <value>
+                <fullName>Further Information Required</fullName>
+                <default>false</default>
+                <label>Further Information Required</label>
+            </value>
+            <value>
+                <fullName>Grease Trap Approval Without Plans</fullName>
+                <default>false</default>
+                <label>Grease Trap Approval Without Plans</label>
+            </value>
+            <value>
+                <fullName>Grease Trap Installation Approval</fullName>
+                <default>false</default>
+                <label>Grease Trap Installation Approval</label>
+            </value>
+            <value>
+                <fullName>Grease Trap Installation Approval Without Plans</fullName>
+                <default>false</default>
+                <label>Grease Trap Installation Approval Without Plans</label>
+            </value>
+            <value>
+                <fullName>Grease Trap Installation Reminder</fullName>
+                <default>false</default>
+                <label>Grease Trap Installation Reminder</label>
+            </value>
+            <value>
+                <fullName>Grease Trap Plan Approval</fullName>
+                <default>false</default>
+                <label>Grease Trap Plan Approval</label>
+            </value>
+            <value>
+                <fullName>Grease Trap Plan Approval Letter</fullName>
+                <default>false</default>
+                <label>Grease Trap Plan Approval Letter</label>
+            </value>
+            <value>
+                <fullName>Grease Trap Plan Rejection</fullName>
+                <default>false</default>
+                <label>Grease Trap Plan Rejection</label>
+            </value>
+            <value>
+                <fullName>Grease Trap Plans Received</fullName>
+                <default>false</default>
+                <label>Grease Trap Plans Received</label>
+            </value>
+            <value>
+                <fullName>Ground Truthing</fullName>
+                <default>false</default>
+                <label>Ground Truthing</label>
+            </value>
+            <value>
+                <fullName>Incoming Call Contractor</fullName>
+                <default>false</default>
+                <label>Incoming Call Contractor</label>
+            </value>
+            <value>
+                <fullName>Incoming Call NHH</fullName>
+                <default>false</default>
+                <label>Incoming Call NHH</label>
+            </value>
+            <value>
+                <fullName>Incoming Call STW</fullName>
+                <default>false</default>
+                <label>Incoming Call STW</label>
+            </value>
+            <value>
+                <fullName>Incoming Contractor</fullName>
+                <default>false</default>
+                <label>Incoming Contractor</label>
+            </value>
+            <value>
+                <fullName>Incoming E-mail</fullName>
+                <default>false</default>
+                <label>Incoming E-mail</label>
+            </value>
+            <value>
+                <fullName>Incoming NHH</fullName>
+                <default>false</default>
+                <label>Incoming NHH</label>
+            </value>
+            <value>
+                <fullName>Incoming Phone</fullName>
+                <default>false</default>
+                <label>Incoming Phone</label>
+            </value>
+            <value>
+                <fullName>Incoming SMS</fullName>
+                <default>false</default>
+                <label>Incoming SMS</label>
+            </value>
+            <value>
+                <fullName>Initial Inspection</fullName>
+                <default>false</default>
+                <label>Initial Inspection</label>
+            </value>
+            <value>
+                <fullName>Initial Inspection Attempt 1</fullName>
+                <default>false</default>
+                <label>Initial Inspection Attempt 1</label>
+            </value>
+            <value>
+                <fullName>Initial Inspection Attempt 2</fullName>
+                <default>false</default>
+                <label>Initial Inspection Attempt 2</label>
+            </value>
+            <value>
+                <fullName>Initial Inspection No Requirement</fullName>
+                <default>false</default>
+                <label>Initial Inspection No Requirement</label>
+            </value>
+            <value>
+                <fullName>Initial Letter No Requirement</fullName>
+                <default>false</default>
+                <label>Initial Letter No Requirement</label>
+            </value>
+            <value>
+                <fullName>Intention to Recharge Letter</fullName>
+                <default>false</default>
+                <label>Intention to Recharge Letter</label>
+            </value>
+            <value>
+                <fullName>Introduction Letter</fullName>
+                <default>false</default>
+                <label>Introduction Letter</label>
+            </value>
+            <value>
+                <fullName>Invoice Cancelled</fullName>
+                <default>false</default>
+                <label>Invoice Cancelled</label>
+            </value>
+            <value>
+                <fullName>Invoice Paid in Full</fullName>
+                <default>false</default>
+                <label>Invoice Paid in Full</label>
+            </value>
+            <value>
+                <fullName>Invoice Payment Made</fullName>
+                <default>false</default>
+                <label>Invoice Payment Made</label>
+            </value>
+            <value>
+                <fullName>Invoice Verified</fullName>
+                <default>false</default>
+                <label>Invoice Verified</label>
+            </value>
+            <value>
+                <fullName>LBA Letter</fullName>
+                <default>false</default>
+                <label>LBA Letter</label>
+            </value>
+            <value>
+                <fullName>Legal Referral</fullName>
+                <default>false</default>
+                <label>Legal Referral</label>
+            </value>
+            <value>
+                <fullName>Meeting Contractor</fullName>
+                <default>false</default>
+                <label>Meeting Contractor</label>
+            </value>
+            <value>
+                <fullName>Meeting NHH</fullName>
+                <default>false</default>
+                <label>Meeting NHH</label>
+            </value>
+            <value>
+                <fullName>Meeting STW</fullName>
+                <default>false</default>
+                <label>Meeting STW</label>
+            </value>
+            <value>
+                <fullName>Monitoring &amp; Sampling Inspection</fullName>
+                <default>false</default>
+                <label>Monitoring &amp; Sampling Inspection</label>
+            </value>
+            <value>
+                <fullName>Monitoring Inspection</fullName>
+                <default>false</default>
+                <label>Monitoring Inspection</label>
+            </value>
+            <value>
+                <fullName>Monitoring Letter</fullName>
+                <default>false</default>
+                <label>Monitoring Letter</label>
+            </value>
+            <value>
+                <fullName>Monitoring Service</fullName>
+                <default>false</default>
+                <label>Monitoring Service</label>
+            </value>
+            <value>
+                <fullName>NHH Not Viable</fullName>
+                <default>false</default>
+                <label>NHH Not Viable</label>
+            </value>
+            <value>
+                <fullName>NHH Withdrawal</fullName>
+                <default>false</default>
+                <label>NHH Withdrawal</label>
+            </value>
+            <value>
+                <fullName>-- None --</fullName>
+                <default>true</default>
+                <label>-- None --</label>
+            </value>
+            <value>
+                <fullName>No Requirement Inspection</fullName>
+                <default>false</default>
+                <label>No Requirement Inspection</label>
+            </value>
+            <value>
+                <fullName>No Requirement Letter</fullName>
+                <default>false</default>
+                <label>No Requirement Letter</label>
+            </value>
+            <value>
+                <fullName>Notice of Compliance</fullName>
+                <default>false</default>
+                <label>Notice of Compliance</label>
+            </value>
+            <value>
+                <fullName>Notice of Dosing</fullName>
+                <default>false</default>
+                <label>Notice of Dosing</label>
+            </value>
+            <value>
+                <fullName>Notice of Undersized</fullName>
+                <default>false</default>
+                <label>Notice of Undersized</label>
+            </value>
+            <value>
+                <fullName>Outgoing Call Contractor</fullName>
+                <default>false</default>
+                <label>Outgoing Call Contractor</label>
+            </value>
+            <value>
+                <fullName>Outgoing Call NHH</fullName>
+                <default>false</default>
+                <label>Outgoing Call NHH</label>
+            </value>
+            <value>
+                <fullName>Outgoing Call STW</fullName>
+                <default>false</default>
+                <label>Outgoing Call STW</label>
+            </value>
+            <value>
+                <fullName>Outgoing Contractor</fullName>
+                <default>false</default>
+                <label>Outgoing Contractor</label>
+            </value>
+            <value>
+                <fullName>Outgoing E-mail</fullName>
+                <default>false</default>
+                <label>Outgoing E-mail</label>
+            </value>
+            <value>
+                <fullName>Outgoing NHH</fullName>
+                <default>false</default>
+                <label>Outgoing NHH</label>
+            </value>
+            <value>
+                <fullName>Outgoing Phone</fullName>
+                <default>false</default>
+                <label>Outgoing Phone</label>
+            </value>
+            <value>
+                <fullName>Outgoing SMS</fullName>
+                <default>false</default>
+                <label>Outgoing SMS</label>
+            </value>
+            <value>
+                <fullName>Outline Designs</fullName>
+                <default>false</default>
+                <label>Outline Designs</label>
+            </value>
+            <value>
+                <fullName>Outline Designs Received</fullName>
+                <default>false</default>
+                <label>Outline Designs Received</label>
+            </value>
+            <value>
+                <fullName>Payment Plan Final Reminder Letter</fullName>
+                <default>false</default>
+                <label>Payment Plan Final Reminder Letter</label>
+            </value>
+            <value>
+                <fullName>Payment Plan First Letter</fullName>
+                <default>false</default>
+                <label>Payment Plan First Letter</label>
+            </value>
+            <value>
+                <fullName>Payment Plan Reminder Letter</fullName>
+                <default>false</default>
+                <label>Payment Plan Reminder Letter</label>
+            </value>
+            <value>
+                <fullName>Permitted</fullName>
+                <default>false</default>
+                <label>Permitted</label>
+            </value>
+            <value>
+                <fullName>Post Recharge First Letter</fullName>
+                <default>false</default>
+                <label>Post Recharge First Letter</label>
+            </value>
+            <value>
+                <fullName>Post Recharge Visit</fullName>
+                <default>false</default>
+                <label>Post Recharge Visit</label>
+            </value>
+            <value>
+                <fullName>Process Contact 1</fullName>
+                <default>false</default>
+                <label>Process Contact 1</label>
+            </value>
+            <value>
+                <fullName>Process Contact 2</fullName>
+                <default>false</default>
+                <label>Process Contact 2</label>
+            </value>
+            <value>
+                <fullName>Process Contact 3</fullName>
+                <default>false</default>
+                <label>Process Contact 3</label>
+            </value>
+            <value>
+                <fullName>Prosecution Referral</fullName>
+                <default>false</default>
+                <label>Prosecution Referral</label>
+            </value>
+            <value>
+                <fullName>Recharge Contact 1</fullName>
+                <default>false</default>
+                <label>Recharge Contact 1</label>
+            </value>
+            <value>
+                <fullName>Recharge Contact 2</fullName>
+                <default>false</default>
+                <label>Recharge Contact 2</label>
+            </value>
+            <value>
+                <fullName>Recharge Contact 3</fullName>
+                <default>false</default>
+                <label>Recharge Contact 3</label>
+            </value>
+            <value>
+                <fullName>Recharge Not Viable</fullName>
+                <default>false</default>
+                <label>Recharge Not Viable</label>
+            </value>
+            <value>
+                <fullName>Refusal of Entry Letter</fullName>
+                <default>false</default>
+                <label>Refusal of Entry Letter</label>
+            </value>
+            <value>
+                <fullName>Reminder Letter</fullName>
+                <default>false</default>
+                <label>Reminder Letter</label>
+            </value>
+            <value>
+                <fullName>Reminder Letter No Requirement</fullName>
+                <default>false</default>
+                <label>Reminder Letter No Requirement</label>
+            </value>
+            <value>
+                <fullName>Repeat Incident Identified</fullName>
+                <default>false</default>
+                <label>Repeat Incident Identified</label>
+            </value>
+            <value>
+                <fullName>Request Received</fullName>
+                <default>false</default>
+                <label>Request Received</label>
+            </value>
+            <value>
+                <fullName>Retailer Notified</fullName>
+                <default>false</default>
+                <label>Retailer Notified</label>
+            </value>
+            <value>
+                <fullName>Review</fullName>
+                <default>false</default>
+                <label>Review</label>
+            </value>
+            <value>
+                <fullName>Review meeting</fullName>
+                <default>false</default>
+                <label>Review meeting</label>
+            </value>
+            <value>
+                <fullName>Risk Register</fullName>
+                <default>false</default>
+                <label>Risk Register</label>
+            </value>
+            <value>
+                <fullName>Sizing Verification Letter</fullName>
+                <default>false</default>
+                <label>Sizing Verification Letter</label>
+            </value>
+            <value>
+                <fullName>Topography</fullName>
+                <default>false</default>
+                <label>Topography</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>Collating Prosecution</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Complaint Received</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Compliance Support Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>Cost Recovery Final Debt Referral Notice</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>Cost Recovery Final Notice</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>Cost Recovery First Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>Cost Recovery Reminder Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>Costs Collated</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>Credit Safe Check</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Enforcement Panel</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>Evidence Pack Created</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>Further Information Required</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Incoming E-mail</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Incoming Phone</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Incoming SMS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>Intention to Recharge Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>Invoice Cancelled</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>Invoice Paid in Full</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>Invoice Payment Made</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>Invoice Verified</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>LBA Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>Legal Referral</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Outgoing E-mail</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <controllingFieldValue>SuDs</controllingFieldValue>
+            <valueName>Outgoing NHH</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Outgoing Phone</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Outgoing SMS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>Payment Plan Final Reminder Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>Payment Plan First Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>Payment Plan Reminder Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>Prosecution Referral</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>Recharge Contact 1</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>Recharge Contact 2</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>Recharge Contact 3</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cost Recovery</controllingFieldValue>
+            <valueName>Recharge Not Viable</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Accompanied Visit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Added to Risk Register</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Attempted Monitoring Inspection</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Case Suspended</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Ceased Trading</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Client Closed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Client Meeting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Client System Check</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Closing Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Compliance Support Meeting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Final Letter No Requirement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Final Notice</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>First Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>First Letter- Trap Installed and Maintained</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Grease Trap Installation Approval</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Grease Trap Installation Approval Without Plans</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Grease Trap Installation Reminder</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Grease Trap Plan Approval Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Grease Trap Plan Rejection</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Grease Trap Plans Received</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Initial Inspection</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Initial Inspection Attempt 1</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Initial Inspection Attempt 2</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Initial Letter No Requirement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Introduction Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Monitoring &amp; Sampling Inspection</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Monitoring Inspection</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Monitoring Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>No Requirement Inspection</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>No Requirement Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Notice of Compliance</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Notice of Dosing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Notice of Undersized</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Post Recharge First Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Post Recharge Visit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Process Contact 1</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Process Contact 2</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Process Contact 3</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Refusal of Entry Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Reminder Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Reminder Letter No Requirement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Repeat Incident Identified</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Request Received</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Sizing Verification Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SuDs</controllingFieldValue>
+            <valueName>Connectivity Survey complete</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SuDs</controllingFieldValue>
+            <valueName>Incoming Contractor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SuDs</controllingFieldValue>
+            <valueName>Incoming NHH</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SuDs</controllingFieldValue>
+            <valueName>Meeting Contractor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SuDs</controllingFieldValue>
+            <valueName>Meeting NHH</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SuDs</controllingFieldValue>
+            <valueName>NHH Not Viable</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SuDs</controllingFieldValue>
+            <valueName>NHH Withdrawal</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SuDs</controllingFieldValue>
+            <valueName>Outgoing Contractor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SuDs</controllingFieldValue>
+            <valueName>Outline Designs Received</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SuDs</controllingFieldValue>
+            <valueName>Review meeting</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

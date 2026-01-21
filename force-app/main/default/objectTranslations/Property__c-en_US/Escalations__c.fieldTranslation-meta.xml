@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Escalations --></label>
+    <name>Escalations__c</name>
+    <picklistValues>
+        <masterLabel>Billing Query</masterLabel>
+        <translation><!-- Billing Query --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Defect Query</masterLabel>
+        <translation><!-- Defect Query --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Flooding Query</masterLabel>
+        <translation><!-- Flooding Query --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GSS Query</masterLabel>
+        <translation><!-- GSS Query --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Leak Query</masterLabel>
+        <translation><!-- Leak Query --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manhole Lifted - Blocked</masterLabel>
+        <translation><!-- Manhole Lifted - Blocked --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manhole Lifted - Clear</masterLabel>
+        <translation><!-- Manhole Lifted - Clear --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Open Job Query</masterLabel>
+        <translation><!-- Open Job Query --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Supply Query</masterLabel>
+        <translation><!-- Supply Query --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

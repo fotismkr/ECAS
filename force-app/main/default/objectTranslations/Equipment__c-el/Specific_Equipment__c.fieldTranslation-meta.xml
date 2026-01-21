@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Ειδικός εξοπλισμός</label>
+    <name>Specific_Equipment__c</name>
+    <picklistValues>
+        <masterLabel>Boiling pan 25 mm outlet</masterLabel>
+        <translation>Τηγάνι βρασμού 25 mm έξοδος</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Boiling pan 50 mm outlet</masterLabel>
+        <translation>Τηγάνι βρασμού 50 mm έξοδος</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bratt pan</masterLabel>
+        <translation>Ανατρεπόμενο Τηγάνι</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Combi oven</masterLabel>
+        <translation>Κυκλοθερμικός Φούρνος</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Decarboniser</masterLabel>
+        <translation>Decarboniser</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dishwasher</masterLabel>
+        <translation>Πλυντήριο πιάτων</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Drain-off conveyers</masterLabel>
+        <translation>Κανάλι αποστράγγισης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Floor drains</masterLabel>
+        <translation>Σιφόνι δαπέδου</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hand wash sink</masterLabel>
+        <translation>Λάντζα χεριών</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Macerator</masterLabel>
+        <translation>Πολτοποιητής</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mop sink</masterLabel>
+        <translation>Νεροχύτης σφουγγαρίστρας</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation>Άλλο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pot Wash Sink (Double)</masterLabel>
+        <translation>Λάντζα πλύσης σκευών (Διπλή)</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pot Wash Sink (Single)</masterLabel>
+        <translation>Λάντζα πλύσης σκευών (Μονή)</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pot Wash Sink (Triple)</masterLabel>
+        <translation>Λάντζα πλύσης σκευών (Τριπλή)</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Potato rumbler</masterLabel>
+        <translation>Αποφλοιωτής πατατών</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Preparation sink (double)</masterLabel>
+        <translation>Λάντζα προετοιμασίας (Διπλή)</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Preparation sink (single)</masterLabel>
+        <translation>Λάντζα προετοιμασίας (Μονή)</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rinsing sink (mugs/glass etc)</masterLabel>
+        <translation>Λάντζα πρόπλυσης (κούπες/ποτήρι κ.λπ.)</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wok station (0-7)</masterLabel>
+        <translation>Σταθμός Wok (0-7)</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wok station (8+)</masterLabel>
+        <translation>Σταθμός Wok (8+)</translation>
+    </picklistValues>
+</CustomFieldTranslation>

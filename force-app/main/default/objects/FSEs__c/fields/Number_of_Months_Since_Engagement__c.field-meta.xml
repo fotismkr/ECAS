@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Number_of_Months_Since_Engagement__c</fullName>
+    <externalId>false</externalId>
+    <formula>ROUND(((YEAR(Today()) - YEAR( Date_of_Grease_Trap_Approval__c ))*12) + (MONTH(Today()) - MONTH( Date_of_Grease_Trap_Approval__c )),1)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Number of Months Since Engagement Status</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

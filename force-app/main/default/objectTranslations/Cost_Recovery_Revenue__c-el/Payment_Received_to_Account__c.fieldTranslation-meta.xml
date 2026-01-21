@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Λήψη πληρωμής στον λογαριασμό</label>
+    <name>Payment_Received_to_Account__c</name>
+    <picklistValues>
+        <masterLabel>3rd Party Debt Recovery Account</masterLabel>
+        <translation>Λογαριασμός ανάκτησης χρέους τρίτου μέρους</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client Account</masterLabel>
+        <translation>Λογαριασμός πελάτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ECAS Account</masterLabel>
+        <translation>Λογαριασμός ECAS</translation>
+    </picklistValues>
+</CustomFieldTranslation>

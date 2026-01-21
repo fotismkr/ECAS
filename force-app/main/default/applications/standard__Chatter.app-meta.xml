@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <defaultLandingTab>standard-Chatter</defaultLandingTab>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <tabs>standard-Chatter</tabs>
+    <tabs>standard-File</tabs>
+    <tabs>Cluster__c</tabs>
+    <tabs>Chain__c</tabs>
+    <tabs>FSEs__c</tabs>
+    <tabs>Complaint_History__c</tabs>
+    <tabs>Cost_Recovery__c</tabs>
+    <tabs>Cost_Recovery_Revenue__c</tabs>
+    <tabs>Domestic_Street__c</tabs>
+    <tabs>Equipment__c</tabs>
+    <tabs>GT_Installation__c</tabs>
+    <tabs>Mitigation__c</tabs>
+    <tabs>Operational_Cost__c</tabs>
+    <tabs>Property__c</tabs>
+    <tabs>Repeat_Incident__c</tabs>
+    <tabs>Survey__c</tabs>
+    <tabs>Ventilation__c</tabs>
+    <tabs>Waste_Oil__c</tabs>
+    <tabs>FOG_File__c</tabs>
+    <tabs>Engagement_History__c</tabs>
+</CustomApplication>

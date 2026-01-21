@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Κατάσταση τιμολογίου</label>
+    <name>Invoice_Status__c</name>
+    <picklistValues>
+        <masterLabel>CR Final Debt Referral Notice</masterLabel>
+        <translation>Ειδοποίηση παραπομπής τελικού χρέους CR</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CR Final Notice</masterLabel>
+        <translation>Τελική ειδοποίηση CR</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CR First Letter</masterLabel>
+        <translation>Πρώτη επιστολή CR</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CR Paid in Full</masterLabel>
+        <translation>Πλήρης πληρωμή CR</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CR Payment Plan Agreed</masterLabel>
+        <translation>Συμφωνήθηκε σχέδιο πληρωμής CR</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CR Reminder Letter</masterLabel>
+        <translation>Υπενθύυμιστηκή επιστολή CR</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cancelled</masterLabel>
+        <translation>Ακύρωση</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Collating Prosecution</masterLabel>
+        <translation>Προετοιμασία δίωξης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Legal Referral</masterLabel>
+        <translation>Νομική παραπομπή</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Prosecution Referral</masterLabel>
+        <translation>Παραπομπή εισαγγελίας</translation>
+    </picklistValues>
+</CustomFieldTranslation>

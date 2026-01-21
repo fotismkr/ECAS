@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Client_Picklist__c</fullName>
+    <label>Client Picklist</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>EYATH</fullName>
+                <default>false</default>
+                <label>EYATH</label>
+            </value>
+            <value>
+                <fullName>ΕΥΑΘ_SM</fullName>
+                <default>false</default>
+                <label>ΕΥΑΘ_SM</label>
+            </value>
+            <value>
+                <fullName>BPI Test Client</fullName>
+                <default>false</default>
+                <label>BPI Test Client</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

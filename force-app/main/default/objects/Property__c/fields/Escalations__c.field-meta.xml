@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Escalations__c</fullName>
+    <label>Escalations</label>
+    <required>false</required>
+    <trackFeedHistory>true</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Billing Query</fullName>
+                <default>false</default>
+                <label>Billing Query</label>
+            </value>
+            <value>
+                <fullName>Defect Query</fullName>
+                <default>false</default>
+                <label>Defect Query</label>
+            </value>
+            <value>
+                <fullName>Flooding Query</fullName>
+                <default>false</default>
+                <label>Flooding Query</label>
+            </value>
+            <value>
+                <fullName>GSS Query</fullName>
+                <default>false</default>
+                <label>GSS Query</label>
+            </value>
+            <value>
+                <fullName>Leak Query</fullName>
+                <default>false</default>
+                <label>Leak Query</label>
+            </value>
+            <value>
+                <fullName>Open Job Query</fullName>
+                <default>false</default>
+                <label>Open Job Query</label>
+            </value>
+            <value>
+                <fullName>Supply Query</fullName>
+                <default>false</default>
+                <label>Supply Query</label>
+            </value>
+            <value>
+                <fullName>Manhole Lifted - Blocked</fullName>
+                <default>false</default>
+                <label>Manhole Lifted - Blocked</label>
+            </value>
+            <value>
+                <fullName>Manhole Lifted - Clear</fullName>
+                <default>false</default>
+                <label>Manhole Lifted - Clear</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Specific Equipment --></label>
+    <name>Specific_Equipment__c</name>
+    <picklistValues>
+        <masterLabel>Boiling pan 25 mm outlet</masterLabel>
+        <translation><!-- Boiling pan 25 mm outlet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Boiling pan 50 mm outlet</masterLabel>
+        <translation><!-- Boiling pan 50 mm outlet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bratt pan</masterLabel>
+        <translation><!-- Bratt pan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Combi oven</masterLabel>
+        <translation><!-- Combi oven --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Decarboniser</masterLabel>
+        <translation><!-- Decarboniser --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dishwasher</masterLabel>
+        <translation><!-- Dishwasher --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Drain-off conveyers</masterLabel>
+        <translation><!-- Drain-off conveyers --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Floor drains</masterLabel>
+        <translation><!-- Floor drains --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hand wash sink</masterLabel>
+        <translation><!-- Hand wash sink --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Macerator</masterLabel>
+        <translation><!-- Macerator --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mop sink</masterLabel>
+        <translation><!-- Mop sink --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pot Wash Sink (Double)</masterLabel>
+        <translation><!-- Pot Wash Sink (Double) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pot Wash Sink (Single)</masterLabel>
+        <translation><!-- Pot Wash Sink (Single) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pot Wash Sink (Triple)</masterLabel>
+        <translation><!-- Pot Wash Sink (Triple) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Potato rumbler</masterLabel>
+        <translation><!-- Potato rumbler --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Preparation sink (double)</masterLabel>
+        <translation><!-- Preparation sink (double) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Preparation sink (single)</masterLabel>
+        <translation><!-- Preparation sink (single) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rinsing sink (mugs/glass etc)</masterLabel>
+        <translation><!-- Rinsing sink (mugs/glass etc) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wok station (0-7)</masterLabel>
+        <translation><!-- Wok station (0-7) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wok station (8+)</masterLabel>
+        <translation><!-- Wok station (8+) --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

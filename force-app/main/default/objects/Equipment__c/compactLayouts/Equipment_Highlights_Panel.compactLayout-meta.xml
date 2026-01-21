@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Equipment_Highlights_Panel</fullName>
+    <fields>Name</fields>
+    <fields>Length_mm__c</fields>
+    <fields>Depth_mm__c</fields>
+    <fields>Width_mm__c</fields>
+    <fields>Equipment_Mitigation_Notes__c</fields>
+    <fields>Contamination_Area_Description__c</fields>
+    <label>Equipment Highlights Panel</label>
+</CompactLayout>

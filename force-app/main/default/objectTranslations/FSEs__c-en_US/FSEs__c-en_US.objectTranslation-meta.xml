@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>FSE</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>FSEs</value>
+    </caseValues>
+    <layouts>
+        <layout>FSE Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Location Information --></label>
+            <section>Location Information</section>
+        </sections>
+        <sections>
+            <label><!-- Reporting Fields --></label>
+            <section>Reporting Fields</section>
+        </sections>
+    </layouts>
+    <quickActions>
+        <label><!-- Create New Event --></label>
+        <name>CreateNewEvent</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Create New Task --></label>
+        <name>NewFSETask</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- New Contact --></label>
+        <name>New_Contact</name>
+    </quickActions>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

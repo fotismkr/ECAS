@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Compliance Status --></label>
+    <name>Compliance_Status__c</name>
+    <picklistValues>
+        <masterLabel>Compliant</masterLabel>
+        <translation><!-- Compliant --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Compliant (Dosing)</masterLabel>
+        <translation><!-- Compliant (Dosing) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Compliant (No Requirement)</masterLabel>
+        <translation><!-- Compliant (No Requirement) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Compliant (Self Certified)</masterLabel>
+        <translation><!-- Compliant (Self Certified) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Compliant (Self-Certified) (No Requirement)</masterLabel>
+        <translation><!-- Compliant (Self-Certified) (No Requirement) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Compliant (Undersized)</masterLabel>
+        <translation><!-- Compliant (Undersized) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non-Compliant</masterLabel>
+        <translation><!-- Non-Compliant --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

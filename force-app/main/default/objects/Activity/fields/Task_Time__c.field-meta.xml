@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Task_Time__c</fullName>
+    <defaultValue>TIMEVALUE(NOW() + 2/24)</defaultValue>
+    <description>TIMEVALUE(NOW() + 2/24)
+
+If you want to add an hour you change the 3 to a 4 and then if you want to reduce an hour then you change the 3 to a 2.</description>
+    <inlineHelpText>Custom time value</inlineHelpText>
+    <label>Task Time</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Time</type>
+</CustomField>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Due Dates from ECASUK System --></help>
+    <label><!-- Due Dates ECASUK --></label>
+    <name>Due_Dates_ECASUK__c</name>
+</CustomFieldTranslation>

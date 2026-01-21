@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Requester --></label>
+    <name>Requester__c</name>
+    <picklistValues>
+        <masterLabel>Agent</masterLabel>
+        <translation><!-- Agent --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client Database Project</masterLabel>
+        <translation><!-- Client Database Project --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client Hotspot</masterLabel>
+        <translation><!-- Client Hotspot --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Waste</masterLabel>
+        <translation><!-- Customer Waste --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ECAS</masterLabel>
+        <translation><!-- ECAS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Finance and Planning</masterLabel>
+        <translation><!-- Finance and Planning --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Network Maintenance Services</masterLabel>
+        <translation><!-- Network Maintenance Services --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Savannah Environmental</masterLabel>
+        <translation><!-- Savannah Environmental --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trade Effluent</masterLabel>
+        <translation><!-- Trade Effluent --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Waste Water Recycling</masterLabel>
+        <translation><!-- Waste Water Recycling --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

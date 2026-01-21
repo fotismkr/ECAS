@@ -1,0 +1,457 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Κατάσταση εμπλοκής</label>
+    <name>Engagement_Type__c</name>
+    <picklistValues>
+        <masterLabel>-- None --</masterLabel>
+        <translation>--Κανένα--</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Accompanied Visit</masterLabel>
+        <translation>Συνοδευόμενη επίσκεψη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Added to Risk Register</masterLabel>
+        <translation>Προστέθηκε στο Μητρώο Κινδύνων</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Asset Handover</masterLabel>
+        <translation>Αλλαγή ιδιοκτήτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Attempted Monitoring Inspection</masterLabel>
+        <translation>Απόπειρα επίσκεψης παρακολούθησης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Billing Cancelled</masterLabel>
+        <translation>Ακύρωση χρέωσης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Billing Collated</masterLabel>
+        <translation>Συγκέντρωση κόστους</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Billing Issued</masterLabel>
+        <translation>Έκδοση λογαριασμού</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Billing Reminder Letter</masterLabel>
+        <translation>Επιστολή υπενθύμισης χρέωσης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Case Suspended</masterLabel>
+        <translation>Αναστολή υπόθεσης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ceased Trading</masterLabel>
+        <translation>Διακοπή λειτουργίας</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client Closed</masterLabel>
+        <translation>Κλειστός πελάτης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client Meeting</masterLabel>
+        <translation>Συνάντηση πελατών</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client System Check</masterLabel>
+        <translation>Έλεγχος συστήματος πελάτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Closing Letter</masterLabel>
+        <translation>Κλειτική επιστολή</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Collating Prosecution</masterLabel>
+        <translation>Συγκέντρωση στοιχείων δίωξης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Complaint Received</masterLabel>
+        <translation>Λήφθηκε παράπονο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Compliance Support Letter</masterLabel>
+        <translation>Επιστολή υποστήριξης συμμόρφωσης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Compliance Support Meeting</masterLabel>
+        <translation>Συνάντηση υποστήριξης συμμόρφωσης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Connectivity Survey complete</masterLabel>
+        <translation>Ολοκλήρωση ελέγχου συνδεσιμότητας</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cost Recovery Final Debt Referral Notice</masterLabel>
+        <translation>Τελική νομική επιστολή ανάκτησης κόστους</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cost Recovery Final Notice</masterLabel>
+        <translation>Τελική επιστολή ανάκτησης κόστους</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cost Recovery First Letter</masterLabel>
+        <translation>Αρχική επιστολή ανάκτησης κόστους</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cost Recovery Reminder Letter</masterLabel>
+        <translation>Υπενθυμιστική επιστολή ανάκτησης κόστους</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Costs Collated</masterLabel>
+        <translation>Συγκέντρωση δαπάνων</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Credit Safe Check</masterLabel>
+        <translation>Έλεγχος πιστοληπτικής κατάστασης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Detailed Designs</masterLabel>
+        <translation>Λεπτομερή Σχέδια</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Enforcement</masterLabel>
+        <translation>Επιβολή</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Enforcement Panel</masterLabel>
+        <translation>Εκτελεστική Επιτροπή</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Evidence Pack Created</masterLabel>
+        <translation>Δημιουργήθηκε πακέτο αποδεικτικών στοιχείων</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Final Letter No Requirement</masterLabel>
+        <translation>Τελική επιστολή μη απαίτησης λιποσυλλέκτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Final Notice</masterLabel>
+        <translation>Τελική επιστολή</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>First Letter</masterLabel>
+        <translation>Αρχική επιστολή</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>First Letter- Trap Installed and Maintained</masterLabel>
+        <translation>Αρχική επιστολή - Εγκατεστημένος και συντηρημένος GT</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Further Information Required</masterLabel>
+        <translation>Απαιτούνται περαιτέρω πληροφορίες</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grease Trap Approval Without Plans</masterLabel>
+        <translation>Έγκριση λιποσυλλέκτη χωρίς σχέδια</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grease Trap Installation Approval</masterLabel>
+        <translation>Έγκριση Εγκατάστασης Λιποσυλλέκτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grease Trap Installation Approval Without Plans</masterLabel>
+        <translation>Έγκριση εγκατάστασης GT χωρίς σχέδια</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grease Trap Installation Reminder</masterLabel>
+        <translation>Επιστολή υπενθύμισης εγκατάστασης λιποσυλλέκτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grease Trap Plan Approval</masterLabel>
+        <translation>Έγκριση λιποσυλλέκτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grease Trap Plan Approval Letter</masterLabel>
+        <translation>Επιστολή έγκρισης πρότασης λιποσυλλέκτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grease Trap Plan Rejection</masterLabel>
+        <translation>Επιστολή απόρριψης πρότασης λιποσυλλέκτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grease Trap Plans Received</masterLabel>
+        <translation>Λήφθηκαν σχέδια λιποσυλλέκτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ground Truthing</masterLabel>
+        <translation>Ground truthing</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Incoming Call Contractor</masterLabel>
+        <translation>Εισερχόμενη κλήση εργολάβου</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Incoming Call NHH</masterLabel>
+        <translation>Εισερχόμενη κλήση ΝΗΗ</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Incoming Call STW</masterLabel>
+        <translation>Εισερχόμενη κλήση εταιρείας ύδρευσης/αποχέτευσης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Incoming Contractor</masterLabel>
+        <translation>Εισερχόμενος εργολάβος</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Incoming E-mail</masterLabel>
+        <translation>Εισερχόμενη αλληλογραφία</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Incoming NHH</masterLabel>
+        <translation>Εισερχόμενο ΝΗΗ</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Incoming Phone</masterLabel>
+        <translation>Εισερχόμενη κλήση</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Incoming SMS</masterLabel>
+        <translation>Εισερχόμενο sms</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Initial Inspection</masterLabel>
+        <translation>Αρχική επιθεώρηση</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Initial Inspection Attempt 1</masterLabel>
+        <translation>Απόπειρα αρχικής επιθεώρησης 1</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Initial Inspection Attempt 2</masterLabel>
+        <translation>Απόπειρα αρχικής επιθεώρησης 2</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Initial Letter No Requirement</masterLabel>
+        <translation>Αρχική επιστολή μη απαίτησης λιποσυλλέκτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Intention to Recharge Letter</masterLabel>
+        <translation>Επιστολή πρόθεσης επαναχρέωσης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Introduction Letter</masterLabel>
+        <translation>Εισαγωγική επιστολή</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Invoice Cancelled</masterLabel>
+        <translation>Ακύρωση τιμολογίου</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Invoice Paid in Full</masterLabel>
+        <translation>Πλήρης εξόφληση τιμολογίου</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Invoice Payment Made</masterLabel>
+        <translation>Εξόφληση τιμολογίου εξοφλήθει</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Invoice Verified</masterLabel>
+        <translation>Επαληθευμένο τιμολόγιο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LBA Letter</masterLabel>
+        <translation>Επιστολή LBA</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Legal Referral</masterLabel>
+        <translation>Νομική παραπομπή</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Meeting Contractor</masterLabel>
+        <translation>Συνάντηση με εργολάβο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Meeting NHH</masterLabel>
+        <translation>Συνάντηση με NHH</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Meeting STW</masterLabel>
+        <translation>Συνάντηση με STW</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Monitoring &amp; Sampling Inspection</masterLabel>
+        <translation>Επιθεώρηση δειγματοληψίας και παρακολούθησης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Monitoring Inspection</masterLabel>
+        <translation>Επιθεώρηση παρακολούθησης συμμόρφωσης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Monitoring Letter</masterLabel>
+        <translation>Επιστολή παρακολούθησης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Monitoring Service</masterLabel>
+        <translation>Υπηρεσία παρακολούθησης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NHH Not Viable</masterLabel>
+        <translation>NHH μη βιώσιμη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NHH Withdrawal</masterLabel>
+        <translation>Απόσυρση ΝΗΗ</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Requirement Inspection</masterLabel>
+        <translation>Επίσκεψη μη απαίτησης λιποσυλλέκτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Requirement Letter</masterLabel>
+        <translation>Επιστολή μη απαίτησης λιποσυλλέκτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Notice of Compliance</masterLabel>
+        <translation>Επιστολή συμμόρφωσης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Notice of Dosing</masterLabel>
+        <translation>Επιστολή δοσομετρητή</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Notice of Undersized</masterLabel>
+        <translation>Επιστολή υποδιαστασιολογημένου λιποσυλλέκτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Outgoing Call Contractor</masterLabel>
+        <translation>Εξερχόμενη κλήση σε εργολάβο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Outgoing Call NHH</masterLabel>
+        <translation>Εξερχόμενη κλήση NHH</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Outgoing Call STW</masterLabel>
+        <translation>Εξερχόμενη κλήση εταιρείας ύδρευσης/αποχέτευσης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Outgoing Contractor</masterLabel>
+        <translation>Εξερχόμενος εργολάβος</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Outgoing E-mail</masterLabel>
+        <translation>Εξερχόμενο e-mail</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Outgoing NHH</masterLabel>
+        <translation>Εξερχόμενο ΝΗΗ</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Outgoing Phone</masterLabel>
+        <translation>Εξερχόμενη κλήση</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Outgoing SMS</masterLabel>
+        <translation>Εξερχόμενο sms</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Outline Designs</masterLabel>
+        <translation>Σχέδια περιγράμματος</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Outline Designs Received</masterLabel>
+        <translation>Σχέδια περιγράμματος ελήφθησαν</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Payment Plan Final Reminder Letter</masterLabel>
+        <translation>Τελική επιστολή υπενθύμισης τρόπου πληρωμής</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Payment Plan First Letter</masterLabel>
+        <translation>Αρχική επιστολή τρόπου πληρωμής</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Payment Plan Reminder Letter</masterLabel>
+        <translation>Επιστολή υπενθύμισης τρόπου πληρωμής</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Permitted</masterLabel>
+        <translation>Επιτρεπόμενο</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Post Recharge First Letter</masterLabel>
+        <translation>Αρχική επιστολή μετά χρέωσης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Post Recharge Visit</masterLabel>
+        <translation>Πρώτη επιστολή μετά χρέωσης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Process Contact 1</masterLabel>
+        <translation>Επικοινωνία διαδικασίας 1</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Process Contact 2</masterLabel>
+        <translation>Επικοινωνία διαδικασίας 2</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Process Contact 3</masterLabel>
+        <translation>Επικοινωνία διαδικασίας 3</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Prosecution Referral</masterLabel>
+        <translation>Δικαστική παραπομπή</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Recharge Contact 1</masterLabel>
+        <translation>Επικοινωνία μετακύλησης κόστους 1</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Recharge Contact 2</masterLabel>
+        <translation>Επικοινωνία μετακύλησης κόστους 2</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Recharge Contact 3</masterLabel>
+        <translation>Επικοινωνία μετακύλησης κόστους 3</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Recharge Not Viable</masterLabel>
+        <translation>Μετακύληση κόστους μη βιώσιμη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Refusal of Entry Letter</masterLabel>
+        <translation>Επιστολή άρνησης εισόδου</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reminder Letter</masterLabel>
+        <translation>Επιστολή υπενθύμισης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reminder Letter No Requirement</masterLabel>
+        <translation>Επιστολή υπενθύμισης μη απαίτησης λιποσυλλέκτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Repeat Incident Identified</masterLabel>
+        <translation>Αναγνώριση επαναλαμβανόμενου περιστατικού</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Request Received</masterLabel>
+        <translation>Αίτημα ελήφθη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Retailer Notified</masterLabel>
+        <translation>Ο πωλητής λιανικής ενημερώθηκε</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Review</masterLabel>
+        <translation>Ανασκόπηση</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Review meeting</masterLabel>
+        <translation>Συνάντηση ανασκόπησης</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Risk Register</masterLabel>
+        <translation>Εγγραφή κινδύνου</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sizing Verification Letter</masterLabel>
+        <translation>Επιστολή επαλήθευσης μεγέθους λιποσυλλέκτη</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Topography</masterLabel>
+        <translation>Τοπογραφία</translation>
+    </picklistValues>
+</CustomFieldTranslation>

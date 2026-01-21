@@ -1,0 +1,33 @@
+<apex:page >
+<h1>Αναφορά (Reports)</h1>
+<ul>
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Report/00O8e000001CugqEAC/view">Αναφορά κατάστασης εμπλοκής (Engagement Status Report)</a></li>
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Report/00O8e000001D4K6EAK/view">Αναλυτική αναφορά πλήρους ανάκτησης κόστους Νέο2 (Full Cost Recovery Detailed Report New2)</a></li>
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Report/00O8e000001Cw8zEAC/view">Έκθεση Οικονομικών και Προγραμματισμού (Finance and Planning Report)</a></li>
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Report/00O8e000001Cw8aEAC/view">FSEs χωρίς ανοιχτά ραντεβού (FSEs Without Open Appointments)</a></li>
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Report/00O8e000001Cw3UEAS/view">Αναφορά FSEs χωρίς δραστηριότητα (FSE Non-Action Report)</a></li>
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Report/00O8e000001Cw2lEAC/view">FSE στοιχεία επικοινωνίας (FSE Contact Details)</a></li> 
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Report/00O8e000001CuheEAC/view">Αναφορά λογαριασμών ανάκτησης κόστους (Cost Recovery Accounts Report)</a></li>
+</ul>  
+<h1>Πίνακας (Dashboards)</h1>
+<ul>
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Dashboard/01Z8e000000PNj5EAG/view">Δραστηριότητα επιθεωρητή - Εσωτερικό 2 (Inspector Activity - Internal 2)</a></li>
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Dashboard/01Z8e000000PNibEAG/view">Όγκος απομακρυσμένων FOG - Ημερήσια (Volume of FOG Removed - Daily)</a></li>
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Dashboard/01Z8e000000PNgBEAW/view">Πίνακας νέων παραπομπών (New Referrals Dashboard)</a></li>
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Dashboard/01Z8e000000PNUmEAO/view">Πίνακας περίληψης υποθέσεων (Case Overview Dashboard)</a></li>
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Dashboard/01Z8e000000PNiREAW/view">Πινακας SPID (SPID Dashboard)</a></li>
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Dashboard/01Z8e000000PNfIEAW/view">Πίνακας Οικιακής Διάδρασης (Domestic Misuse Engagement Dashboard)</a></li>
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Dashboard/01Z8e000000PNRYEA4/view">Πίνακας επιθεώρησης 2 (Auditing Dashboard 2)</a></li>
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Dashboard/01Z8e000000PNUwEAO/view">Πίνακας παραπόνων (Complaints Dashboard)</a></li>
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Dashboard/01Z8e000000PNj0EAG/view">Πίνακας αξιολόγησης κινδύνου (Risk Assessment Dashboard)</a></li>
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Dashboard/01Z8e000000PNhxEAG/view">Αρισθμός εκθέσεων αξιολόγισης κινδύνου (Risk Assessment Count)</a></li>
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Dashboard/01Z8e000000PNiHEAW/view">Πίνακας μητρώου κινδύνων (Risk Register Dashboard)</a></li>
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Dashboard/01Z8e000000PNfDEAW/view">Πίνακας διασποράς (Distribution Dashboard)</a></li> 
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Dashboard/01Z8e000000PNf8EAG/view">Μέρες από αίτημα εως πρώτη επίσκεψη (Days Between Request Received and Initial Inspection)</a></li>  
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Dashboard/01Z8e000000PNg6EAG/view">Πινακας λιποσυλλεκτών (FOG Traps Dashboard)</a></li>  
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Dashboard/01Z8e000000PNZ9EAO/view">Πίνακς ελέγχου ανάκτησης κόστους (Cost Recovery Auditing Dashboard)</a></li> 
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Dashboard/01Z8e000000PNhsEAG/view">Μέρες από αίτημα εως συμμόρφωση (Number of days between Request Received Date and Compliance Date)</a></li>
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Dashboard/01Z8e000000PNhnEAG/view">Πίνακας ανασκόπισης Non-FSE (Non-FSE Overview Dashboard)</a></li>
+  <li><a href="https://ecasgreece.lightning.force.com/lightning/r/Dashboard/01Z8e000000PNUrEAO/view">Πίνακας ελέγχου κατάστασης σύμμορφούμενων ομάδων (Cluster Compliance Status Check Dashboard)</a></li>  
+</ul> 
+</apex:page>

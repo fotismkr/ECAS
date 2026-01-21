@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Μηνιαίος όγκος FOG</label>
+    <name>Monthly_Volume_Of_FOG__c</name>
+</CustomFieldTranslation>

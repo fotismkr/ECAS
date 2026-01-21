@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This is custom field with formula of date/time --></help>
+    <label><!-- Due Date and Time --></label>
+    <name>Due_Date_and_Time__c</name>
+</CustomFieldTranslation>

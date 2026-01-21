@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Costs_Collated</fullName>
+    <active>true</active>
+    <description>When the Engagement Type is Costs Collated &quot;Estimated Recharge Value&quot; is required.</description>
+    <errorConditionFormula>IF ((TEXT(Engagement_Type__c) = &quot;Costs Collated&quot; &amp;&amp; ISBLANK(TEXT(  Estimated_Recharge_Value__c))), TRUE, FALSE)</errorConditionFormula>
+    <errorDisplayField>Estimated_Recharge_Value__c</errorDisplayField>
+    <errorMessage>You must fill in the Estimated Recharge Value</errorMessage>
+</ValidationRule>

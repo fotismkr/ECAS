@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>58.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <environments>Default</environments>
+    <formulas>
+        <name>FSEIDNEWasFormula</name>
+        <dataType>String</dataType>
+        <expression>TEXT({!$Record.Address__CountryCode__s})+&apos;-&apos;+(LEFT({!$Record.Client__r.Name},3)+&apos;-&apos;+(LEFT({!$Record.Address__PostalCode__s},4)+&apos;-&apos;+{!$Record.FSE_Auto_ID__c}+&apos;-&apos;+(LEFT(TEXT({!$Record.Business_Type__c}),2))))</expression>
+    </formulas>
+    <interviewLabel>FSE - Takes the formula from FSE_ID_New__c to put it into FSE ID {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>FSE - Takes the formula from FSE_ID_New__c to put it into FSE ID</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <description>TEXT({!$Record.Address__CountryCode__s})+&apos;-&apos;+(LEFT({!$Record.Client__c},3)+&apos;-&apos;+(LEFT({!$Record.Address__PostalCode__s},4)+&apos;-&apos;+{!$Record.FSE_Auto_ID__c}+&apos;-&apos;+(LEFT(TEXT({!$Record.Business_Type__c}),2))))</description>
+        <name>Set_FSE_ID_Text_from_formula</name>
+        <label>Set FSE ID (Text) from formula</label>
+        <locationX>176</locationX>
+        <locationY>287</locationY>
+        <inputAssignments>
+            <field>FSE_ID_NEW_Not_Formula_c__c</field>
+            <value>
+                <elementReference>FSEIDNEWasFormula</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Set_FSE_ID_Text_from_formula</targetReference>
+        </connector>
+        <object>FSEs__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

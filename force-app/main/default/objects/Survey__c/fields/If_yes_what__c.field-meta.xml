@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>If_yes_what__c</fullName>
+    <label>If yes, what?</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>ACO Grease Capture</fullName>
+                <default>false</default>
+                <label>ACO Grease Capture</label>
+            </value>
+            <value>
+                <fullName>Big Dipper</fullName>
+                <default>false</default>
+                <label>Big Dipper</label>
+            </value>
+            <value>
+                <fullName>Dosing Unit</fullName>
+                <default>false</default>
+                <label>Dosing Unit</label>
+            </value>
+            <value>
+                <fullName>FatStrippa</fullName>
+                <default>false</default>
+                <label>FatStrippa</label>
+            </value>
+            <value>
+                <fullName>GRU-Auto</fullName>
+                <default>false</default>
+                <label>GRU-Auto</label>
+            </value>
+            <value>
+                <fullName>Grease Guardian</fullName>
+                <default>false</default>
+                <label>Grease Guardian</label>
+            </value>
+            <value>
+                <fullName>Grease Master Cyclone</fullName>
+                <default>false</default>
+                <label>Grease Master Cyclone</label>
+            </value>
+            <value>
+                <fullName>Grease Master Goslyn</fullName>
+                <default>false</default>
+                <label>Grease Master Goslyn</label>
+            </value>
+            <value>
+                <fullName>Grease Release</fullName>
+                <default>false</default>
+                <label>Grease Release</label>
+            </value>
+            <value>
+                <fullName>Grease Shield</fullName>
+                <default>false</default>
+                <label>Grease Shield</label>
+            </value>
+            <value>
+                <fullName>GreaseBeta</fullName>
+                <default>false</default>
+                <label>GreaseBeta</label>
+            </value>
+            <value>
+                <fullName>GreasePak</fullName>
+                <default>false</default>
+                <label>GreasePak</label>
+            </value>
+            <value>
+                <fullName>Passive</fullName>
+                <default>false</default>
+                <label>Passive</label>
+            </value>
+            <value>
+                <fullName>Sediment Filter</fullName>
+                <default>false</default>
+                <label>Sediment Filter</label>
+            </value>
+            <value>
+                <fullName>Trapzilla</fullName>
+                <default>false</default>
+                <label>Trapzilla</label>
+            </value>
+            <value>
+                <fullName>Underground Interceptor</fullName>
+                <default>false</default>
+                <label>Underground Interceptor</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

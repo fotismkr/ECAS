@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- *!!&lt;&lt;&lt;&lt; FSE Hazard &gt;&gt;&gt;&gt;!! --></label>
+    <name>FSE_Hazard__c</name>
+    <picklistValues>
+        <masterLabel>***Aggressive/ Confrontational Staff***</masterLabel>
+        <translation><!-- ***Aggressive/ Confrontational Staff*** --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>***Complaint***</masterLabel>
+        <translation><!-- ***Complaint*** --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>***Hazardous Equipment***</masterLabel>
+        <translation><!-- ***Hazardous Equipment*** --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>***Hazardous Storage Area***</masterLabel>
+        <translation><!-- ***Hazardous Storage Area*** --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>***None***</masterLabel>
+        <translation><!-- ***None*** --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>***Risky Area***</masterLabel>
+        <translation><!-- ***Risky Area*** --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

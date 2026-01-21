@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Τύπος επιχείρησης</label>
+    <name>Customer_Type__c</name>
+    <picklistValues>
+        <masterLabel>Commercial</masterLabel>
+        <translation>Εμπορικός</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Domestic</masterLabel>
+        <translation>Οικιακός</translation>
+    </picklistValues>
+</CustomFieldTranslation>

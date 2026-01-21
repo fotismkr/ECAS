@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSetTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <valueTranslation>
+        <masterLabel>0</masterLabel>
+        <translation>0</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>1-50 Meals</masterLabel>
+        <translation>1-50 Γεύματα</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>251+ Meals</masterLabel>
+        <translation>251+ Γεύματα</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>51-250 Meals</masterLabel>
+        <translation>51-250 Γεύματα</translation>
+    </valueTranslation>
+</GlobalValueSetTranslation>
