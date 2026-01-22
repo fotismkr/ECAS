@@ -309,6 +309,126 @@
             <label>Evidence Pack Created</label>
         </rules>
         <rules>
+            <name>Initial_Letter_No_Requirement</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Initial Letter No Requirement</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Initial_Letter_No_Requirement_Option</targetReference>
+            </connector>
+            <label>Initial Letter No Requirement</label>
+        </rules>
+        <rules>
+            <name>Reminder_Letter_No_Requirement</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Reminder Letter No Requirement</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Reminder_Letter_No_Requirement_Option</targetReference>
+            </connector>
+            <label>Reminder Letter No Requirement</label>
+        </rules>
+        <rules>
+            <name>Final_Letter_No_Requirement</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Final Letter No Requirement</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Final_Letter_No_Requirement_Option</targetReference>
+            </connector>
+            <label>Final Letter No Requirement</label>
+        </rules>
+        <rules>
+            <name>Entry_Refusal_Letter</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Entry Refusal Letter</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Entry_Refusal_Letter_Option</targetReference>
+            </connector>
+            <label>Entry Refusal Letter</label>
+        </rules>
+        <rules>
+            <name>Outgoing_SMS</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Outgoing SMS</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Outgoing_SMS_Option</targetReference>
+            </connector>
+            <label>Outgoing SMS</label>
+        </rules>
+        <rules>
+            <name>Incoming_SMS</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Incoming SMS</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Incoming_SMS_Option</targetReference>
+            </connector>
+            <label>Incoming SMS</label>
+        </rules>
+        <rules>
+            <name>Initial_Inspection_No_Requirement</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Initial Inspection No Requirement</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Initial_Inspection_No_Requirement_Option</targetReference>
+            </connector>
+            <label>Initial Inspection No Requirement</label>
+        </rules>
+        <rules>
+            <name>Risk_Register_No_Requirement</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Risk Register No Requirement</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Risk_Register_No_Requirement_Option</targetReference>
+            </connector>
+            <label>Risk Register No Requirement</label>
+        </rules>
+        <rules>
             <name>Ceased_Trading</name>
             <conditionLogic>and</conditionLogic>
             <conditions>
@@ -757,6 +877,21 @@
                 <targetReference>Update_Monitoring_Inspection_Option</targetReference>
             </connector>
             <label>Monitoring Inspection</label>
+        </rules>
+        <rules>
+            <name>Monitoring_and_Sampling_Inspection</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Monitoring &amp; Sampling Inspection</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Monitoring_and_Sampling_Inspection_Option</targetReference>
+            </connector>
+            <label>Monitoring and Sampling Inspection</label>
         </rules>
         <rules>
             <name>Process_Contact_1</name>
@@ -1645,6 +1780,110 @@
         <inputReference>$Record</inputReference>
     </recordUpdates>
     <recordUpdates>
+        <name>Update_Initial_Letter_No_Requirement_Option</name>
+        <label>Update Initial Letter No Requirement Option</label>
+        <locationX>25130</locationX>
+        <locationY>431</locationY>
+        <inputAssignments>
+            <field>Subject</field>
+            <value>
+                <stringValue>Αρχική επιστολή μη απαίτησης λιποσυλλέκτη εστάλη</stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_Reminder_Letter_No_Requirement_Option</name>
+        <label>Update Reminder Letter No Requirement Option</label>
+        <locationX>25394</locationX>
+        <locationY>431</locationY>
+        <inputAssignments>
+            <field>Subject</field>
+            <value>
+                <stringValue>Επιστολή υπενθύμισης μη απαίτησης λιποσυλλέκτη εστάλη</stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_Final_Letter_No_Requirement_Option</name>
+        <label>Update Final Letter No Requirement Option</label>
+        <locationX>25658</locationX>
+        <locationY>431</locationY>
+        <inputAssignments>
+            <field>Subject</field>
+            <value>
+                <stringValue>Τελική επιστολή μη απαίτησης λιποσυλλέκτη εστάλη</stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_Entry_Refusal_Letter_Option</name>
+        <label>Update Entry Refusal Letter Option</label>
+        <locationX>25922</locationX>
+        <locationY>431</locationY>
+        <inputAssignments>
+            <field>Subject</field>
+            <value>
+                <stringValue>Επιστολή άρνησης εισόδου εστάλη</stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_Outgoing_SMS_Option</name>
+        <label>Update Outgoing SMS Option</label>
+        <locationX>26186</locationX>
+        <locationY>431</locationY>
+        <inputAssignments>
+            <field>Subject</field>
+            <value>
+                <stringValue>Εξερχόμενο SMS</stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_Incoming_SMS_Option</name>
+        <label>Update Incoming SMS Option</label>
+        <locationX>26450</locationX>
+        <locationY>431</locationY>
+        <inputAssignments>
+            <field>Subject</field>
+            <value>
+                <stringValue>Εισερχόμενο SMS</stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_Initial_Inspection_No_Requirement_Option</name>
+        <label>Update Initial Inspection No Requirement Option</label>
+        <locationX>26582</locationX>
+        <locationY>431</locationY>
+        <inputAssignments>
+            <field>Subject</field>
+            <value>
+                <stringValue>Αρχική επιθεώρηση μη απαίτησης λιποσυλλέκτη</stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_Risk_Register_No_Requirement_Option</name>
+        <label>Update Risk Register No Requirement Option</label>
+        <locationX>26714</locationX>
+        <locationY>431</locationY>
+        <inputAssignments>
+            <field>Subject</field>
+            <value>
+                <stringValue>Προστέθηκε στο μητρώο κινδύνου μη απαίτησης λιποσυλλέκτη</stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
         <name>Update_Added_to_Risk_Register_Option</name>
         <label>Update Added to Risk Register Option</label>
         <locationX>21962</locationX>
@@ -1730,7 +1969,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Επιστολή υπενθύμισης χρέωσης</stringValue>
+                <stringValue>Επιστολή υπενθύμισης χρέωσης εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -1847,7 +2086,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Επιστολή υποστήριξης συμμόρφωσης</stringValue>
+                <stringValue>Επιστολή υποστήριξης συμμόρφωσης εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -1886,7 +2125,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Τελική νομική επιστολή ανάκτησης κόστους</stringValue>
+                <stringValue>Τελική νομική επιστολή ανάκτησης κόστους εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -1899,7 +2138,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Τελική επιστολή ανάκτησης κόστους</stringValue>
+                <stringValue>Τελική επιστολή ανάκτησης κόστους εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -1912,7 +2151,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Αρχική επιστολή ανάκτησης κόστους</stringValue>
+                <stringValue>Αρχική επιστολή ανάκτησης κόστους εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -1925,7 +2164,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Υπενθυμιστική επιστολή ανάκτησης κόστους</stringValue>
+                <stringValue>Υπενθυμιστική επιστολή ανάκτησης κόστους εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -2016,7 +2255,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Τελική επιστολή</stringValue>
+                <stringValue>Τελική επιστολή εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -2029,7 +2268,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Αρχική επιστολή</stringValue>
+                <stringValue>Αρχική επιστολή εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -2042,7 +2281,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Αρχική επιστολή - Εγκατεστημένος και συντηρημένος GT</stringValue>
+                <stringValue>Αρχική επιστολή - Εγκατεστημένος και συντηρημένος GT εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -2094,7 +2333,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Επιστολή υπενθύμισης εγκατάστασης λιποσυλλέκτη</stringValue>
+                <stringValue>Επιστολή υπενθύμισης εγκατάστασης λιποσυλλέκτη εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -2107,7 +2346,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Επιστολή έγκρισης πρότασης λιποσυλλέκτη</stringValue>
+                <stringValue>Επιστολή έγκρισης πρότασης λιποσυλλέκτη εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -2133,7 +2372,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Επιστολή απόρριψης πρότασης λιποσυλλέκτη</stringValue>
+                <stringValue>Επιστολή απόρριψης πρότασης λιποσυλλέκτη εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -2295,71 +2534,6 @@
         <inputReference>$Record</inputReference>
     </recordUpdates>
     <recordUpdates>
-        <name>Update_Initial_Inspection_No_Requirement_Option</name>
-        <label>Update Initial Inspection No Requirement Option</label>
-        <locationX>3746</locationX>
-        <locationY>431</locationY>
-        <inputAssignments>
-            <field>Subject</field>
-            <value>
-                <stringValue>Αρχική επιθεώρηση μη απαίτησης λιποσυλλέκτη</stringValue>
-            </value>
-        </inputAssignments>
-        <inputReference>$Record</inputReference>
-    </recordUpdates>
-    <recordUpdates>
-        <name>Update_Added_to_Risk_Register_No_Requirement_Option</name>
-        <label>Update Added to Risk Register No Requirement Option</label>
-        <locationX>4010</locationX>
-        <locationY>431</locationY>
-        <inputAssignments>
-            <field>Subject</field>
-            <value>
-                <stringValue>Προστέθηκε στο μητρώο κινδύνου μη απαίτησης λιποσυλλέκτη</stringValue>
-            </value>
-        </inputAssignments>
-        <inputReference>$Record</inputReference>
-    </recordUpdates>
-    <recordUpdates>
-        <name>Update_Sampling_and_Monitoring_Inspection_No_Requirement_Option</name>
-        <label>Update Sampling and Monitoring Inspection No Requirement Option</label>
-        <locationX>4274</locationX>
-        <locationY>431</locationY>
-        <inputAssignments>
-            <field>Subject</field>
-            <value>
-                <stringValue>Επιθεώρηση δειγματοληψίας και παρακολούθησης μη απαίτησης λιποσυλλέκτη</stringValue>
-            </value>
-        </inputAssignments>
-        <inputReference>$Record</inputReference>
-    </recordUpdates>
-    <recordUpdates>
-        <name>Update_Inspection_Non_Compliance_Option</name>
-        <label>Update Inspection Non Compliance Option</label>
-        <locationX>4538</locationX>
-        <locationY>431</locationY>
-        <inputAssignments>
-            <field>Subject</field>
-            <value>
-                <stringValue>Επιθεώρηση μη συμμόρφωσης</stringValue>
-            </value>
-        </inputAssignments>
-        <inputReference>$Record</inputReference>
-    </recordUpdates>
-    <recordUpdates>
-        <name>Update_Sampling_and_Monitoring_Inspection_Option</name>
-        <label>Update Sampling and Monitoring Inspection Option</label>
-        <locationX>4802</locationX>
-        <locationY>431</locationY>
-        <inputAssignments>
-            <field>Subject</field>
-            <value>
-                <stringValue>Επιθεώρηση δειγματοληψίας και παρακολούθησης</stringValue>
-            </value>
-        </inputAssignments>
-        <inputReference>$Record</inputReference>
-    </recordUpdates>
-    <recordUpdates>
         <name>Update_Intention_to_Recharge_Letter_Option</name>
         <label>Update Intention to Recharge Letter Option</label>
         <locationX>16946</locationX>
@@ -2367,7 +2541,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Επιστολή πρόθεσης επαναχρέωσης</stringValue>
+                <stringValue>Επιστολή πρόθεσης επαναχρέωσης εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -2380,7 +2554,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Εισαγωγική επιστολή</stringValue>
+                <stringValue>Εισαγωγική επιστολή εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -2445,7 +2619,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Επιστολή LBA</stringValue>
+                <stringValue>Επιστολή LBA εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -2516,6 +2690,19 @@
         <inputReference>$Record</inputReference>
     </recordUpdates>
     <recordUpdates>
+        <name>Update_Monitoring_and_Sampling_Inspection_Option</name>
+        <label>Update Monitoring and Sampling Inspection Option</label>
+        <locationX>13118</locationX>
+        <locationY>431</locationY>
+        <inputAssignments>
+            <field>Subject</field>
+            <value>
+                <stringValue>Επιθεώρηση δειγματοληψίας και παρακολούθησης</stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
         <name>Update_Monitoring_Letter_Option</name>
         <label>Update Monitoring Letter Option</label>
         <locationX>16682</locationX>
@@ -2523,7 +2710,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Επιστολή παρακολούθησης συμμόρφωσης</stringValue>
+                <stringValue>Επιστολή παρακολούθησης συμμόρφωσης εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -2588,7 +2775,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Επιστολή μη απαίτησης λιποσυλλέκτη</stringValue>
+                <stringValue>Αρχική επιστολή μη απαίτησης λιποσυλλέκτη εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -2614,7 +2801,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Επιστολή συμμόρφωσης</stringValue>
+                <stringValue>Επιστολή συμμόρφωσης εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -2640,7 +2827,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Επιστολή υποδιαστασιολογημένου λιποσυλλέκτη</stringValue>
+                <stringValue>Επιστολή υποδιαστασιολογημένου λιποσυλλέκτη εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -2705,7 +2892,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Εξερχόμενο e-mail</stringValue>
+                <stringValue>Εξερχόμενη αλληλογραφία</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -2770,7 +2957,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Τελική επιστολή υπενθύμισης τρόπου πληρωμής</stringValue>
+                <stringValue>Τελική επιστολή υπενθύμισης τρόπου πληρωμής εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -2783,7 +2970,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Αρχική επιστολή τρόπου πληρωμής</stringValue>
+                <stringValue>Αρχική επιστολή τρόπου πληρωμής εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -2796,7 +2983,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Επιστολή υπενθύμισης τρόπου πληρωμής</stringValue>
+                <stringValue>Επιστολή υπενθύμισης τρόπου πληρωμής εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -2822,7 +3009,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Αρχική επιστολή μετά χρέωσης</stringValue>
+                <stringValue>Αρχική επιστολή μετά χρέωσης εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -2952,7 +3139,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Επιστολή υπενθύμισης</stringValue>
+                <stringValue>Επιστολή υπενθύμισης εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -3043,7 +3230,7 @@
         <inputAssignments>
             <field>Subject</field>
             <value>
-                <stringValue>Επιστολή επαλήθευσης μεγέθους λιποσυλλέκτη</stringValue>
+                <stringValue>Επιστολή επαλήθευσης μεγέθους λιποσυλλέκτη εστάλη</stringValue>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>

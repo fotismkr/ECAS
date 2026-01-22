@@ -12,14 +12,14 @@
         <valueSetDefinition>
             <sorted>true</sorted>
             <value>
-                <fullName>Accompanied Visit</fullName>
-                <default>false</default>
-                <label>Accompanied Visit</label>
-            </value>
-            <value>
                 <fullName>Added to Risk Register</fullName>
                 <default>false</default>
                 <label>Added to Risk Register</label>
+            </value>
+            <value>
+                <fullName>Added to Risk Register No Requirement</fullName>
+                <default>false</default>
+                <label>Added to Risk Register No Requirement</label>
             </value>
             <value>
                 <fullName>Asset Handover</fullName>
@@ -60,26 +60,6 @@
                 <fullName>Ceased Trading</fullName>
                 <default>false</default>
                 <label>Ceased Trading</label>
-            </value>
-            <value>
-                <fullName>Client Closed</fullName>
-                <default>false</default>
-                <label>Client Closed</label>
-            </value>
-            <value>
-                <fullName>Client Meeting</fullName>
-                <default>false</default>
-                <label>Client Meeting</label>
-            </value>
-            <value>
-                <fullName>Client System Check</fullName>
-                <default>false</default>
-                <label>Client System Check</label>
-            </value>
-            <value>
-                <fullName>Closing Letter</fullName>
-                <default>false</default>
-                <label>Closing Letter</label>
             </value>
             <value>
                 <fullName>Collating Prosecution</fullName>
@@ -147,9 +127,9 @@
                 <label>Enforcement</label>
             </value>
             <value>
-                <fullName>Enforcement Panel</fullName>
+                <fullName>Entry Refusal Letter</fullName>
                 <default>false</default>
-                <label>Enforcement Panel</label>
+                <label>Entry Refusal Letter</label>
             </value>
             <value>
                 <fullName>Evidence Pack Created</fullName>
@@ -190,11 +170,6 @@
                 <fullName>Grease Trap Installation Approval</fullName>
                 <default>false</default>
                 <label>Grease Trap Installation Approval</label>
-            </value>
-            <value>
-                <fullName>Grease Trap Installation Approval Without Plans</fullName>
-                <default>false</default>
-                <label>Grease Trap Installation Approval Without Plans</label>
             </value>
             <value>
                 <fullName>Grease Trap Installation Reminder</fullName>
@@ -382,11 +357,6 @@
                 <label>-- None --</label>
             </value>
             <value>
-                <fullName>No Requirement Inspection</fullName>
-                <default>false</default>
-                <label>No Requirement Inspection</label>
-            </value>
-            <value>
                 <fullName>No Requirement Letter</fullName>
                 <default>false</default>
                 <label>No Requirement Letter</label>
@@ -395,11 +365,6 @@
                 <fullName>Notice of Compliance</fullName>
                 <default>false</default>
                 <label>Notice of Compliance</label>
-            </value>
-            <value>
-                <fullName>Notice of Dosing</fullName>
-                <default>false</default>
-                <label>Notice of Dosing</label>
             </value>
             <value>
                 <fullName>Notice of Undersized</fullName>
@@ -477,11 +442,6 @@
                 <label>Permitted</label>
             </value>
             <value>
-                <fullName>Post Recharge First Letter</fullName>
-                <default>false</default>
-                <label>Post Recharge First Letter</label>
-            </value>
-            <value>
                 <fullName>Post Recharge Visit</fullName>
                 <default>false</default>
                 <label>Post Recharge Visit</label>
@@ -540,11 +500,6 @@
                 <fullName>Reminder Letter No Requirement</fullName>
                 <default>false</default>
                 <label>Reminder Letter No Requirement</label>
-            </value>
-            <value>
-                <fullName>Repeat Incident Identified</fullName>
-                <default>false</default>
-                <label>Repeat Incident Identified</label>
             </value>
             <value>
                 <fullName>Request Received</fullName>
@@ -621,9 +576,8 @@
             <valueName>Credit Safe Check</valueName>
         </valueSettings>
         <valueSettings>
-            <controllingFieldValue>Cost Recovery</controllingFieldValue>
             <controllingFieldValue>Operational</controllingFieldValue>
-            <valueName>Enforcement Panel</valueName>
+            <valueName>Entry Refusal Letter</valueName>
         </valueSettings>
         <valueSettings>
             <controllingFieldValue>Cost Recovery</controllingFieldValue>
@@ -730,11 +684,11 @@
         </valueSettings>
         <valueSettings>
             <controllingFieldValue>Operational</controllingFieldValue>
-            <valueName>Accompanied Visit</valueName>
+            <valueName>Added to Risk Register</valueName>
         </valueSettings>
         <valueSettings>
             <controllingFieldValue>Operational</controllingFieldValue>
-            <valueName>Added to Risk Register</valueName>
+            <valueName>Added to Risk Register No Requirement</valueName>
         </valueSettings>
         <valueSettings>
             <controllingFieldValue>Operational</controllingFieldValue>
@@ -747,22 +701,6 @@
         <valueSettings>
             <controllingFieldValue>Operational</controllingFieldValue>
             <valueName>Ceased Trading</valueName>
-        </valueSettings>
-        <valueSettings>
-            <controllingFieldValue>Operational</controllingFieldValue>
-            <valueName>Client Closed</valueName>
-        </valueSettings>
-        <valueSettings>
-            <controllingFieldValue>Operational</controllingFieldValue>
-            <valueName>Client Meeting</valueName>
-        </valueSettings>
-        <valueSettings>
-            <controllingFieldValue>Operational</controllingFieldValue>
-            <valueName>Client System Check</valueName>
-        </valueSettings>
-        <valueSettings>
-            <controllingFieldValue>Operational</controllingFieldValue>
-            <valueName>Closing Letter</valueName>
         </valueSettings>
         <valueSettings>
             <controllingFieldValue>Operational</controllingFieldValue>
@@ -787,10 +725,6 @@
         <valueSettings>
             <controllingFieldValue>Operational</controllingFieldValue>
             <valueName>Grease Trap Installation Approval</valueName>
-        </valueSettings>
-        <valueSettings>
-            <controllingFieldValue>Operational</controllingFieldValue>
-            <valueName>Grease Trap Installation Approval Without Plans</valueName>
         </valueSettings>
         <valueSettings>
             <controllingFieldValue>Operational</controllingFieldValue>
@@ -822,6 +756,10 @@
         </valueSettings>
         <valueSettings>
             <controllingFieldValue>Operational</controllingFieldValue>
+            <valueName>Initial Inspection No Requirement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Operational</controllingFieldValue>
             <valueName>Initial Letter No Requirement</valueName>
         </valueSettings>
         <valueSettings>
@@ -842,10 +780,6 @@
         </valueSettings>
         <valueSettings>
             <controllingFieldValue>Operational</controllingFieldValue>
-            <valueName>No Requirement Inspection</valueName>
-        </valueSettings>
-        <valueSettings>
-            <controllingFieldValue>Operational</controllingFieldValue>
             <valueName>No Requirement Letter</valueName>
         </valueSettings>
         <valueSettings>
@@ -854,15 +788,7 @@
         </valueSettings>
         <valueSettings>
             <controllingFieldValue>Operational</controllingFieldValue>
-            <valueName>Notice of Dosing</valueName>
-        </valueSettings>
-        <valueSettings>
-            <controllingFieldValue>Operational</controllingFieldValue>
             <valueName>Notice of Undersized</valueName>
-        </valueSettings>
-        <valueSettings>
-            <controllingFieldValue>Operational</controllingFieldValue>
-            <valueName>Post Recharge First Letter</valueName>
         </valueSettings>
         <valueSettings>
             <controllingFieldValue>Operational</controllingFieldValue>
@@ -891,10 +817,6 @@
         <valueSettings>
             <controllingFieldValue>Operational</controllingFieldValue>
             <valueName>Reminder Letter No Requirement</valueName>
-        </valueSettings>
-        <valueSettings>
-            <controllingFieldValue>Operational</controllingFieldValue>
-            <valueName>Repeat Incident Identified</valueName>
         </valueSettings>
         <valueSettings>
             <controllingFieldValue>Operational</controllingFieldValue>

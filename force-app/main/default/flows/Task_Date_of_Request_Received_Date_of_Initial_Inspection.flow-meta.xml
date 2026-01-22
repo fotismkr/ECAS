@@ -376,6 +376,21 @@
             <label>Initial Inspection Attempt 1</label>
         </rules>
         <rules>
+            <name>Initial_Inspection_No_Requirement</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Engagement_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Initial Inspection No Requirement</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_FSE_Field_Initial_Inspection_No_Requirement</targetReference>
+            </connector>
+            <label>Initial Inspection No Requirement</label>
+        </rules>
+        <rules>
             <name>Initial_Inspection_Attempt_2</name>
             <conditionLogic>and</conditionLogic>
             <conditions>
@@ -840,7 +855,7 @@
         <description>Updates the FSE Field of Date of Initial Inspection - No Requirement</description>
         <name>Update_FSE_Field_Initial_Inspection_No_Requirement</name>
         <label>Update FSE Field - Initial Inspection No Requirement</label>
-        <locationX>6914</locationX>
+        <locationX>6782</locationX>
         <locationY>431</locationY>
         <inputAssignments>
             <field>Date_of_Initial_Inspection__c</field>

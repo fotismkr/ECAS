@@ -15,6 +15,10 @@
         <translation>Προστέθηκε στο Μητρώο Κινδύνων</translation>
     </picklistValues>
     <picklistValues>
+        <masterLabel>Added to Risk Register No Requirement</masterLabel>
+        <translation>Προστέθηκε στο μητρώο κινδύνου μη απαίτησης λιποσυλλέκτη</translation>
+    </picklistValues>
+    <picklistValues>
         <masterLabel>Asset Handover</masterLabel>
         <translation>Αλλαγή ιδιοκτήτη</translation>
     </picklistValues>
@@ -117,6 +121,10 @@
     <picklistValues>
         <masterLabel>Enforcement Panel</masterLabel>
         <translation>Εκτελεστική Επιτροπή</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Entry Refusal Letter</masterLabel>
+        <translation>Επιστολή άρνησης εισόδου</translation>
     </picklistValues>
     <picklistValues>
         <masterLabel>Evidence Pack Created</masterLabel>
@@ -223,6 +231,10 @@
         <translation>Απόπειρα αρχικής επιθεώρησης 2</translation>
     </picklistValues>
     <picklistValues>
+        <masterLabel>Initial Inspection No Requirement</masterLabel>
+        <translation>Αρχική επιθεώρηση μη απαίτησης λιποσυλλέκτη</translation>
+    </picklistValues>
+    <picklistValues>
         <masterLabel>Initial Letter No Requirement</masterLabel>
         <translation>Αρχική επιστολή μη απαίτησης λιποσυλλέκτη</translation>
     </picklistValues>
@@ -300,7 +312,7 @@
     </picklistValues>
     <picklistValues>
         <masterLabel>No Requirement Letter</masterLabel>
-        <translation>Επιστολή μη απαίτησης λιποσυλλέκτη</translation>
+        <translation>Αρχική επιστολή μη απαίτησης λιποσυλλέκτη</translation>
     </picklistValues>
     <picklistValues>
         <masterLabel>Notice of Compliance</masterLabel>
@@ -332,7 +344,7 @@
     </picklistValues>
     <picklistValues>
         <masterLabel>Outgoing E-mail</masterLabel>
-        <translation>Εξερχόμενο e-mail</translation>
+        <translation>Εξερχόμενη αλληλογραφία</translation>
     </picklistValues>
     <picklistValues>
         <masterLabel>Outgoing NHH</masterLabel>
